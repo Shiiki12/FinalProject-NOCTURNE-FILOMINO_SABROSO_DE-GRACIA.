@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://dc2uvyaujv027"]
+
+[ext_resource type="Texture2D" uid="uid://btp4ciitml2xg" path="res://assets/backgrounds/intro/sprite_01.png" id="1_epycs"]
+[ext_resource type="Texture2D" uid="uid://c4paljr4dfw0" path="res://assets/backgrounds/intro/sprite_02.png" id="2_ge50m"]
+[ext_resource type="Texture2D" uid="uid://bnkub28bf44vj" path="res://assets/backgrounds/intro/sprite_03.png" id="3_17bgi"]
+[ext_resource type="Texture2D" uid="uid://36olx15a8aos" path="res://assets/backgrounds/intro/sprite_04.png" id="4_dryi7"]
+[ext_resource type="Texture2D" uid="uid://0guqitexltvt" path="res://assets/backgrounds/intro/sprite_05.png" id="5_5pmge"]
+[ext_resource type="Texture2D" uid="uid://cw5gwca4jmua4" path="res://assets/backgrounds/intro/sprite_06.png" id="6_hai50"]
+[ext_resource type="Texture2D" uid="uid://ccj74ioh5s6rw" path="res://assets/backgrounds/intro/sprite_07.png" id="7_kh17o"]
+[ext_resource type="Texture2D" uid="uid://b85bhhi4s2vu0" path="res://assets/backgrounds/intro/sprite_08.png" id="8_urird"]
+[ext_resource type="Texture2D" uid="uid://dqi1r4ab65l2t" path="res://assets/backgrounds/intro/sprite_09.png" id="9_t5vr6"]
+[ext_resource type="Texture2D" uid="uid://c6ixxukscs40f" path="res://assets/backgrounds/intro/sprite_10.png" id="10_4vp3x"]
+[ext_resource type="Texture2D" uid="uid://b5j10jxfpxil3" path="res://assets/backgrounds/intro/sprite_11.png" id="11_sg54v"]
+[ext_resource type="Texture2D" uid="uid://j3imup851wev" path="res://assets/backgrounds/intro/sprite_12.png" id="12_yj5im"]
+[ext_resource type="Texture2D" uid="uid://kbolbajs1a6u" path="res://assets/backgrounds/intro/sprite_13.png" id="13_h7rjp"]
+[ext_resource type="Texture2D" uid="uid://1ejyi7gybd6a" path="res://assets/backgrounds/intro/sprite_14.png" id="14_6ac85"]
+[ext_resource type="Texture2D" uid="uid://dt5rna71jph87" path="res://assets/backgrounds/intro/sprite_15.png" id="15_lm4bj"]
+[ext_resource type="Texture2D" uid="uid://t0i3moeik5dn" path="res://assets/backgrounds/intro/sprite_16.png" id="16_x2gsc"]
+[ext_resource type="Script" uid="uid://ddhjeqmxk7nfa" path="res://scripts/intro_animation.gd" id="17_366e5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_38pnl"]
+atlas = ExtResource("1_epycs")
+region = Rect2(0, 0, 235, 235)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y6kq6"]
+atlas = ExtResource("13_h7rjp")
+region = Rect2(0, 0, 235, 238)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3xd07"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_38pnl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ge50m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_17bgi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_dryi7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_5pmge")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_hai50")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_kh17o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_urird")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_t5vr6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_4vp3x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_sg54v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_yj5im")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y6kq6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_6ac85")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_lm4bj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_x2gsc")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 30.0
+}]
+
+[node name="Intro" type="Control" unique_id=1290900232]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="IntroAnimation" type="AnimatedSprite2D" parent="." unique_id=1207698152]
+texture_filter = 1
+position = Vector2(649.31244, 369)
+scale = Vector2(6.1930847, 3.4295993)
+sprite_frames = SubResource("SpriteFrames_3xd07")
+frame = 15
+frame_progress = 1.0
+script = ExtResource("17_366e5")
+
+[connection signal="animation_finished" from="IntroAnimation" to="IntroAnimation" method="_on_animation_finished"]

@@ -1,0 +1,1151 @@
+[gd_scene format=3 uid="uid://dk7t4ylyyjy80"]
+
+[ext_resource type="Script" uid="uid://cank4luhw0tt5" path="res://scripts/song_select.gd" id="1_f7aea"]
+[ext_resource type="FontFile" uid="uid://bgxk0p6ddpfub" path="res://assets/fonts/BebasNeue-Regular.ttf" id="1_kjvwo"]
+[ext_resource type="Texture2D" uid="uid://bj5q7n4ajmmdx" path="res://assets/backgrounds/selectbackground.png" id="2_j6d0t"]
+[ext_resource type="FontFile" uid="uid://dyya3oocpfxc8" path="res://assets/fonts/rajdhani.bold.ttf" id="3_f7aea"]
+[ext_resource type="Texture2D" uid="uid://bswehmjpsbbd6" path="res://assets/UI/backbuttonanimation/sprite_01.png" id="3_pckyg"]
+[ext_resource type="Texture2D" uid="uid://bgmit8xuv5mtw" path="res://assets/UI/backbuttonanimation/sprite_03.png" id="4_ub8el"]
+[ext_resource type="Texture2D" uid="uid://c6xvoyxqb8y5e" path="res://assets/UI/play_track_normal.png" id="5_a50jo"]
+[ext_resource type="Texture2D" uid="uid://bqkyjkigwhwod" path="res://assets/UI/backbuttonanimation/sprite_02.png" id="5_h55i7"]
+[ext_resource type="Texture2D" uid="uid://dwhp5iv0lnwid" path="res://assets/Song Cover/PhantomThiefCall.png" id="5_insur"]
+[ext_resource type="Texture2D" uid="uid://bkna1byvsj440" path="res://assets/UI/play_track_press.png" id="6_cbght"]
+[ext_resource type="Texture2D" uid="uid://dlygm5xk2l4g1" path="res://assets/UI/menuburganimation/sprite_01.png" id="6_drji7"]
+[ext_resource type="Texture2D" uid="uid://iucbrg6s2t3a" path="res://assets/Song Cover/MidnightRebellion.png" id="6_vakh2"]
+[ext_resource type="Texture2D" uid="uid://byithg1vp42lx" path="res://assets/UI/play_track_hover.png" id="7_46p8o"]
+[ext_resource type="Texture2D" uid="uid://cp0x0x8j0fffj" path="res://assets/Song Cover/NocturneAscension.png" id="7_a50jo"]
+[ext_resource type="Texture2D" uid="uid://vxnj3thnrxpy" path="res://assets/UI/menuburganimation/sprite_03.png" id="7_e0kqf"]
+[ext_resource type="Texture2D" uid="uid://bgtd3m54jtgd4" path="res://assets/UI/panelnormal.png" id="8_cbght"]
+[ext_resource type="Script" uid="uid://ccjdt4xvc3iw" path="res://scripts/ShopScroll.gd" id="8_k6kyl"]
+[ext_resource type="Texture2D" uid="uid://dbx4dqalq4vey" path="res://assets/UI/menuburganimation/sprite_02.png" id="8_xjr1u"]
+[ext_resource type="Texture2D" uid="uid://c5pqgmbrwglfs" path="res://assets/Song Cover/VelvetHeist.png" id="12_es4y3"]
+[ext_resource type="Texture2D" uid="uid://ot88xx82xnw5" path="res://assets/Song Cover/PhantomCircuit.png" id="13_dpdup"]
+[ext_resource type="PackedScene" uid="uid://lnh0jtl1pefy" path="res://scenes/ui/SongLockUI.tscn" id="14_otu50"]
+[ext_resource type="Texture2D" uid="uid://dnypmhjctqcqk" path="res://assets/Song Cover/BreaktheFrame.png" id="15_jida4"]
+[ext_resource type="Texture2D" uid="uid://p8v0gaerc64y" path="res://assets/Song Cover/lasttrain.png" id="15_rnl63"]
+[ext_resource type="Texture2D" uid="uid://cta3j5tehckg" path="res://assets/Song Cover/FinalCurtainCall.png" id="16_1oyvk"]
+[ext_resource type="Texture2D" uid="uid://ftnxh0bigms7" path="res://assets/Song Cover/ShatteredHalo.png" id="17_ul3ih"]
+[ext_resource type="Texture2D" uid="uid://hipm4vywj0a6" path="res://assets/Song Cover/OverDrive.png" id="18_2aude"]
+[ext_resource type="Texture2D" uid="uid://c0057aguc07dm" path="res://assets/UI/menupanelui.png" id="18_fnb7a"]
+[ext_resource type="Texture2D" uid="uid://b7g738fdm3cn5" path="res://assets/UI/menupanelbuttonui/sprite_01.png" id="19_250r8"]
+[ext_resource type="Texture2D" uid="uid://djqtb4a71co1v" path="res://assets/UI/menupanelbuttonui/sprite_03.png" id="20_es4y3"]
+[ext_resource type="Texture2D" uid="uid://dpid5evjxa750" path="res://assets/UI/menupanelbuttonui/sprite_02.png" id="21_250r8"]
+[ext_resource type="Texture2D" uid="uid://djf12751l86ge" path="res://assets/UI/menupanelbuttonui/sprite_05.png" id="21_fnb7a"]
+[ext_resource type="Texture2D" uid="uid://cikwcqsq4c562" path="res://assets/Song Cover/Strobe_Rain.png" id="21_vefgq"]
+[ext_resource type="Texture2D" uid="uid://prfha0s3slqu" path="res://assets/UI/menupanelbuttonui/sprite_04.png" id="22_otu50"]
+[ext_resource type="Texture2D" uid="uid://dlfpfjp514dyv" path="res://assets/Song Cover/Night_Handoff.png" id="22_tsdmu"]
+[ext_resource type="Texture2D" uid="uid://7gkcvbrge8xu" path="res://assets/Song Cover/Neon_AfterImage.png" id="23_8fkps"]
+[ext_resource type="Texture2D" uid="uid://c4rwhj822mygj" path="res://assets/UI/menupanelbuttonui/sprite_06.png" id="23_rnl63"]
+[ext_resource type="Texture2D" uid="uid://dcbmhhepuu41c" path="res://assets/UI/menupanelbuttonui/sprite_07.png" id="24_1oyvk"]
+[ext_resource type="Texture2D" uid="uid://dl0kg8wpx3jf6" path="res://assets/Song Cover/Final_Overdrive.png" id="24_xxsld"]
+[ext_resource type="Texture2D" uid="uid://b7idimrvtcspn" path="res://assets/UI/menupanelbuttonui/sprite_09.png" id="25_ul3ih"]
+[ext_resource type="Texture2D" uid="uid://brc4vafjxe2a5" path="res://assets/Song Cover/WrongSideoftheGlass.png" id="25_xxsld"]
+[ext_resource type="Texture2D" uid="uid://koc2inrotew1" path="res://assets/Song Cover/Rooftop Getaway.png" id="26_esite"]
+[ext_resource type="Texture2D" uid="uid://225hi15r13li" path="res://assets/UI/menupanelbuttonui/sprite_08.png" id="26_jida4"]
+[ext_resource type="Texture2D" uid="uid://cc42q61pkqbg" path="res://assets/Song Cover/MaskFrequency.png" id="26_n0u2f"]
+[ext_resource type="Texture2D" uid="uid://cjelgq16mnu6" path="res://assets/UI/menupanelbuttonui/sprite_10.png" id="27_2aude"]
+[ext_resource type="Texture2D" uid="uid://g5jgg0whssb4" path="res://assets/Song Cover/Quiet Exit.png" id="27_ix2lb"]
+[ext_resource type="Texture2D" uid="uid://u6kl6vfjmrvm" path="res://assets/Song Cover/Iron Mask.png" id="27_l0e4l"]
+[ext_resource type="Texture2D" uid="uid://bxjwb0bqiek7d" path="res://assets/UI/menupanelbuttonui/sprite_12.png" id="28_dpdup"]
+[ext_resource type="Texture2D" uid="uid://cvfilbj5mtc2r" path="res://assets/UI/menupanelbuttonui/sprite_11.png" id="29_vefgq"]
+[ext_resource type="Texture2D" uid="uid://bnkyaa2iiiq61" path="res://assets/Song Cover/Smoke and Mirrors.png" id="30_7qa51"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_insur"]
+texture = ExtResource("5_a50jo")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vakh2"]
+texture = ExtResource("6_cbght")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_a50jo"]
+texture = ExtResource("7_46p8o")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j6d0t"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iw0ol"]
+content_margin_left = 20.0
+texture = ExtResource("8_cbght")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pckyg"]
+content_margin_left = 20.0
+texture = ExtResource("8_cbght")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_h55i7"]
+content_margin_left = 20.0
+texture = ExtResource("8_cbght")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3xd07"]
+texture = ExtResource("3_pckyg")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dwbtc"]
+texture = ExtResource("4_ub8el")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6fhyq"]
+texture = ExtResource("5_h55i7")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ub8el"]
+texture = ExtResource("6_drji7")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_drji7"]
+texture = ExtResource("7_e0kqf")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_e0kqf"]
+texture = ExtResource("8_xjr1u")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xjr1u"]
+texture = ExtResource("19_250r8")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4oexd"]
+texture = ExtResource("20_es4y3")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_k6kyl"]
+texture = ExtResource("21_250r8")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pd52e"]
+texture = ExtResource("24_1oyvk")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2a80n"]
+texture = ExtResource("25_ul3ih")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gy22s"]
+texture = ExtResource("26_jida4")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6nw7k"]
+texture = ExtResource("22_otu50")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cjyub"]
+texture = ExtResource("23_rnl63")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dnvbp"]
+texture = ExtResource("21_fnb7a")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kxhhx"]
+texture = ExtResource("27_2aude")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fnb7a"]
+texture = ExtResource("28_dpdup")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_aanpu"]
+texture = ExtResource("29_vefgq")
+
+[node name="SongSelect" type="Control" unique_id=1963733972]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_f7aea")
+
+[node name="BackgroundArt" type="TextureRect" parent="." unique_id=611337495]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+texture = ExtResource("2_j6d0t")
+expand_mode = 1
+
+[node name="BackgroundOverlay" type="ColorRect" parent="." unique_id=1307921221]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.039215688, 0.05490196, 0.15294118, 0.5294118)
+
+[node name="TitleLabel" type="Label" parent="." unique_id=1470616017]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -580.0
+offset_top = 85.0
+offset_right = 120.0
+offset_bottom = 145.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 42
+text = "SELECT YOUR TRACK"
+
+[node name="RedAccent" type="ColorRect" parent="." unique_id=810624606]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 79.0
+offset_right = 47.0
+offset_bottom = 139.0
+color = Color(1, 0, 0, 1)
+
+[node name="MainLayout" type="HBoxContainer" parent="." unique_id=571231565]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 49.0
+offset_top = 154.0
+offset_right = -51.0
+offset_bottom = -6.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+
+[node name="SongInfo" type="VBoxContainer" parent="MainLayout" unique_id=1986454228]
+layout_mode = 2
+
+[node name="SongCover" type="TextureRect" parent="MainLayout/SongInfo" unique_id=1124342312]
+custom_minimum_size = Vector2(320, 220)
+layout_mode = 2
+expand_mode = 1
+
+[node name="SongTitle" type="Label" parent="MainLayout/SongInfo" unique_id=48908359]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 32
+text = "PHANTOM THIEF'S CALL"
+
+[node name="SongDetails" type="Label" parent="MainLayout/SongInfo" unique_id=1415625513]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 15
+text = "BPM: 134  |  GENRE: ACID JAZZ ROCK  |  E MINOR"
+
+[node name="PlayButton" type="Button" parent="MainLayout/SongInfo" unique_id=14066821]
+custom_minimum_size = Vector2(220, 55)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxTexture_insur")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_vakh2")
+theme_override_styles/hover = SubResource("StyleBoxTexture_a50jo")
+icon = SubResource("AtlasTexture_j6d0t")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MainLayout" unique_id=791657153]
+custom_minimum_size = Vector2(400, 500)
+layout_mode = 2
+size_flags_horizontal = 3
+horizontal_scroll_mode = 0
+script = ExtResource("8_k6kyl")
+
+[node name="SongListMargin" type="MarginContainer" parent="MainLayout/ScrollContainer" unique_id=2038228562]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="SongList" type="VBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin" unique_id=2082011696]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 12
+
+[node name="PhantomCard" type="PanelContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList" unique_id=1789858411]
+custom_minimum_size = Vector2(400, 110)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_iw0ol")
+
+[node name="CardLayout" type="HBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/PhantomCard" unique_id=968761121]
+layout_mode = 2
+
+[node name="SongThumbnail" type="TextureRect" parent="MainLayout/ScrollContainer/SongListMargin/SongList/PhantomCard/CardLayout" unique_id=885648133]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("5_insur")
+expand_mode = 1
+
+[node name="SongText" type="VBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/PhantomCard/CardLayout" unique_id=578180547]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="SongName" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/PhantomCard/CardLayout/SongText" unique_id=1785504676]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 26
+text = "PHANTOM THIEF'S CALL"
+horizontal_alignment = 1
+
+[node name="SongSubtitle" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/PhantomCard/CardLayout/SongText" unique_id=1937205875]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 18
+text = "BPM: 134  |  GENRE: ACID JAZZ ROCK  |  E MINOR"
+vertical_alignment = 1
+
+[node name="MidnightCard" type="PanelContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList" unique_id=1515213762]
+custom_minimum_size = Vector2(400, 110)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_pckyg")
+
+[node name="CardLayout" type="HBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/MidnightCard" unique_id=33771598]
+layout_mode = 2
+
+[node name="SongThumbnail" type="TextureRect" parent="MainLayout/ScrollContainer/SongListMargin/SongList/MidnightCard/CardLayout" unique_id=1870345202]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("6_vakh2")
+expand_mode = 1
+
+[node name="SongText" type="VBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/MidnightCard/CardLayout" unique_id=2134692226]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="SongName" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/MidnightCard/CardLayout/SongText" unique_id=691822253]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 26
+text = "MIDNIGHT REBELLION"
+horizontal_alignment = 1
+
+[node name="SongSubtitle" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/MidnightCard/CardLayout/SongText" unique_id=430857156]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 18
+text = "BPM: 74.0  |  GENRE: ROCK/ELECTRONIC  |  F MINOR"
+vertical_alignment = 1
+
+[node name="AscensionCard" type="PanelContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList" unique_id=163580934]
+custom_minimum_size = Vector2(400, 110)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_h55i7")
+
+[node name="CardLayout" type="HBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/AscensionCard" unique_id=1431668393]
+layout_mode = 2
+
+[node name="SongThumbnail" type="TextureRect" parent="MainLayout/ScrollContainer/SongListMargin/SongList/AscensionCard/CardLayout" unique_id=1545983849]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("7_a50jo")
+expand_mode = 1
+
+[node name="SongText" type="VBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/AscensionCard/CardLayout" unique_id=1232102789]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="SongName" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/AscensionCard/CardLayout/SongText" unique_id=1308510353]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 26
+text = "NOCTURNE ASCENSION"
+horizontal_alignment = 1
+
+[node name="SongSubtitle" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/AscensionCard/CardLayout/SongText" unique_id=187427543]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 18
+text = "BPM: 84  |  GENRE: CINEMATIC  |  D♯ MINOR"
+vertical_alignment = 1
+
+[node name="PhantomCircuitCard" type="PanelContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList" unique_id=211922448]
+custom_minimum_size = Vector2(400, 110)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_h55i7")
+
+[node name="CardLayout" type="HBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/PhantomCircuitCard" unique_id=2139043359]
+layout_mode = 2
+
+[node name="SongThumbnail" type="TextureRect" parent="MainLayout/ScrollContainer/SongListMargin/SongList/PhantomCircuitCard/CardLayout" unique_id=937670729]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("13_dpdup")
+expand_mode = 1
+
+[node name="SongText" type="VBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/PhantomCircuitCard/CardLayout" unique_id=63998494]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="SongName" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/PhantomCircuitCard/CardLayout/SongText" unique_id=38733794]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 26
+text = "PHANTOM CIRCUIT"
+horizontal_alignment = 1
+
+[node name="SongSubtitle" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/PhantomCircuitCard/CardLayout/SongText" unique_id=48456257]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 18
+text = "BPM: 136.0  |  GENRE: ELECTRO FUNK  |  A MINOR"
+vertical_alignment = 1
+
+[node name="SongLockUI" parent="MainLayout/ScrollContainer/SongListMargin/SongList/PhantomCircuitCard" unique_id=1118305247 instance=ExtResource("14_otu50")]
+layout_mode = 2
+
+[node name="VelvetHeistCard" type="PanelContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList" unique_id=2128582898]
+custom_minimum_size = Vector2(400, 110)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_h55i7")
+
+[node name="CardLayout" type="HBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/VelvetHeistCard" unique_id=310383977]
+layout_mode = 2
+
+[node name="SongThumbnail" type="TextureRect" parent="MainLayout/ScrollContainer/SongListMargin/SongList/VelvetHeistCard/CardLayout" unique_id=1431693436]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("12_es4y3")
+expand_mode = 1
+
+[node name="SongText" type="VBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/VelvetHeistCard/CardLayout" unique_id=861947978]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="SongName" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/VelvetHeistCard/CardLayout/SongText" unique_id=154200554]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 26
+text = "VELVET HEIST"
+horizontal_alignment = 1
+
+[node name="SongSubtitle" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/VelvetHeistCard/CardLayout/SongText" unique_id=1231575551]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 18
+text = "BPM: 124.0  |  GENRE: ELECTRO SWING  |  F# MAJOR"
+vertical_alignment = 1
+
+[node name="SongLockUI" parent="MainLayout/ScrollContainer/SongListMargin/SongList/VelvetHeistCard" unique_id=1365180134 instance=ExtResource("14_otu50")]
+layout_mode = 2
+
+[node name="BreakTheFrameCard" type="PanelContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList" unique_id=48750818]
+custom_minimum_size = Vector2(400, 110)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_h55i7")
+
+[node name="CardLayout" type="HBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/BreakTheFrameCard" unique_id=2140530697]
+layout_mode = 2
+
+[node name="SongThumbnail" type="TextureRect" parent="MainLayout/ScrollContainer/SongListMargin/SongList/BreakTheFrameCard/CardLayout" unique_id=1157809485]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("15_jida4")
+expand_mode = 1
+
+[node name="SongText" type="VBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/BreakTheFrameCard/CardLayout" unique_id=1788945172]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="SongName" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/BreakTheFrameCard/CardLayout/SongText" unique_id=241094886]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 26
+text = "BREAK THE FRAME"
+horizontal_alignment = 1
+
+[node name="SongSubtitle" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/BreakTheFrameCard/CardLayout/SongText" unique_id=800839626]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 18
+text = "BPM: 146.0  |  GENRE: ALTERNATIVE ROCK  |  D MINOR"
+vertical_alignment = 1
+
+[node name="SongLockUI" parent="MainLayout/ScrollContainer/SongListMargin/SongList/BreakTheFrameCard" unique_id=529969283 instance=ExtResource("14_otu50")]
+layout_mode = 2
+
+[node name="LastTrainCard" type="PanelContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList" unique_id=948452285]
+custom_minimum_size = Vector2(400, 110)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_h55i7")
+
+[node name="CardLayout" type="HBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/LastTrainCard" unique_id=1124435306]
+layout_mode = 2
+
+[node name="SongThumbnail" type="TextureRect" parent="MainLayout/ScrollContainer/SongListMargin/SongList/LastTrainCard/CardLayout" unique_id=1137064627]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("15_rnl63")
+expand_mode = 1
+
+[node name="SongText" type="VBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/LastTrainCard/CardLayout" unique_id=1002242375]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="SongName" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/LastTrainCard/CardLayout/SongText" unique_id=251092993]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 26
+text = "LAST TRAIN BEFORE DAWN"
+horizontal_alignment = 1
+
+[node name="SongSubtitle" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/LastTrainCard/CardLayout/SongText" unique_id=386640386]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 18
+text = "BPM: 96.0  |  GENRE: DARK R&B  |  F# MAJOR"
+vertical_alignment = 1
+
+[node name="SongLockUI" parent="MainLayout/ScrollContainer/SongListMargin/SongList/LastTrainCard" unique_id=1866197637 instance=ExtResource("14_otu50")]
+layout_mode = 2
+
+[node name="FinalCallCard" type="PanelContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList" unique_id=1904104864]
+custom_minimum_size = Vector2(400, 110)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_h55i7")
+
+[node name="CardLayout" type="HBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/FinalCallCard" unique_id=499881906]
+layout_mode = 2
+
+[node name="SongThumbnail" type="TextureRect" parent="MainLayout/ScrollContainer/SongListMargin/SongList/FinalCallCard/CardLayout" unique_id=235593193]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("16_1oyvk")
+expand_mode = 1
+
+[node name="SongText" type="VBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/FinalCallCard/CardLayout" unique_id=303234258]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="SongName" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/FinalCallCard/CardLayout/SongText" unique_id=1748417067]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 26
+text = "FINAL CURTAIN CALL"
+horizontal_alignment = 1
+
+[node name="SongSubtitle" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/FinalCallCard/CardLayout/SongText" unique_id=1783466860]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 18
+text = "BPM: 161.0  |  GENRE: ORCHESTRAL ROCK  |  D MINOR"
+vertical_alignment = 1
+
+[node name="SongLockUI" parent="MainLayout/ScrollContainer/SongListMargin/SongList/FinalCallCard" unique_id=1605685964 instance=ExtResource("14_otu50")]
+layout_mode = 2
+
+[node name="OverdriveCard" type="PanelContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList" unique_id=1526033084]
+custom_minimum_size = Vector2(400, 110)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_h55i7")
+
+[node name="CardLayout" type="HBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/OverdriveCard" unique_id=574092308]
+layout_mode = 2
+
+[node name="SongThumbnail" type="TextureRect" parent="MainLayout/ScrollContainer/SongListMargin/SongList/OverdriveCard/CardLayout" unique_id=2022934361]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("18_2aude")
+expand_mode = 1
+
+[node name="SongText" type="VBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/OverdriveCard/CardLayout" unique_id=1178388854]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="SongName" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/OverdriveCard/CardLayout/SongText" unique_id=1416681384]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 26
+text = "OVERDRIVE"
+horizontal_alignment = 1
+
+[node name="SongSubtitle" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/OverdriveCard/CardLayout/SongText" unique_id=1896001704]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 18
+text = "BPM: 107.0  |  GENRE: NEUROFUNK  |  E♭ MINOR"
+vertical_alignment = 1
+
+[node name="SongLockUI" parent="MainLayout/ScrollContainer/SongListMargin/SongList/OverdriveCard" unique_id=16691671 instance=ExtResource("14_otu50")]
+layout_mode = 2
+
+[node name="ShatteredHaloCard" type="PanelContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList" unique_id=929059424]
+custom_minimum_size = Vector2(400, 110)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_h55i7")
+
+[node name="CardLayout" type="HBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/ShatteredHaloCard" unique_id=899718424]
+layout_mode = 2
+
+[node name="SongThumbnail" type="TextureRect" parent="MainLayout/ScrollContainer/SongListMargin/SongList/ShatteredHaloCard/CardLayout" unique_id=238634173]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("17_ul3ih")
+expand_mode = 1
+
+[node name="SongText" type="VBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/ShatteredHaloCard/CardLayout" unique_id=1088425437]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="SongName" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/ShatteredHaloCard/CardLayout/SongText" unique_id=1659960028]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 26
+text = "SHATTERED HALO"
+horizontal_alignment = 1
+
+[node name="SongSubtitle" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/ShatteredHaloCard/CardLayout/SongText" unique_id=287209095]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 18
+text = "BPM: 126.0  |  GENRE: DARK SYNTH ROCK  |  D MINOR"
+vertical_alignment = 1
+
+[node name="SongLockUI" parent="MainLayout/ScrollContainer/SongListMargin/SongList/ShatteredHaloCard" unique_id=46355107 instance=ExtResource("14_otu50")]
+layout_mode = 2
+
+[node name="StrobeRainCard" type="PanelContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList" unique_id=1983670733]
+custom_minimum_size = Vector2(400, 110)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_h55i7")
+
+[node name="CardLayout" type="HBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/StrobeRainCard" unique_id=2038658686]
+layout_mode = 2
+
+[node name="SongThumbnail" type="TextureRect" parent="MainLayout/ScrollContainer/SongListMargin/SongList/StrobeRainCard/CardLayout" unique_id=93726126]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("21_vefgq")
+expand_mode = 1
+
+[node name="SongText" type="VBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/StrobeRainCard/CardLayout" unique_id=1624650865]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="SongName" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/StrobeRainCard/CardLayout/SongText" unique_id=810508476]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 26
+text = "STROBE RAIN"
+horizontal_alignment = 1
+
+[node name="SongSubtitle" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/StrobeRainCard/CardLayout/SongText" unique_id=801633485]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 18
+text = "BPM: 110.0  |  GENRE: SYNTHWAVE | B MINOR"
+vertical_alignment = 1
+
+[node name="SongLockUI" parent="MainLayout/ScrollContainer/SongListMargin/SongList/StrobeRainCard" unique_id=1556428704 instance=ExtResource("14_otu50")]
+layout_mode = 2
+
+[node name="NightHandoffCard" type="PanelContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList" unique_id=492032006]
+custom_minimum_size = Vector2(400, 110)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_h55i7")
+
+[node name="CardLayout" type="HBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/NightHandoffCard" unique_id=1005227077]
+layout_mode = 2
+
+[node name="SongThumbnail" type="TextureRect" parent="MainLayout/ScrollContainer/SongListMargin/SongList/NightHandoffCard/CardLayout" unique_id=1105970846]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("22_tsdmu")
+expand_mode = 1
+
+[node name="SongText" type="VBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/NightHandoffCard/CardLayout" unique_id=1496756348]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="SongName" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/NightHandoffCard/CardLayout/SongText" unique_id=842175443]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 26
+text = "NIGHT HANDOFF"
+horizontal_alignment = 1
+
+[node name="SongSubtitle" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/NightHandoffCard/CardLayout/SongText" unique_id=181948853]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 18
+text = "BPM: 120.0  |  GENRE: ALTERNATIVE POP | D MINOR"
+vertical_alignment = 1
+
+[node name="SongLockUI" parent="MainLayout/ScrollContainer/SongListMargin/SongList/NightHandoffCard" unique_id=808351361 instance=ExtResource("14_otu50")]
+layout_mode = 2
+
+[node name="NeonAfterImageCard" type="PanelContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList" unique_id=148680011]
+custom_minimum_size = Vector2(400, 110)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_h55i7")
+
+[node name="CardLayout" type="HBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/NeonAfterImageCard" unique_id=1591522979]
+layout_mode = 2
+
+[node name="SongThumbnail" type="TextureRect" parent="MainLayout/ScrollContainer/SongListMargin/SongList/NeonAfterImageCard/CardLayout" unique_id=2012958736]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("23_8fkps")
+expand_mode = 1
+
+[node name="SongText" type="VBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/NeonAfterImageCard/CardLayout" unique_id=1803366073]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="SongName" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/NeonAfterImageCard/CardLayout/SongText" unique_id=986688356]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 26
+text = "NEON AFTERIMAGE"
+horizontal_alignment = 1
+
+[node name="SongSubtitle" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/NeonAfterImageCard/CardLayout/SongText" unique_id=1509493091]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 18
+text = "BPM: 144.0  |  GENRE: FUTURE FUNK | C♯ MINOR"
+vertical_alignment = 1
+
+[node name="SongLockUI" parent="MainLayout/ScrollContainer/SongListMargin/SongList/NeonAfterImageCard" unique_id=1624910079 instance=ExtResource("14_otu50")]
+layout_mode = 2
+
+[node name="FinalOverdriveCard" type="PanelContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList" unique_id=331506534]
+custom_minimum_size = Vector2(400, 110)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_h55i7")
+
+[node name="CardLayout" type="HBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/FinalOverdriveCard" unique_id=1805711674]
+layout_mode = 2
+
+[node name="SongThumbnail" type="TextureRect" parent="MainLayout/ScrollContainer/SongListMargin/SongList/FinalOverdriveCard/CardLayout" unique_id=1638158380]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("24_xxsld")
+expand_mode = 1
+
+[node name="SongText" type="VBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/FinalOverdriveCard/CardLayout" unique_id=712583524]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="SongName" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/FinalOverdriveCard/CardLayout/SongText" unique_id=71359653]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 26
+text = "NIGHT HANDOFF"
+horizontal_alignment = 1
+
+[node name="SongSubtitle" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/FinalOverdriveCard/CardLayout/SongText" unique_id=482461657]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 18
+text = "BPM: 117.0  |  GENRE: ELECTRONIC | F MINOR"
+vertical_alignment = 1
+
+[node name="SongLockUI" parent="MainLayout/ScrollContainer/SongListMargin/SongList/FinalOverdriveCard" unique_id=1970416154 instance=ExtResource("14_otu50")]
+layout_mode = 2
+
+[node name="WrongSideOfTheGlassCard" type="PanelContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList" unique_id=665810846]
+custom_minimum_size = Vector2(400, 110)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_h55i7")
+
+[node name="CardLayout" type="HBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/WrongSideOfTheGlassCard" unique_id=1559544373]
+layout_mode = 2
+
+[node name="SongThumbnail" type="TextureRect" parent="MainLayout/ScrollContainer/SongListMargin/SongList/WrongSideOfTheGlassCard/CardLayout" unique_id=1914727088]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("25_xxsld")
+expand_mode = 1
+
+[node name="SongText" type="VBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/WrongSideOfTheGlassCard/CardLayout" unique_id=1335778763]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="SongName" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/WrongSideOfTheGlassCard/CardLayout/SongText" unique_id=1413135225]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 26
+text = "WRONG SIDE OF THE GLASS"
+horizontal_alignment = 1
+
+[node name="SongSubtitle" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/WrongSideOfTheGlassCard/CardLayout/SongText" unique_id=1675834735]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 18
+text = "BPM: 100.0  |  GENRE: J-ROCK | B♭ MINOR"
+vertical_alignment = 1
+
+[node name="SongLockUI" parent="MainLayout/ScrollContainer/SongListMargin/SongList/WrongSideOfTheGlassCard" unique_id=1136379752 instance=ExtResource("14_otu50")]
+layout_mode = 2
+
+[node name="MaskFrequency" type="PanelContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList" unique_id=1604091886]
+custom_minimum_size = Vector2(400, 110)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_h55i7")
+
+[node name="CardLayout" type="HBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/MaskFrequency" unique_id=1607030385]
+layout_mode = 2
+
+[node name="SongThumbnail" type="TextureRect" parent="MainLayout/ScrollContainer/SongListMargin/SongList/MaskFrequency/CardLayout" unique_id=1269001479]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("26_n0u2f")
+expand_mode = 1
+
+[node name="SongText" type="VBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/MaskFrequency/CardLayout" unique_id=708118390]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="SongName" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/MaskFrequency/CardLayout/SongText" unique_id=2135035539]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 26
+text = "MASK FREQUENCY"
+horizontal_alignment = 1
+
+[node name="SongSubtitle" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/MaskFrequency/CardLayout/SongText" unique_id=1435328987]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 18
+text = "BPM: 128.0  |  GENRE: ELECTRO HOUSE | E MINOR"
+vertical_alignment = 1
+
+[node name="SongLockUI" parent="MainLayout/ScrollContainer/SongListMargin/SongList/MaskFrequency" unique_id=356349950 instance=ExtResource("14_otu50")]
+layout_mode = 2
+
+[node name="IronMask" type="PanelContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList" unique_id=1458153020]
+custom_minimum_size = Vector2(400, 110)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_h55i7")
+
+[node name="CardLayout" type="HBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/IronMask" unique_id=781965195]
+layout_mode = 2
+
+[node name="SongThumbnail" type="TextureRect" parent="MainLayout/ScrollContainer/SongListMargin/SongList/IronMask/CardLayout" unique_id=1270357901]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("27_l0e4l")
+expand_mode = 1
+
+[node name="SongText" type="VBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/IronMask/CardLayout" unique_id=1043995398]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="SongName" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/IronMask/CardLayout/SongText" unique_id=98086135]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 26
+text = "IRON MASK"
+horizontal_alignment = 1
+
+[node name="SongSubtitle" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/IronMask/CardLayout/SongText" unique_id=145938153]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 18
+text = "BPM: 150.0  |  GENRE: HARD ROCK | D MINOR"
+vertical_alignment = 1
+
+[node name="SongLockUI" parent="MainLayout/ScrollContainer/SongListMargin/SongList/IronMask" unique_id=1356080782 instance=ExtResource("14_otu50")]
+layout_mode = 2
+
+[node name="RooftopGetaway" type="PanelContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList" unique_id=264767041]
+custom_minimum_size = Vector2(400, 110)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_h55i7")
+
+[node name="CardLayout" type="HBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/RooftopGetaway" unique_id=1337875561]
+layout_mode = 2
+
+[node name="SongThumbnail" type="TextureRect" parent="MainLayout/ScrollContainer/SongListMargin/SongList/RooftopGetaway/CardLayout" unique_id=1472744799]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("26_esite")
+expand_mode = 1
+
+[node name="SongText" type="VBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/RooftopGetaway/CardLayout" unique_id=1920544210]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="SongName" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/RooftopGetaway/CardLayout/SongText" unique_id=986598146]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 26
+text = "ROOFTOP GETAWAY"
+horizontal_alignment = 1
+
+[node name="SongSubtitle" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/RooftopGetaway/CardLayout/SongText" unique_id=1854682131]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 18
+text = "BPM: 125.0  |  GENRE: CITY-POP | D MINOR"
+vertical_alignment = 1
+
+[node name="SongLockUI" parent="MainLayout/ScrollContainer/SongListMargin/SongList/RooftopGetaway" unique_id=256734950 instance=ExtResource("14_otu50")]
+layout_mode = 2
+
+[node name="QuietExit" type="PanelContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList" unique_id=483915066]
+custom_minimum_size = Vector2(400, 110)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_h55i7")
+
+[node name="CardLayout" type="HBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/QuietExit" unique_id=2066636887]
+layout_mode = 2
+
+[node name="SongThumbnail" type="TextureRect" parent="MainLayout/ScrollContainer/SongListMargin/SongList/QuietExit/CardLayout" unique_id=1607825843]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("27_ix2lb")
+expand_mode = 1
+
+[node name="SongText" type="VBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/QuietExit/CardLayout" unique_id=1118258162]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="SongName" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/QuietExit/CardLayout/SongText" unique_id=2126944372]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 26
+text = "QUIET EXIT"
+horizontal_alignment = 1
+
+[node name="SongSubtitle" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/QuietExit/CardLayout/SongText" unique_id=336904594]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 18
+text = "BPM: 81.0  |  GENRE: PIANO ROCK | C MINOR"
+vertical_alignment = 1
+
+[node name="SongLockUI" parent="MainLayout/ScrollContainer/SongListMargin/SongList/QuietExit" unique_id=647297008 instance=ExtResource("14_otu50")]
+layout_mode = 2
+
+[node name="SmokeAndMirrors" type="PanelContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList" unique_id=2040376755]
+custom_minimum_size = Vector2(400, 110)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_h55i7")
+
+[node name="CardLayout" type="HBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/SmokeAndMirrors" unique_id=256852683]
+layout_mode = 2
+
+[node name="SongThumbnail" type="TextureRect" parent="MainLayout/ScrollContainer/SongListMargin/SongList/SmokeAndMirrors/CardLayout" unique_id=509813988]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("30_7qa51")
+expand_mode = 1
+
+[node name="SongText" type="VBoxContainer" parent="MainLayout/ScrollContainer/SongListMargin/SongList/SmokeAndMirrors/CardLayout" unique_id=203522359]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="SongName" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/SmokeAndMirrors/CardLayout/SongText" unique_id=1088719495]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("1_kjvwo")
+theme_override_font_sizes/font_size = 26
+text = "SMOKE AND MIRRORS"
+horizontal_alignment = 1
+
+[node name="SongSubtitle" type="Label" parent="MainLayout/ScrollContainer/SongListMargin/SongList/SmokeAndMirrors/CardLayout/SongText" unique_id=1459831374]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_f7aea")
+theme_override_font_sizes/font_size = 18
+text = "BPM: 95.0  |  GENRE: BOOM-BAP FUNK | A MINOR"
+vertical_alignment = 1
+
+[node name="SongLockUI" parent="MainLayout/ScrollContainer/SongListMargin/SongList/SmokeAndMirrors" unique_id=1113171771 instance=ExtResource("14_otu50")]
+layout_mode = 2
+
+[node name="MenuOverlay" type="ColorRect" parent="." unique_id=1191192345]
+visible = false
+z_index = 100
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5372549)
+
+[node name="TopBar" type="Control" parent="." unique_id=938310255]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="BackButton" type="Button" parent="TopBar" unique_id=1708356088]
+z_index = 1
+texture_filter = 1
+layout_mode = 0
+offset_left = 40.0
+offset_top = 20.0
+offset_right = 120.0
+offset_bottom = 70.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_3xd07")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_dwbtc")
+theme_override_styles/hover = SubResource("StyleBoxTexture_6fhyq")
+
+[node name="MenuButton" type="Button" parent="TopBar" unique_id=1391294655]
+z_index = 110
+texture_filter = 1
+layout_mode = 0
+offset_left = 1177.0
+offset_top = 21.0
+offset_right = 1250.0
+offset_bottom = 77.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_ub8el")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_drji7")
+theme_override_styles/hover = SubResource("StyleBoxTexture_e0kqf")
+
+[node name="MenuPanel" type="Control" parent="." unique_id=50665838]
+z_index = 101
+anchors_preset = 0
+offset_left = 930.0
+offset_top = 73.0
+offset_right = 1240.0
+offset_bottom = 433.0
+
+[node name="PanelBackground" type="TextureRect" parent="MenuPanel" unique_id=1515113303]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -9.0
+offset_top = -19.0
+offset_right = -9.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("18_fnb7a")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MenuPanel" unique_id=878931542]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 47.0
+offset_top = 62.00004
+offset_right = -63.0
+offset_bottom = 2.0000305
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 0.055410862
+offset_transform_enabled = true
+theme_override_constants/separation = 8
+
+[node name="SettingsButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=863759883]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_xjr1u")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_4oexd")
+theme_override_styles/hover = SubResource("StyleBoxTexture_k6kyl")
+
+[node name="MainMenuButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=1151339213]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_pd52e")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_2a80n")
+theme_override_styles/hover = SubResource("StyleBoxTexture_gy22s")
+
+[node name="RecordsButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=2005307136]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_6nw7k")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_cjyub")
+theme_override_styles/hover = SubResource("StyleBoxTexture_dnvbp")
+
+[node name="CloseButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=1877022046]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_kxhhx")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_fnb7a")
+theme_override_styles/hover = SubResource("StyleBoxTexture_aanpu")
+
+[connection signal="pressed" from="MainLayout/SongInfo/PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="TopBar/BackButton" to="." method="_on_back_button_pressed"]
+[connection signal="pressed" from="TopBar/MenuButton" to="." method="_on_menu_button_pressed"]
+[connection signal="pressed" from="MenuPanel/VBoxContainer/SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="MenuPanel/VBoxContainer/MainMenuButton" to="." method="_on_main_menu_button_pressed"]
+[connection signal="pressed" from="MenuPanel/VBoxContainer/RecordsButton" to="." method="_on_records_button_pressed"]
+[connection signal="pressed" from="MenuPanel/VBoxContainer/CloseButton" to="." method="_on_close_button_pressed"]

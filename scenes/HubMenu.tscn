@@ -1,0 +1,702 @@
+[gd_scene format=3 uid="uid://bxs7oxtonnmo7"]
+
+[ext_resource type="Texture2D" uid="uid://kvtvwih5utac" path="res://assets/characters/masked_thief.png" id="1_0b055"]
+[ext_resource type="Script" uid="uid://biki1t1nx3iv4" path="res://scripts/Hubmenu.gd" id="1_4sfnl"]
+[ext_resource type="PackedScene" uid="uid://da0j5da56gocp" path="res://scenes/ui/EchoCounter.tscn" id="1_srph8"]
+[ext_resource type="Texture2D" uid="uid://uqx8o1q0n25x" path="res://assets/characters/transparentchara.png" id="2_ax6ea"]
+[ext_resource type="Texture2D" uid="uid://dgusefv06igr" path="res://assets/backgrounds/slashart.png" id="2_chw46"]
+[ext_resource type="Texture2D" uid="uid://dlygm5xk2l4g1" path="res://assets/UI/menuburganimation/sprite_01.png" id="2_dwxpx"]
+[ext_resource type="FontFile" uid="uid://dyya3oocpfxc8" path="res://assets/fonts/rajdhani.bold.ttf" id="2_foaxu"]
+[ext_resource type="Texture2D" uid="uid://vxnj3thnrxpy" path="res://assets/UI/menuburganimation/sprite_03.png" id="3_kbuge"]
+[ext_resource type="Texture2D" uid="uid://brsflpg116tl3" path="res://assets/UI/echoplate.png" id="4_egnm6"]
+[ext_resource type="Texture2D" uid="uid://dbx4dqalq4vey" path="res://assets/UI/menuburganimation/sprite_02.png" id="4_foaxu"]
+[ext_resource type="Texture2D" uid="uid://cf41o7ra8uvl3" path="res://assets/UI/PlayShopButton/sprite_09.png" id="6_4sfnl"]
+[ext_resource type="Texture2D" uid="uid://s0oumdar18le" path="res://assets/UI/PlayShopButton/sprite_06.png" id="6_lpqt1"]
+[ext_resource type="Texture2D" uid="uid://cj6eg16yo5qap" path="res://assets/UI/PlayShopButton/sprite_04.png" id="7_ao0vr"]
+[ext_resource type="Texture2D" uid="uid://c0057aguc07dm" path="res://assets/UI/menupanelui.png" id="7_hx3wf"]
+[ext_resource type="Texture2D" uid="uid://b7g738fdm3cn5" path="res://assets/UI/menupanelbuttonui/sprite_01.png" id="8_0b055"]
+[ext_resource type="Texture2D" uid="uid://76lqw87sv1pe" path="res://assets/UI/PlayShopButton/sprite_01.png" id="8_s3l8b"]
+[ext_resource type="Texture2D" uid="uid://djqtb4a71co1v" path="res://assets/UI/menupanelbuttonui/sprite_03.png" id="9_ax6ea"]
+[ext_resource type="Texture2D" uid="uid://dal5p83ahai68" path="res://assets/UI/PlayShopButton/sprite_07.png" id="9_lpqt1"]
+[ext_resource type="Texture2D" uid="uid://dobgxi26tohqr" path="res://assets/UI/PlayShopButton/sprite_03.png" id="10_cud4y"]
+[ext_resource type="Texture2D" uid="uid://dpid5evjxa750" path="res://assets/UI/menupanelbuttonui/sprite_02.png" id="10_vb4e5"]
+[ext_resource type="Texture2D" uid="uid://dcbmhhepuu41c" path="res://assets/UI/menupanelbuttonui/sprite_07.png" id="11_fqhp2"]
+[ext_resource type="Texture2D" uid="uid://b7idimrvtcspn" path="res://assets/UI/menupanelbuttonui/sprite_09.png" id="12_chw46"]
+[ext_resource type="Texture2D" uid="uid://225hi15r13li" path="res://assets/UI/menupanelbuttonui/sprite_08.png" id="13_egnm6"]
+[ext_resource type="Texture2D" uid="uid://prfha0s3slqu" path="res://assets/UI/menupanelbuttonui/sprite_04.png" id="14_c1mxd"]
+[ext_resource type="Texture2D" uid="uid://c4rwhj822mygj" path="res://assets/UI/menupanelbuttonui/sprite_06.png" id="15_21uam"]
+[ext_resource type="Texture2D" uid="uid://djf12751l86ge" path="res://assets/UI/menupanelbuttonui/sprite_05.png" id="16_ik7f8"]
+[ext_resource type="Texture2D" uid="uid://cjelgq16mnu6" path="res://assets/UI/menupanelbuttonui/sprite_10.png" id="17_4sfnl"]
+[ext_resource type="Texture2D" uid="uid://iut0de8vknxq" path="res://assets/UI/menupanelbuttonui/sprite_16.png" id="18_4ywtj"]
+[ext_resource type="Texture2D" uid="uid://bxjwb0bqiek7d" path="res://assets/UI/menupanelbuttonui/sprite_12.png" id="18_lpqt1"]
+[ext_resource type="Texture2D" uid="uid://cvfilbj5mtc2r" path="res://assets/UI/menupanelbuttonui/sprite_11.png" id="19_ao0vr"]
+[ext_resource type="Texture2D" uid="uid://c4awhwseca5ah" path="res://assets/UI/menupanelbuttonui/sprite_13.png" id="19_cud4y"]
+[ext_resource type="Texture2D" uid="uid://kxigo2k6px17" path="res://assets/UI/menupanelbuttonui/sprite_18.png" id="19_ql61d"]
+[ext_resource type="Texture2D" uid="uid://ux15uwpcgs2f" path="res://assets/UI/menupanelbuttonui/sprite_17.png" id="20_ejjtu"]
+[ext_resource type="Texture2D" uid="uid://novyybwt6wgc" path="res://assets/UI/menupanelbuttonui/sprite_15.png" id="20_ql61d"]
+[ext_resource type="Texture2D" uid="uid://cvgbjhfx25xuy" path="res://assets/UI/menupanelbuttonui/sprite_14.png" id="21_ejjtu"]
+[ext_resource type="Texture2D" uid="uid://c355htqn6dxr0" path="res://assets/UI/player-codename-overlay.png" id="36_ejjtu"]
+[ext_resource type="FontFile" uid="uid://bgxk0p6ddpfub" path="res://assets/fonts/BebasNeue-Regular.ttf" id="37_j7nbg"]
+[ext_resource type="FontFile" uid="uid://geudg5nxd8v3" path="res://assets/fonts/orbitron.bold.ttf" id="38_eswwh"]
+[ext_resource type="Texture2D" uid="uid://batccyebrafcg" path="res://assets/UI/EchoCoin.png" id="39_eswwh"]
+[ext_resource type="Texture2D" uid="uid://bgtpxd864hs23" path="res://assets/UI/menupanelbuttonui/cancel1.png" id="40_jwn3h"]
+[ext_resource type="Texture2D" uid="uid://cj3244gd7ch4m" path="res://assets/UI/menupanelbuttonui/cancel3.png" id="41_eckb6"]
+[ext_resource type="Texture2D" uid="uid://u7aytimfirvs" path="res://assets/UI/menupanelbuttonui/cancel2.png" id="42_21doy"]
+[ext_resource type="Texture2D" uid="uid://bpsolctio4wqt" path="res://assets/UI/menupanelbuttonui/confirm1.png" id="43_e4b4s"]
+[ext_resource type="Texture2D" uid="uid://b8o5g1cqh3qs4" path="res://assets/UI/menupanelbuttonui/confirm3.png" id="44_80hpa"]
+[ext_resource type="Texture2D" uid="uid://csfgfgkegbip5" path="res://assets/UI/menupanelbuttonui/confirm2.png" id="45_gm2cl"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5pajh"]
+texture = ExtResource("10_cud4y")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_a8gd2"]
+texture = ExtResource("6_4sfnl")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j7ex8"]
+texture = ExtResource("6_lpqt1")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_c1mxd"]
+texture = ExtResource("8_s3l8b")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_21uam"]
+texture = ExtResource("9_lpqt1")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ik7f8"]
+texture = ExtResource("7_ao0vr")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_o8637"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cobnw"]
+texture = ExtResource("2_dwxpx")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_onve5"]
+texture = ExtResource("3_kbuge")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kbuge"]
+texture = ExtResource("4_foaxu")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8ou08"]
+texture = ExtResource("18_4ywtj")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jwn3h"]
+texture = ExtResource("19_ql61d")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iagow"]
+texture = ExtResource("20_ejjtu")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gy80o"]
+texture = ExtResource("19_cud4y")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4dbri"]
+texture = ExtResource("20_ql61d")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_87pfo"]
+texture = ExtResource("21_ejjtu")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_s3l8b"]
+texture = ExtResource("8_0b055")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4ywtj"]
+texture = ExtResource("9_ax6ea")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cud4y"]
+texture = ExtResource("10_vb4e5")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ql61d"]
+texture = ExtResource("11_fqhp2")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ejjtu"]
+texture = ExtResource("12_chw46")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_exmt5"]
+texture = ExtResource("13_egnm6")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j7nbg"]
+texture = ExtResource("14_c1mxd")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_eswwh"]
+texture = ExtResource("15_21uam")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_e5yxn"]
+texture = ExtResource("16_ik7f8")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wugsy"]
+texture = ExtResource("17_4sfnl")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_c56q2"]
+texture = ExtResource("18_lpqt1")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ndqwq"]
+texture = ExtResource("19_ao0vr")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jq8tk"]
+texture = ExtResource("36_ejjtu")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_eckb6"]
+texture = ExtResource("17_4sfnl")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_e4b4s"]
+texture = ExtResource("18_lpqt1")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_21doy"]
+texture = ExtResource("19_ao0vr")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_80hpa"]
+texture = ExtResource("36_ejjtu")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p477x"]
+bg_color = Color(0.039215688, 0.05490196, 0.15294118, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0, 0, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5b1ar"]
+bg_color = Color(0.06666667, 0.101960786, 0.20784314, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.33333334, 0.33333334, 0.33333334, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yeu6v"]
+bg_color = Color(0.039215688, 0.05490196, 0.15294118, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.8392157, 0.039215688, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6fhyq"]
+texture = ExtResource("40_jwn3h")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_h83rl"]
+texture = ExtResource("41_eckb6")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dwbtc"]
+texture = ExtResource("42_21doy")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j0ogg"]
+texture = ExtResource("43_e4b4s")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jcwe0"]
+texture = ExtResource("44_80hpa")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_t7n2i"]
+texture = ExtResource("45_gm2cl")
+
+[node name="HubMenu" type="Control" unique_id=983378120]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4sfnl")
+
+[node name="Background" type="TextureRect" parent="." unique_id=373577567]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_0b055")
+expand_mode = 3
+flip_h = true
+
+[node name="SlashArt" type="TextureRect" parent="." unique_id=1968688835]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_chw46")
+expand_mode = 1
+
+[node name="Character" type="TextureRect" parent="." unique_id=199254303]
+modulate = Color(1, 1, 1, 0.61960787)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_ax6ea")
+expand_mode = 1
+flip_h = true
+
+[node name="DarkOverlay" type="ColorRect" parent="." unique_id=1006493604]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.019607844, 0.019607844, 0.078431375, 0.101960786)
+
+[node name="BottomNavigation" type="Control" parent="." unique_id=461682948]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="PlayButton" type="Button" parent="BottomNavigation" unique_id=1902845106]
+z_index = 1
+layout_mode = 0
+offset_left = 998.0
+offset_top = 596.0
+offset_right = 1280.0
+offset_bottom = 720.0
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxTexture_5pajh")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_a8gd2")
+theme_override_styles/hover = SubResource("StyleBoxTexture_j7ex8")
+
+[node name="ShopButton" type="Button" parent="BottomNavigation" unique_id=760065934]
+layout_mode = 0
+offset_left = 833.0
+offset_top = 636.0
+offset_right = 1013.0
+offset_bottom = 720.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxTexture_c1mxd")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_21uam")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ik7f8")
+
+[node name="MenuOverlay" type="ColorRect" parent="." unique_id=1081887814]
+visible = false
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.5372549)
+
+[node name="TopBar" type="Control" parent="." unique_id=78036358]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 140.0
+grow_horizontal = 2
+mouse_filter = 1
+
+[node name="NamePanel" type="TextureRect" parent="TopBar" unique_id=232260295]
+layout_mode = 0
+offset_left = 19.0
+offset_top = -12.999998
+offset_right = 319.0
+offset_bottom = 96.26877
+rotation = 0.090957224
+texture = ExtResource("4_egnm6")
+expand_mode = 1
+
+[node name="PlayerNameLabel" type="Label" parent="TopBar/NamePanel" unique_id=1633894114]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -47.5
+offset_top = -17.000385
+offset_right = 43.5
+offset_bottom = 22.999619
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -0.083885044
+theme_override_fonts/font = ExtResource("2_foaxu")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxTexture_o8637")
+text = "Shiiki"
+vertical_alignment = 1
+
+[node name="EchoCounter" parent="TopBar" unique_id=733650484 instance=ExtResource("1_srph8")]
+layout_mode = 1
+offset_left = 940.0
+offset_top = 23.0
+offset_right = -100.0
+offset_bottom = -53.0
+
+[node name="MenuButton" type="Button" parent="TopBar" unique_id=2020584101]
+z_index = 3
+texture_filter = 1
+layout_mode = 0
+offset_left = 1177.0
+offset_top = 21.0
+offset_right = 1250.0
+offset_bottom = 77.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_cobnw")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_onve5")
+theme_override_styles/hover = SubResource("StyleBoxTexture_kbuge")
+
+[node name="MenuPanel" type="Control" parent="." unique_id=1235907419]
+visible = false
+z_index = 1
+anchors_preset = 0
+offset_left = 930.0
+offset_top = 73.0
+offset_right = 1240.0
+offset_bottom = 433.0
+mouse_filter = 2
+
+[node name="PanelBackground" type="TextureRect" parent="MenuPanel" unique_id=653131665]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -3.0
+offset_top = -30.0
+offset_right = -4.0
+offset_bottom = 125.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("7_hx3wf")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MenuPanel" unique_id=1600616599]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 50.0
+offset_top = 78.0
+offset_right = -60.0
+offset_bottom = 58.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 0.055410862
+offset_transform_enabled = true
+theme_override_constants/separation = 8
+
+[node name="ProfileButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=698739216]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 17
+theme_override_styles/normal = SubResource("StyleBoxTexture_8ou08")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jwn3h")
+theme_override_styles/hover = SubResource("StyleBoxTexture_iagow")
+
+[node name="ChangeNameButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=360132413]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+theme_override_styles/normal = SubResource("StyleBoxTexture_gy80o")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_4dbri")
+theme_override_styles/hover = SubResource("StyleBoxTexture_87pfo")
+
+[node name="SettingsButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=2021777305]
+z_index = 2
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_s3l8b")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_4ywtj")
+theme_override_styles/hover = SubResource("StyleBoxTexture_cud4y")
+
+[node name="MainMenuButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=761854919]
+z_index = 2
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_ql61d")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_ejjtu")
+theme_override_styles/hover = SubResource("StyleBoxTexture_exmt5")
+
+[node name="RecordsButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=900364766]
+z_index = 2
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_j7nbg")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_eswwh")
+theme_override_styles/hover = SubResource("StyleBoxTexture_e5yxn")
+
+[node name="CloseButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=1435306087]
+z_index = 2
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_wugsy")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_c56q2")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ndqwq")
+
+[node name="ProfileOverlay" type="Control" parent="." unique_id=653843196]
+visible = false
+z_index = 3
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="ProfileOverlay" unique_id=598936778]
+z_index = 3
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.7254902)
+
+[node name="ProfilePanel" type="PanelContainer" parent="ProfileOverlay" unique_id=525730826]
+z_index = 4
+custom_minimum_size = Vector2(500, 300)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -295.5
+offset_top = -194.5
+offset_right = 295.5
+offset_bottom = 194.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_jq8tk")
+
+[node name="MarginContainer" type="MarginContainer" parent="ProfileOverlay/ProfilePanel" unique_id=1960683147]
+layout_mode = 2
+theme_override_constants/margin_top = 30
+
+[node name="TitleLabel" type="Label" parent="ProfileOverlay/ProfilePanel/MarginContainer" unique_id=986831442]
+z_index = 5
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("37_j7nbg")
+theme_override_font_sizes/font_size = 44
+text = "PLAYER PROFILE"
+
+[node name="PlayerNameLabel" type="Label" parent="ProfileOverlay" unique_id=1057993710]
+z_index = 5
+layout_mode = 0
+offset_left = 425.0
+offset_top = 268.0
+offset_right = 738.0
+offset_bottom = 313.0
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("38_eswwh")
+text = "CODENAME: "
+
+[node name="PlayerName" type="Label" parent="ProfileOverlay" unique_id=1944413935]
+z_index = 5
+layout_mode = 0
+offset_left = 674.0
+offset_top = 263.0
+offset_right = 794.0
+offset_bottom = 303.0
+size_flags_horizontal = 8
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("2_foaxu")
+theme_override_font_sizes/font_size = 39
+text = "PLAYER"
+
+[node name="EchoLabel" type="Label" parent="ProfileOverlay" unique_id=388177795]
+z_index = 5
+layout_mode = 0
+offset_left = 425.0
+offset_top = 327.0
+offset_right = 548.0
+offset_bottom = 372.0
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("38_eswwh")
+text = "ECHO:"
+
+[node name="EchoImg" type="TextureRect" parent="ProfileOverlay" unique_id=268052789]
+z_index = 4
+layout_mode = 0
+offset_left = 559.0
+offset_top = 321.0
+offset_right = 599.0
+offset_bottom = 361.0
+texture = ExtResource("39_eswwh")
+expand_mode = 1
+
+[node name="Echo" type="Label" parent="ProfileOverlay" unique_id=2028067381]
+z_index = 5
+layout_mode = 0
+offset_left = 611.0
+offset_top = 323.0
+offset_right = 734.0
+offset_bottom = 369.0
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("2_foaxu")
+theme_override_font_sizes/font_size = 40
+text = "0"
+
+[node name="SongsUnlockedLabel" type="Label" parent="ProfileOverlay" unique_id=774873145]
+z_index = 5
+layout_mode = 0
+offset_left = 425.0
+offset_top = 391.0
+offset_right = 781.0
+offset_bottom = 436.0
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("38_eswwh")
+text = "SONGS UNLOCKED:"
+
+[node name="SongsUnlocked" type="Label" parent="ProfileOverlay" unique_id=762585069]
+z_index = 5
+layout_mode = 0
+offset_left = 800.0
+offset_top = 388.0
+offset_right = 859.0
+offset_bottom = 433.0
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("2_foaxu")
+theme_override_font_sizes/font_size = 40
+text = "0"
+
+[node name="ProfileCloseButton" type="Button" parent="ProfileOverlay" unique_id=1081443414]
+z_index = 5
+layout_mode = 0
+offset_left = 564.0
+offset_top = 451.0
+offset_right = 713.0
+offset_bottom = 512.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_eckb6")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_e4b4s")
+theme_override_styles/hover = SubResource("StyleBoxTexture_21doy")
+
+[node name="ChangeNameOverlay" type="Control" parent="." unique_id=1531306999]
+visible = false
+z_index = 8
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="ChangeNameOverlay" unique_id=281578839]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.7254902)
+
+[node name="ChangeNamePanel" type="PanelContainer" parent="ChangeNameOverlay" unique_id=808384139]
+custom_minimum_size = Vector2(500, 300)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -295.5
+offset_top = -194.5
+offset_right = 295.5
+offset_bottom = 194.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_80hpa")
+
+[node name="MarginContainer" type="MarginContainer" parent="ChangeNameOverlay/ChangeNamePanel" unique_id=699112068]
+layout_mode = 2
+theme_override_constants/margin_top = 30
+
+[node name="TitleLabel" type="Label" parent="ChangeNameOverlay/ChangeNamePanel/MarginContainer" unique_id=1369562921]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_foaxu")
+theme_override_font_sizes/font_size = 44
+text = "CHANGE CODENAME"
+uppercase = true
+
+[node name="CurrentNameLabel" type="Label" parent="ChangeNameOverlay" unique_id=2088347219]
+layout_mode = 0
+offset_left = 424.0
+offset_top = 279.0
+offset_right = 705.0
+offset_bottom = 302.0
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.72156864, 0.72156864, 0.72156864, 1)
+theme_override_fonts/font = ExtResource("38_eswwh")
+theme_override_font_sizes/font_size = 22
+text = "CURRENT CODENAME:"
+
+[node name="CurrentName" type="Label" parent="ChangeNameOverlay" unique_id=1863032529]
+layout_mode = 0
+offset_left = 720.0
+offset_top = 275.0
+offset_right = 938.0
+offset_bottom = 305.0
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_foaxu")
+theme_override_font_sizes/font_size = 29
+text = "Shiiki"
+
+[node name="NameInput" type="LineEdit" parent="ChangeNameOverlay" unique_id=1233325076]
+custom_minimum_size = Vector2(0, 45)
+layout_mode = 0
+offset_left = 405.0
+offset_top = 320.0
+offset_right = 877.0
+offset_bottom = 381.0
+theme_override_fonts/font = ExtResource("2_foaxu")
+theme_override_styles/normal = SubResource("StyleBoxFlat_p477x")
+theme_override_styles/read_only = SubResource("StyleBoxFlat_5b1ar")
+theme_override_styles/focus = SubResource("StyleBoxFlat_yeu6v")
+text = "ENTER NEW CODENAME"
+alignment = 1
+max_length = 20
+
+[node name="CancelButton" type="Button" parent="ChangeNameOverlay" unique_id=1666905595]
+layout_mode = 0
+offset_left = 440.0
+offset_top = 406.0
+offset_right = 589.0
+offset_bottom = 467.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_6fhyq")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_h83rl")
+theme_override_styles/hover = SubResource("StyleBoxTexture_dwbtc")
+
+[node name="ConfirmButton" type="Button" parent="ChangeNameOverlay" unique_id=633917561]
+layout_mode = 0
+offset_left = 683.0
+offset_top = 406.0
+offset_right = 832.0
+offset_bottom = 467.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_j0ogg")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jcwe0")
+theme_override_styles/hover = SubResource("StyleBoxTexture_t7n2i")
+
+[connection signal="pressed" from="BottomNavigation/PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="BottomNavigation/ShopButton" to="." method="_on_shop_button_pressed"]
+[connection signal="pressed" from="TopBar/MenuButton" to="." method="_on_menu_button_pressed"]
+[connection signal="pressed" from="MenuPanel/VBoxContainer/ProfileButton" to="." method="_on_profile_button_pressed"]
+[connection signal="pressed" from="MenuPanel/VBoxContainer/ChangeNameButton" to="." method="_on_change_name_button_pressed"]
+[connection signal="pressed" from="MenuPanel/VBoxContainer/SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="MenuPanel/VBoxContainer/MainMenuButton" to="." method="_on_main_menu_button_pressed"]
+[connection signal="pressed" from="MenuPanel/VBoxContainer/RecordsButton" to="." method="_on_records_button_pressed"]
+[connection signal="pressed" from="MenuPanel/VBoxContainer/CloseButton" to="." method="_on_close_button_pressed"]
+[connection signal="pressed" from="ProfileOverlay/ProfileCloseButton" to="." method="_on_profile_close_button_pressed"]
+[connection signal="pressed" from="ChangeNameOverlay/CancelButton" to="." method="_on_cancel_button_pressed"]
+[connection signal="pressed" from="ChangeNameOverlay/ConfirmButton" to="." method="_on_confirm_button_pressed"]

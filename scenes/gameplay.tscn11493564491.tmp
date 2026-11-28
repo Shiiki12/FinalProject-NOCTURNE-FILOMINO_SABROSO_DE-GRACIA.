@@ -1,0 +1,258 @@
+[gd_scene format=3 uid="uid://cb4mqjsock8rf"]
+
+[ext_resource type="Script" uid="uid://d2r6srfkiq7ic" path="res://scripts/gameplay.gd" id="1_7biu0"]
+[ext_resource type="Texture2D" uid="uid://w58putq4ifak" path="res://assets/UI/score.png" id="2_ct7aa"]
+[ext_resource type="FontFile" uid="uid://geudg5nxd8v3" path="res://assets/fonts/orbitron.bold.ttf" id="2_l1v76"]
+[ext_resource type="AudioStream" uid="uid://c6rlxn5yfmbws" path="res://audio/songs/Phantom Thief Call.mp3" id="3_l1v76"]
+[ext_resource type="Script" uid="uid://dkvl8ne01j6ma" path="res://scripts/score_image.gd" id="3_ocj2s"]
+[ext_resource type="Texture2D" uid="uid://bgo04xq636lu6" path="res://assets/UI/keys.png" id="5_din8e"]
+[ext_resource type="Script" uid="uid://dlynuke7bjmsl" path="res://scripts/key_ui.gd" id="6_4bh5q"]
+[ext_resource type="Texture2D" uid="uid://bkiavnr5q6xid" path="res://assets/UI/judgementlabel.png" id="7_e124b"]
+[ext_resource type="Script" uid="uid://cu22ss0wcas4k" path="res://scripts/judgement_image.gd" id="8_101mb"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3xd07"]
+atlas = ExtResource("7_e124b")
+region = Rect2(14, 88, 223, 107)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3xd07"]
+size = Vector2(440, 40)
+
+[node name="GamePlay" type="Control" unique_id=489759960]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7biu0")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=578898263]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_right = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.039215688, 0.05490196, 0.15294118, 1)
+
+[node name="Lane1" type="ColorRect" parent="." unique_id=830678921]
+layout_mode = 0
+offset_left = 446.0
+offset_top = 43.0
+offset_right = 546.0
+offset_bottom = 599.0
+color = Color(0.09019608, 0.105882354, 0.20784314, 1)
+
+[node name="Lane2" type="ColorRect" parent="." unique_id=1890010691]
+layout_mode = 0
+offset_left = 546.0
+offset_top = 43.0
+offset_right = 646.0
+offset_bottom = 599.0
+color = Color(0.09019608, 0.105882354, 0.20784314, 1)
+
+[node name="Lane3" type="ColorRect" parent="." unique_id=627673404]
+layout_mode = 0
+offset_left = 646.0
+offset_top = 43.0
+offset_right = 746.0
+offset_bottom = 599.0
+color = Color(0.09019608, 0.105882354, 0.20784314, 1)
+
+[node name="Lane4" type="ColorRect" parent="." unique_id=1645301356]
+layout_mode = 0
+offset_left = 746.0
+offset_top = 43.0
+offset_right = 846.0
+offset_bottom = 599.0
+color = Color(0.09019608, 0.105882354, 0.20784314, 1)
+
+[node name="ScoreImage" type="TextureRect" parent="." unique_id=1493018674]
+texture_filter = 1
+layout_mode = 1
+offset_right = 442.0
+offset_bottom = 118.0
+texture = ExtResource("2_ct7aa")
+expand_mode = 1
+script = ExtResource("3_ocj2s")
+
+[node name="ScoreLabel" type="Label" parent="ScoreImage" unique_id=467105701]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 50.0
+offset_right = 242.0
+offset_bottom = 78.0
+theme_override_fonts/font = ExtResource("2_l1v76")
+theme_override_font_sizes/font_size = 28
+text = "SCORE: 0"
+
+[node name="HitLine" type="ColorRect" parent="." unique_id=2037446646]
+layout_mode = 0
+offset_left = 426.0
+offset_top = 580.0
+offset_right = 866.0
+offset_bottom = 585.0
+color = Color(1, 0, 0, 1)
+
+[node name="GameUI" type="Control" parent="." unique_id=2019490193]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DButton" type="TextureRect" parent="GameUI" unique_id=451046143]
+layout_mode = 0
+offset_left = 452.0
+offset_top = 586.0
+offset_right = 542.0
+offset_bottom = 659.0
+texture = ExtResource("5_din8e")
+expand_mode = 1
+script = ExtResource("6_4bh5q")
+
+[node name="KeyLabel" type="Label" parent="GameUI/DButton" unique_id=1468395883]
+layout_mode = 0
+offset_left = 31.0
+offset_top = 24.0
+offset_right = 61.0
+offset_bottom = 64.0
+theme_override_fonts/font = ExtResource("2_l1v76")
+theme_override_font_sizes/font_size = 32
+text = "D"
+
+[node name="FButton" type="TextureRect" parent="GameUI" unique_id=738808877]
+layout_mode = 0
+offset_left = 552.0
+offset_top = 586.0
+offset_right = 642.0
+offset_bottom = 659.0
+texture = ExtResource("5_din8e")
+expand_mode = 1
+script = ExtResource("6_4bh5q")
+
+[node name="KeyLabel" type="Label" parent="GameUI/FButton" unique_id=461506129]
+layout_mode = 0
+offset_left = 33.0
+offset_top = 24.0
+offset_right = 63.0
+offset_bottom = 64.0
+theme_override_fonts/font = ExtResource("2_l1v76")
+theme_override_font_sizes/font_size = 32
+text = "F"
+
+[node name="JButton" type="TextureRect" parent="GameUI" unique_id=1079829002]
+layout_mode = 0
+offset_left = 653.0
+offset_top = 586.0
+offset_right = 743.0
+offset_bottom = 659.0
+texture = ExtResource("5_din8e")
+expand_mode = 1
+script = ExtResource("6_4bh5q")
+
+[node name="KeyLabel" type="Label" parent="GameUI/JButton" unique_id=601921286]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 24.0
+offset_right = 60.0
+offset_bottom = 64.0
+theme_override_fonts/font = ExtResource("2_l1v76")
+theme_override_font_sizes/font_size = 32
+text = "J"
+
+[node name="KButton" type="TextureRect" parent="GameUI" unique_id=1858898420]
+layout_mode = 0
+offset_left = 751.0
+offset_top = 586.0
+offset_right = 841.0
+offset_bottom = 659.0
+texture = ExtResource("5_din8e")
+expand_mode = 1
+script = ExtResource("6_4bh5q")
+
+[node name="KeyLabel" type="Label" parent="GameUI/KButton" unique_id=552354635]
+layout_mode = 0
+offset_left = 33.0
+offset_top = 24.0
+offset_right = 63.0
+offset_bottom = 64.0
+theme_override_fonts/font = ExtResource("2_l1v76")
+theme_override_font_sizes/font_size = 32
+text = "K"
+
+[node name="JudgementImage" type="TextureRect" parent="GameUI" unique_id=717514315]
+visible = false
+texture_filter = 1
+layout_mode = 0
+offset_left = 878.0
+offset_top = 195.0
+offset_right = 1148.0
+offset_bottom = 330.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_3xd07")
+script = ExtResource("8_101mb")
+
+[node name="JudgementLabel" type="Label" parent="GameUI/JudgementImage" unique_id=1558667834]
+z_index = 11
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -66.0
+offset_top = -0.5
+offset_right = 234.0
+offset_bottom = 59.5
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -0.13962634
+scale = Vector2(1.0103058, 0.980485)
+theme_override_fonts/font = ExtResource("2_l1v76")
+theme_override_font_sizes/font_size = 25
+text = "PERFECT"
+
+[node name="NoteSpawnTimer" type="Timer" parent="." unique_id=1095089116]
+wait_time = 2.0
+autostart = true
+
+[node name="MusicPlayer" type="AudioStreamPlayer2D" parent="." unique_id=1312394347]
+stream = ExtResource("3_l1v76")
+
+[node name="AddedScore" type="Label" parent="." unique_id=1724817809]
+layout_mode = 0
+offset_left = 339.0
+offset_top = 110.0
+offset_right = 399.86758
+offset_bottom = 141.45999
+rotation = -0.09929703
+theme_override_fonts/font = ExtResource("2_l1v76")
+theme_override_font_sizes/font_size = 22
+text = "+100"
+
+[node name="ComboLabel" type="Label" parent="." unique_id=1955699825]
+z_index = 10
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -78.5
+offset_top = 211.0
+offset_right = 78.5
+offset_bottom = 239.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_l1v76")
+theme_override_font_sizes/font_size = 28
+text = "COMBO: 0"
+
+[node name="JudgmentZone1" type="Area2D" parent="." unique_id=1791969796]
+position = Vector2(646, 580)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="JudgmentZone1" unique_id=1005645425]
+shape = SubResource("RectangleShape2D_3xd07")
+
+[connection signal="area_entered" from="JudgmentZone1" to="." method="_on_judgment_zone_1_area_entered"]

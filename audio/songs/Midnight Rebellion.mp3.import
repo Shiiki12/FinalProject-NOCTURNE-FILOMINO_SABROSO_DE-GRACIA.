@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://81ar7elsitgx"
+path="res://.godot/imported/Midnight Rebellion.mp3-21a0b54ce933b8a28304719f9e7ee75e.mp3str"
+
+[deps]
+
+source_file="res://audio/songs/Midnight Rebellion.mp3"
+dest_files=["res://.godot/imported/Midnight Rebellion.mp3-21a0b54ce933b8a28304719f9e7ee75e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

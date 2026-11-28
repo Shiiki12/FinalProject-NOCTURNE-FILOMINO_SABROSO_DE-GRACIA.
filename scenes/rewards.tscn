@@ -1,0 +1,129 @@
+[gd_scene format=3 uid="uid://7lijgnjq1d3"]
+
+[ext_resource type="Script" uid="uid://l0svr4ksmsq3" path="res://scripts/Rewards.gd" id="1_j434p"]
+[ext_resource type="FontFile" uid="uid://dyya3oocpfxc8" path="res://assets/fonts/rajdhani.bold.ttf" id="1_ljkg4"]
+[ext_resource type="Texture2D" uid="uid://numprxv5dlsy" path="res://assets/UI/resultfram.png" id="2_fcm0h"]
+[ext_resource type="FontFile" uid="uid://geudg5nxd8v3" path="res://assets/fonts/orbitron.bold.ttf" id="2_j434p"]
+[ext_resource type="Texture2D" uid="uid://b3y32wnlmjcpo" path="res://assets/UI/rewardmenu/sprite_01.png" id="5_heu3r"]
+[ext_resource type="Texture2D" uid="uid://bpwo02qfbrwnm" path="res://assets/UI/rewardmenu/sprite_03.png" id="6_gpp2x"]
+[ext_resource type="Texture2D" uid="uid://d1cqjn1cjlkk8" path="res://assets/UI/rewardmenu/sprite_02.png" id="7_ynmac"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3xd07"]
+texture = ExtResource("5_heu3r")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6fhyq"]
+texture = ExtResource("6_gpp2x")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jq8tk"]
+texture = ExtResource("7_ynmac")
+
+[node name="Rewards" type="Control" unique_id=1022210077]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_j434p")
+
+[node name="Background" type="ColorRect" parent="." unique_id=651832607]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.07058824, 0.019607844, 0.03137255, 1)
+
+[node name="DarkOverlay" type="ColorRect" parent="." unique_id=205352081]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.039215688, 0.05490196, 0.15294118, 1)
+
+[node name="ColorRect" type="ColorRect" parent="DarkOverlay" unique_id=1219348257]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -273.5
+offset_top = -288.5
+offset_right = 273.5
+offset_bottom = 288.5
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.07058824, 0.019607844, 0.03137255, 1)
+
+[node name="TextureRect" type="TextureRect" parent="DarkOverlay" unique_id=1843940898]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -273.5
+offset_top = -288.5
+offset_right = 273.5
+offset_bottom = 288.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_fcm0h")
+expand_mode = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="DarkOverlay" unique_id=682764367]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MainLayout" type="VBoxContainer" parent="DarkOverlay/CenterContainer" unique_id=1940337236]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="RewardTitle" type="Label" parent="DarkOverlay/CenterContainer/MainLayout" unique_id=1326039016]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_ljkg4")
+theme_override_font_sizes/font_size = 64
+text = "REWARDS"
+
+[node name="RankLabel" type="Label" parent="DarkOverlay/CenterContainer/MainLayout" unique_id=1649470360]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("1_ljkg4")
+theme_override_font_sizes/font_size = 40
+text = "RANK: S"
+
+[node name="RewardDescription" type="Label" parent="DarkOverlay/CenterContainer/MainLayout" unique_id=809714561]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_j434p")
+theme_override_font_sizes/font_size = 24
+text = "ECHO EARNED"
+
+[node name="EchoRewardLabel" type="Label" parent="DarkOverlay/CenterContainer/MainLayout" unique_id=1449114951]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("1_ljkg4")
+theme_override_font_sizes/font_size = 64
+text = "+500"
+
+[node name="MenuButton" type="Button" parent="DarkOverlay/CenterContainer/MainLayout" unique_id=721952523]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_ljkg4")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxTexture_3xd07")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_6fhyq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_jq8tk")
+
+[connection signal="pressed" from="DarkOverlay/CenterContainer/MainLayout/MenuButton" to="." method="_on_menu_button_pressed"]

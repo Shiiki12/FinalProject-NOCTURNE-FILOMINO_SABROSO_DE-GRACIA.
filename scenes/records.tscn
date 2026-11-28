@@ -1,0 +1,580 @@
+[gd_scene format=3 uid="uid://be68dkmd4ras7"]
+
+[ext_resource type="Script" uid="uid://j6vpxpac6yhy" path="res://scripts/Records.gd" id="1_1kvm2"]
+[ext_resource type="Texture2D" uid="uid://l7begar3ykba" path="res://assets/backgrounds/record background.png" id="1_ci18d"]
+[ext_resource type="Texture2D" uid="uid://bswehmjpsbbd6" path="res://assets/UI/backbuttonanimation/sprite_01.png" id="1_eng3x"]
+[ext_resource type="Texture2D" uid="uid://bgmit8xuv5mtw" path="res://assets/UI/backbuttonanimation/sprite_03.png" id="2_7bh6o"]
+[ext_resource type="Texture2D" uid="uid://bqkyjkigwhwod" path="res://assets/UI/backbuttonanimation/sprite_02.png" id="3_ci18d"]
+[ext_resource type="FontFile" uid="uid://bgxk0p6ddpfub" path="res://assets/fonts/BebasNeue-Regular.ttf" id="5_47034"]
+[ext_resource type="Script" uid="uid://ccjdt4xvc3iw" path="res://scripts/ShopScroll.gd" id="6_2ciqh"]
+[ext_resource type="Texture2D" uid="uid://dwhp5iv0lnwid" path="res://assets/Song Cover/PhantomThiefCall.png" id="6_47034"]
+[ext_resource type="Texture2D" uid="uid://iucbrg6s2t3a" path="res://assets/Song Cover/MidnightRebellion.png" id="7_p8fwi"]
+[ext_resource type="Texture2D" uid="uid://cp0x0x8j0fffj" path="res://assets/Song Cover/NocturneAscension.png" id="8_2ciqh"]
+[ext_resource type="Texture2D" uid="uid://ot88xx82xnw5" path="res://assets/Song Cover/PhantomCircuit.png" id="9_wh8ds"]
+[ext_resource type="Texture2D" uid="uid://c5pqgmbrwglfs" path="res://assets/Song Cover/VelvetHeist.png" id="10_760nn"]
+[ext_resource type="Texture2D" uid="uid://dnypmhjctqcqk" path="res://assets/Song Cover/BreaktheFrame.png" id="11_288pn"]
+[ext_resource type="Texture2D" uid="uid://p8v0gaerc64y" path="res://assets/Song Cover/lasttrain.png" id="12_iucef"]
+[ext_resource type="Texture2D" uid="uid://cta3j5tehckg" path="res://assets/Song Cover/FinalCurtainCall.png" id="13_dvsfo"]
+[ext_resource type="Texture2D" uid="uid://hipm4vywj0a6" path="res://assets/Song Cover/OverDrive.png" id="14_bk3yr"]
+[ext_resource type="Texture2D" uid="uid://ftnxh0bigms7" path="res://assets/Song Cover/ShatteredHalo.png" id="15_82yrv"]
+[ext_resource type="Texture2D" uid="uid://d0h0dncn52uyu" path="res://assets/backgrounds/detailsrecordpanel.png" id="17_sedlc"]
+[ext_resource type="Texture2D" uid="uid://d0nqnom0bnniv" path="res://assets/UI/difficultysong/sprite_06.png" id="18_1kvm2"]
+[ext_resource type="Texture2D" uid="uid://cikwcqsq4c562" path="res://assets/Song Cover/Strobe_Rain.png" id="18_b81a5"]
+[ext_resource type="Texture2D" uid="uid://co6rv1u84y3w0" path="res://assets/UI/records/close/close1.png" id="19_gy80o"]
+[ext_resource type="Texture2D" uid="uid://dlfpfjp514dyv" path="res://assets/Song Cover/Night_Handoff.png" id="19_jmwmw"]
+[ext_resource type="Texture2D" uid="uid://vcyah725nl2s" path="res://assets/UI/difficultysong/sprite_08.png" id="19_xo6wl"]
+[ext_resource type="Texture2D" uid="uid://bchvy32riaq0p" path="res://assets/UI/records/close/close3.png" id="20_87pfo"]
+[ext_resource type="Texture2D" uid="uid://7gkcvbrge8xu" path="res://assets/Song Cover/Neon_AfterImage.png" id="20_211jj"]
+[ext_resource type="Texture2D" uid="uid://dg5fjdkkqwncy" path="res://assets/UI/difficultysong/sprite_07.png" id="20_tgjxf"]
+[ext_resource type="Texture2D" uid="uid://dl0kg8wpx3jf6" path="res://assets/Song Cover/Final_Overdrive.png" id="21_0t50k"]
+[ext_resource type="Texture2D" uid="uid://b3w23c4vfofbu" path="res://assets/UI/records/close/close2.png" id="21_4dbri"]
+[ext_resource type="Texture2D" uid="uid://benviot4w2kw0" path="res://assets/UI/difficultysong/sprite_09.png" id="21_gy80o"]
+[ext_resource type="FontFile" uid="uid://geudg5nxd8v3" path="res://assets/fonts/orbitron.bold.ttf" id="22_4dbri"]
+[ext_resource type="Texture2D" uid="uid://d0t82ed123le7" path="res://assets/UI/difficultysong/sprite_15.png" id="22_87pfo"]
+[ext_resource type="Texture2D" uid="uid://brc4vafjxe2a5" path="res://assets/Song Cover/WrongSideoftheGlass.png" id="22_jmwmw"]
+[ext_resource type="Texture2D" uid="uid://dbdad8y8vwgr2" path="res://assets/UI/difficultysong/sprite_17.png" id="23_4dbri"]
+[ext_resource type="Texture2D" uid="uid://koc2inrotew1" path="res://assets/Song Cover/Rooftop Getaway.png" id="23_211jj"]
+[ext_resource type="Texture2D" uid="uid://cc42q61pkqbg" path="res://assets/Song Cover/MaskFrequency.png" id="23_oxroq"]
+[ext_resource type="Texture2D" uid="uid://g5jgg0whssb4" path="res://assets/Song Cover/Quiet Exit.png" id="24_0t50k"]
+[ext_resource type="Texture2D" uid="uid://w4x2t7dbqljy" path="res://assets/UI/difficultysong/sprite_16.png" id="24_8ou08"]
+[ext_resource type="Texture2D" uid="uid://u6kl6vfjmrvm" path="res://assets/Song Cover/Iron Mask.png" id="24_igy14"]
+[ext_resource type="Texture2D" uid="uid://bhxtrlqgberf0" path="res://assets/UI/difficultysong/sprite_18.png" id="25_enr0e"]
+[ext_resource type="Texture2D" uid="uid://blfkitxngr2a6" path="res://assets/UI/difficultysong/sprite_23.png" id="26_lojwg"]
+[ext_resource type="Texture2D" uid="uid://c3e2b1r3e46dl" path="res://assets/UI/difficultysong/sprite_25.png" id="27_b81a5"]
+[ext_resource type="Texture2D" uid="uid://bnkyaa2iiiq61" path="res://assets/Song Cover/Smoke and Mirrors.png" id="27_sku2j"]
+[ext_resource type="Texture2D" uid="uid://h02gurk12y7k" path="res://assets/UI/difficultysong/sprite_24.png" id="28_jmwmw"]
+[ext_resource type="Texture2D" uid="uid://bxghk6h08r86p" path="res://assets/UI/difficultysong/sprite_26.png" id="29_211jj"]
+[ext_resource type="FontFile" uid="uid://b36vfqu6w2so6" path="res://assets/fonts/montserrat.extrabold.ttf" id="35_8ou08"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_47034"]
+texture = ExtResource("1_eng3x")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2y400"]
+texture = ExtResource("2_7bh6o")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_v7rl2"]
+texture = ExtResource("3_ci18d")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3xd07"]
+texture = ExtResource("19_gy80o")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_h83rl"]
+texture = ExtResource("20_87pfo")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dwbtc"]
+texture = ExtResource("21_4dbri")
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_h83rl"]
+color = Color(1, 1, 1, 1)
+grow_begin = 0.0
+grow_end = 0.0
+thickness = 2
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j0ogg"]
+texture = ExtResource("18_1kvm2")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cdwd0"]
+texture = ExtResource("19_xo6wl")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_t7n2i"]
+texture = ExtResource("20_tgjxf")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_r6xyq"]
+texture = ExtResource("21_gy80o")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_yx7sk"]
+texture = ExtResource("22_87pfo")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6wlo2"]
+texture = ExtResource("23_4dbri")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jcwe0"]
+texture = ExtResource("24_8ou08")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_l80ik"]
+texture = ExtResource("25_enr0e")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_p477x"]
+texture = ExtResource("26_lojwg")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_yeu6v"]
+texture = ExtResource("27_b81a5")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5b1ar"]
+texture = ExtResource("28_jmwmw")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gdgc2"]
+texture = ExtResource("29_211jj")
+
+[node name="Records" type="Control" unique_id=102128449]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1kvm2")
+
+[node name="Background" type="TextureRect" parent="." unique_id=328264414]
+modulate = Color(1, 1, 1, 0.90588236)
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_ci18d")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="TopBar" type="Control" parent="." unique_id=1932649741]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
+
+[node name="BackButton" type="Button" parent="TopBar" unique_id=1733947080]
+z_index = 1
+texture_filter = 1
+layout_mode = 0
+offset_left = 40.0
+offset_top = 20.0
+offset_right = 120.0
+offset_bottom = 70.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_47034")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_2y400")
+theme_override_styles/hover = SubResource("StyleBoxTexture_v7rl2")
+
+[node name="RecordsTitle" type="Label" parent="TopBar" unique_id=1032979110]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -72.5
+offset_top = 20.0
+offset_right = 72.5
+offset_bottom = 65.0
+grow_horizontal = 2
+theme_override_colors/font_outline_color = Color(0.039215688, 0.05490196, 0.15294118, 1)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = ExtResource("5_47034")
+theme_override_font_sizes/font_size = 50
+text = "RECORDS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=644303349]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 120.0
+offset_bottom = 716.0
+grow_horizontal = 2
+horizontal_scroll_mode = 0
+script = ExtResource("6_2ciqh")
+
+[node name="GalleryMargin" type="MarginContainer" parent="ScrollContainer" unique_id=736722555]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 79
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 30
+
+[node name="SongList" type="GridContainer" parent="ScrollContainer/GalleryMargin" unique_id=1038757958]
+layout_mode = 2
+theme_override_constants/h_separation = 35
+theme_override_constants/v_separation = 35
+columns = 4
+
+[node name="PhantomArtwork" type="TextureRect" parent="ScrollContainer/GalleryMargin/SongList" unique_id=1048023221]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("6_47034")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="MidnightArtwork" type="TextureRect" parent="ScrollContainer/GalleryMargin/SongList" unique_id=411856333]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("7_p8fwi")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="AscensionArtwork" type="TextureRect" parent="ScrollContainer/GalleryMargin/SongList" unique_id=1257668895]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("8_2ciqh")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="PhantomCircuitArtwork" type="TextureRect" parent="ScrollContainer/GalleryMargin/SongList" unique_id=1728094537]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("9_wh8ds")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="VelvetHeistArtwork" type="TextureRect" parent="ScrollContainer/GalleryMargin/SongList" unique_id=613994560]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("10_760nn")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="BreakTheFrameArtwork" type="TextureRect" parent="ScrollContainer/GalleryMargin/SongList" unique_id=337970449]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("11_288pn")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="LastTrainArtWork" type="TextureRect" parent="ScrollContainer/GalleryMargin/SongList" unique_id=1904313701]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("12_iucef")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="FinalCurtainCallArtWork" type="TextureRect" parent="ScrollContainer/GalleryMargin/SongList" unique_id=1775223457]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("13_dvsfo")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="OverdriveArtWork" type="TextureRect" parent="ScrollContainer/GalleryMargin/SongList" unique_id=2086116306]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("14_bk3yr")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="ShatteredHaloArtWork" type="TextureRect" parent="ScrollContainer/GalleryMargin/SongList" unique_id=1714906938]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("15_82yrv")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="StrobeRainArtWork" type="TextureRect" parent="ScrollContainer/GalleryMargin/SongList" unique_id=919117486]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("18_b81a5")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="NightHandoffArtWork" type="TextureRect" parent="ScrollContainer/GalleryMargin/SongList" unique_id=2113165736]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("19_jmwmw")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="NeonAfterImageArtWork" type="TextureRect" parent="ScrollContainer/GalleryMargin/SongList" unique_id=58477446]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("20_211jj")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="FinalOverDriveArtWork" type="TextureRect" parent="ScrollContainer/GalleryMargin/SongList" unique_id=177905737]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("21_0t50k")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="WrongSideOfTheGlassArtWork" type="TextureRect" parent="ScrollContainer/GalleryMargin/SongList" unique_id=1757121622]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("22_jmwmw")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="MaskFrequencyArtWork" type="TextureRect" parent="ScrollContainer/GalleryMargin/SongList" unique_id=543747887]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("23_oxroq")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="IronMaskArtWork" type="TextureRect" parent="ScrollContainer/GalleryMargin/SongList" unique_id=1230328255]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("24_igy14")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="RooftopGetawayArtWork" type="TextureRect" parent="ScrollContainer/GalleryMargin/SongList" unique_id=1881332423]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("23_211jj")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="QuietExitArtWork" type="TextureRect" parent="ScrollContainer/GalleryMargin/SongList" unique_id=1884915447]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("24_0t50k")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="SmokeAndMirrorsArtWork" type="TextureRect" parent="ScrollContainer/GalleryMargin/SongList" unique_id=2014808949]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("27_sku2j")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="RecordsOverlay" type="ColorRect" parent="." unique_id=261796999]
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.039215688, 0.05490196, 0.15294118, 0.36078432)
+
+[node name="DetailsPanel" type="TextureRect" parent="RecordsOverlay" unique_id=129896871]
+z_index = 3
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -360.0
+offset_top = -270.0
+offset_right = 360.0
+offset_bottom = 270.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("17_sedlc")
+expand_mode = 1
+
+[node name="CloseButton" type="Button" parent="RecordsOverlay/DetailsPanel" unique_id=880481344]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 30.0
+offset_right = 100.0
+offset_bottom = 85.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_3xd07")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_h83rl")
+theme_override_styles/hover = SubResource("StyleBoxTexture_dwbtc")
+
+[node name="MarginContainer" type="MarginContainer" parent="RecordsOverlay/DetailsPanel" unique_id=197240144]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 76
+theme_override_constants/margin_top = 72
+theme_override_constants/margin_right = 76
+theme_override_constants/margin_bottom = 59
+
+[node name="PopupLayout" type="VBoxContainer" parent="RecordsOverlay/DetailsPanel/MarginContainer" unique_id=1751095155]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="SongTitleMargin" type="MarginContainer" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout" unique_id=731640819]
+layout_mode = 2
+
+[node name="SongTitle" type="Label" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/SongTitleMargin" unique_id=430325457]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_outline_color = Color(0.039215688, 0.05490196, 0.15294118, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = ExtResource("5_47034")
+theme_override_font_sizes/font_size = 28
+text = "SONG TITLE"
+
+[node name="LineMargin" type="MarginContainer" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout" unique_id=1125614603]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="HSeparator" type="HSeparator" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/LineMargin" unique_id=1140215619]
+custom_minimum_size = Vector2(0, 3)
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_h83rl")
+
+[node name="DifficultySection" type="VBoxContainer" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout" unique_id=965535585]
+layout_mode = 2
+
+[node name="DifficultyTitle" type="Label" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/DifficultySection" unique_id=570126673]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_outline_color = Color(0.039215688, 0.05490196, 0.15294118, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("22_4dbri")
+theme_override_font_sizes/font_size = 20
+text = "SELECT DIFFICULTY"
+
+[node name="DifficultyButtons" type="HBoxContainer" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/DifficultySection" unique_id=1535723259]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="EasyButton" type="Button" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/DifficultySection/DifficultyButtons" unique_id=2097700267]
+custom_minimum_size = Vector2(120, 45)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/normal = SubResource("StyleBoxTexture_j0ogg")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_cdwd0")
+theme_override_styles/hover = SubResource("StyleBoxTexture_t7n2i")
+theme_override_styles/focus = SubResource("StyleBoxTexture_r6xyq")
+
+[node name="NormalButton" type="Button" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/DifficultySection/DifficultyButtons" unique_id=335643193]
+custom_minimum_size = Vector2(120, 45)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_yx7sk")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_6wlo2")
+theme_override_styles/hover = SubResource("StyleBoxTexture_jcwe0")
+theme_override_styles/focus = SubResource("StyleBoxTexture_l80ik")
+
+[node name="HardButton" type="Button" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/DifficultySection/DifficultyButtons" unique_id=564178526]
+custom_minimum_size = Vector2(120, 45)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_p477x")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_yeu6v")
+theme_override_styles/hover = SubResource("StyleBoxTexture_5b1ar")
+theme_override_styles/focus = SubResource("StyleBoxTexture_gdgc2")
+
+[node name="LineMargin2" type="MarginContainer" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout" unique_id=1249087684]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="HSeparator" type="HSeparator" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/LineMargin2" unique_id=1737205245]
+custom_minimum_size = Vector2(0, 3)
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_h83rl")
+
+[node name="StatisticsSection" type="VBoxContainer" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout" unique_id=1007746430]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TotalPlaysRow" type="HBoxContainer" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/StatisticsSection" unique_id=1496960523]
+layout_mode = 2
+alignment = 1
+
+[node name="TotalPlaysTitle" type="Label" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/StatisticsSection/TotalPlaysRow" unique_id=705968659]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("35_8ou08")
+theme_override_font_sizes/font_size = 20
+text = "TOTAL PLAYS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TotalPlaysValue" type="Label" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/StatisticsSection/TotalPlaysRow" unique_id=1606244289]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("35_8ou08")
+theme_override_font_sizes/font_size = 23
+text = "0"
+
+[node name="HighestScoreRow" type="HBoxContainer" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/StatisticsSection" unique_id=2091199519]
+layout_mode = 2
+alignment = 1
+
+[node name="HighestScoreTitle" type="Label" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/StatisticsSection/HighestScoreRow" unique_id=1985661166]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("35_8ou08")
+theme_override_font_sizes/font_size = 20
+text = "HIGHEST SCORE"
+
+[node name="HighestScoreValue" type="Label" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/StatisticsSection/HighestScoreRow" unique_id=1341529550]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("35_8ou08")
+theme_override_font_sizes/font_size = 25
+text = "0"
+vertical_alignment = 1
+
+[node name="BestAccuracyRow" type="HBoxContainer" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/StatisticsSection" unique_id=2130686680]
+layout_mode = 2
+alignment = 1
+
+[node name="BestAccuracyTitle" type="Label" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/StatisticsSection/BestAccuracyRow" unique_id=1014296585]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("35_8ou08")
+theme_override_font_sizes/font_size = 20
+text = "	BEST ACCURACY"
+
+[node name="BestAccuracyValue" type="Label" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/StatisticsSection/BestAccuracyRow" unique_id=699328978]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("35_8ou08")
+theme_override_font_sizes/font_size = 25
+text = "0.00%"
+vertical_alignment = 1
+
+[node name="MaxComboRow" type="HBoxContainer" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/StatisticsSection" unique_id=2080994096]
+layout_mode = 2
+alignment = 1
+
+[node name="MaxComboTitle" type="Label" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/StatisticsSection/MaxComboRow" unique_id=1241292066]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("35_8ou08")
+theme_override_font_sizes/font_size = 20
+text = "MAX COMBO"
+
+[node name="MaxComboValue" type="Label" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/StatisticsSection/MaxComboRow" unique_id=1968988907]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("35_8ou08")
+theme_override_font_sizes/font_size = 25
+text = "0"
+vertical_alignment = 1
+
+[node name="BestRankRow" type="HBoxContainer" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/StatisticsSection" unique_id=543447474]
+layout_mode = 2
+alignment = 1
+
+[node name="BestRankTitle" type="Label" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/StatisticsSection/BestRankRow" unique_id=1861616337]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("35_8ou08")
+theme_override_font_sizes/font_size = 20
+text = "BEST RANK"
+
+[node name="BestRankValue" type="Label" parent="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/StatisticsSection/BestRankRow" unique_id=1341008064]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("35_8ou08")
+theme_override_font_sizes/font_size = 25
+text = "NO RECORD"
+vertical_alignment = 1
+
+[connection signal="pressed" from="TopBar/BackButton" to="." method="_on_back_button_pressed"]
+[connection signal="pressed" from="RecordsOverlay/DetailsPanel/CloseButton" to="." method="_on_close_button_pressed"]
+[connection signal="pressed" from="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/DifficultySection/DifficultyButtons/EasyButton" to="." method="_on_easy_button_pressed"]
+[connection signal="pressed" from="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/DifficultySection/DifficultyButtons/NormalButton" to="." method="_on_normal_button_pressed"]
+[connection signal="pressed" from="RecordsOverlay/DetailsPanel/MarginContainer/PopupLayout/DifficultySection/DifficultyButtons/HardButton" to="." method="_on_hard_button_pressed"]

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://bg7jluhljxk56"]
+
+[ext_resource type="Script" uid="uid://dpu770odjgg72" path="res://scripts/EchoAmountUI.gd" id="1_374bh"]
+[ext_resource type="Texture2D" uid="uid://batccyebrafcg" path="res://assets/UI/EchoCoin.png" id="2_qk5ld"]
+
+[node name="EchoAmountUI" type="Control" unique_id=984220850]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 45.0
+script = ExtResource("1_374bh")
+
+[node name="EchoIcon" type="TextureRect" parent="." unique_id=668263113]
+layout_mode = 0
+offset_right = 26.0
+offset_bottom = 26.0
+mouse_filter = 2
+texture = ExtResource("2_qk5ld")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="AmountLabel" type="Label" parent="." unique_id=635954675]
+layout_mode = 0
+offset_left = 32.0
+offset_right = 100.0
+offset_bottom = 45.0
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_font_sizes/font_size = 20
+text = "300"

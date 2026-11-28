@@ -1,0 +1,272 @@
+[gd_scene format=3 uid="uid://isou4y06eik3"]
+
+[ext_resource type="Script" uid="uid://x17apykbdvul" path="res://scripts/Settings.gd" id="1_rbmmp"]
+[ext_resource type="Texture2D" uid="uid://b7ecv88jqwrp1" path="res://assets/UI/settings/settingsbackground.png" id="2_46duy"]
+[ext_resource type="Texture2D" uid="uid://dxsbuh4gpwbuk" path="res://assets/UI/settings/mainpanel.png" id="3_1dggd"]
+[ext_resource type="Texture2D" uid="uid://g7s7w5lodkw6" path="res://assets/UI/settings/categorypanel.png" id="4_1dggd"]
+[ext_resource type="Texture2D" uid="uid://blhn32nufuvhw" path="res://assets/UI/settings/contentpanel.png" id="5_8e7v8"]
+[ext_resource type="Texture2D" uid="uid://by76oddej2ic8" path="res://assets/UI/settings/categorybuttons/sprite_01.png" id="5_p2xc2"]
+[ext_resource type="FontFile" uid="uid://bgxk0p6ddpfub" path="res://assets/fonts/BebasNeue-Regular.ttf" id="6_j1j16"]
+[ext_resource type="Texture2D" uid="uid://c3njvxhsqnyyp" path="res://assets/UI/settings/categorybuttons/sprite_09.png" id="6_uta40"]
+[ext_resource type="Texture2D" uid="uid://b8ssthqegskjw" path="res://assets/UI/settings/categorybuttons/sprite_05.png" id="7_tobj1"]
+[ext_resource type="Texture2D" uid="uid://2vfd768pdqvf" path="res://assets/UI/settings/categorybuttons/sprite_02.png" id="8_5ywfr"]
+[ext_resource type="Texture2D" uid="uid://ban8awmatuncu" path="res://assets/UI/settings/categorybuttons/sprite_10.png" id="9_xdk28"]
+[ext_resource type="Texture2D" uid="uid://78yvxy84s6bq" path="res://assets/UI/settings/categorybuttons/sprite_06.png" id="10_wpx5s"]
+[ext_resource type="Texture2D" uid="uid://67u6ywedpc62" path="res://assets/UI/settings/categorybuttons/sprite_03.png" id="11_6s6ao"]
+[ext_resource type="Texture2D" uid="uid://bldua4o7hgxk3" path="res://assets/UI/settings/categorybuttons/sprite_11.png" id="12_hjngu"]
+[ext_resource type="Texture2D" uid="uid://6k7i4sjhdega" path="res://assets/UI/settings/categorybuttons/sprite_07.png" id="13_fvh5a"]
+[ext_resource type="Texture2D" uid="uid://kirk3opymk0u" path="res://assets/UI/settings/categorybuttons/sprite_04.png" id="14_4a8s2"]
+[ext_resource type="Texture2D" uid="uid://moi1ew6g8i0f" path="res://assets/UI/settings/categorybuttons/sprite_12.png" id="15_f5jab"]
+[ext_resource type="Texture2D" uid="uid://i4afjha2t3ld" path="res://assets/UI/settings/categorybuttons/sprite_08.png" id="16_5aam8"]
+[ext_resource type="Texture2D" uid="uid://bswehmjpsbbd6" path="res://assets/UI/backbuttonanimation/sprite_01.png" id="19_5ywfr"]
+[ext_resource type="Texture2D" uid="uid://dfkdpfss63new" path="res://assets/UI/settings/reset/sprite_02.png" id="19_xdk28"]
+[ext_resource type="Texture2D" uid="uid://i52s8qnmt51v" path="res://assets/UI/settings/reset/sprite_06.png" id="20_6s6ao"]
+[ext_resource type="Texture2D" uid="uid://bgmit8xuv5mtw" path="res://assets/UI/backbuttonanimation/sprite_03.png" id="20_xdk28"]
+[ext_resource type="Texture2D" uid="uid://dlq7ox4nmb1y8" path="res://assets/UI/settings/reset/sprite_04.png" id="21_hjngu"]
+[ext_resource type="Texture2D" uid="uid://bqkyjkigwhwod" path="res://assets/UI/backbuttonanimation/sprite_02.png" id="21_wpx5s"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3xd07"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j1j16"]
+texture = ExtResource("5_p2xc2")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_i0b0f"]
+texture = ExtResource("6_uta40")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0xugd"]
+texture = ExtResource("7_tobj1")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_slqrs"]
+texture = ExtResource("8_5ywfr")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nve26"]
+texture = ExtResource("9_xdk28")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ah7xn"]
+texture = ExtResource("10_wpx5s")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_y661j"]
+texture = ExtResource("11_6s6ao")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vrtvj"]
+texture = ExtResource("12_hjngu")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2lebo"]
+texture = ExtResource("13_fvh5a")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3ba70"]
+texture = ExtResource("14_4a8s2")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_p2xc2"]
+texture = ExtResource("15_f5jab")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_uta40"]
+texture = ExtResource("16_5aam8")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3xd07"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4a8s2"]
+texture = ExtResource("19_xdk28")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wpx5s"]
+texture = ExtResource("20_6s6ao")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_f5jab"]
+texture = ExtResource("21_hjngu")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6s6ao"]
+texture = ExtResource("19_5ywfr")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hjngu"]
+texture = ExtResource("20_xdk28")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fvh5a"]
+texture = ExtResource("21_wpx5s")
+
+[node name="Settings" type="Control" unique_id=1356026515]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rbmmp")
+
+[node name="Background" type="TextureRect" parent="." unique_id=534722207]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_46duy")
+expand_mode = 1
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1287846419]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.31764707)
+
+[node name="MainPanel2" type="TextureRect" parent="." unique_id=1221439821]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -690.5
+offset_top = -360.5
+offset_right = 690.5
+offset_bottom = 392.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_1dggd")
+expand_mode = 1
+
+[node name="MainPanel" type="Panel" parent="." unique_id=1494852138]
+layout_mode = 0
+offset_left = 59.0
+offset_top = 45.0
+offset_right = 1219.0
+offset_bottom = 675.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_3xd07")
+
+[node name="TitleLabel" type="Label" parent="MainPanel" unique_id=1553322010]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 30.0
+offset_right = 1120.0
+offset_bottom = 95.0
+
+[node name="CategoryPanel" type="TextureRect" parent="MainPanel" unique_id=958790881]
+layout_mode = 0
+offset_left = -110.0
+offset_top = 76.0
+offset_right = 462.0
+offset_bottom = 574.0
+texture = ExtResource("4_1dggd")
+expand_mode = 1
+
+[node name="AudioButton" type="Button" parent="MainPanel/CategoryPanel" unique_id=755328330]
+texture_filter = 1
+layout_mode = 0
+offset_left = 211.0
+offset_top = 108.0
+offset_right = 361.0
+offset_bottom = 154.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_j1j16")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_i0b0f")
+theme_override_styles/hover = SubResource("StyleBoxTexture_0xugd")
+
+[node name="GameplayButton" type="Button" parent="MainPanel/CategoryPanel" unique_id=1051576131]
+texture_filter = 1
+layout_mode = 0
+offset_left = 211.0
+offset_top = 166.0
+offset_right = 361.0
+offset_bottom = 212.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_slqrs")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_nve26")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ah7xn")
+
+[node name="DisplayButton" type="Button" parent="MainPanel/CategoryPanel" unique_id=1207834024]
+texture_filter = 1
+layout_mode = 0
+offset_left = 211.0
+offset_top = 232.0
+offset_right = 361.0
+offset_bottom = 278.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_y661j")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_vrtvj")
+theme_override_styles/hover = SubResource("StyleBoxTexture_2lebo")
+
+[node name="ControlsButton" type="Button" parent="MainPanel/CategoryPanel" unique_id=1967440308]
+texture_filter = 1
+layout_mode = 0
+offset_left = 211.0
+offset_top = 300.0
+offset_right = 361.0
+offset_bottom = 346.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_3ba70")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_p2xc2")
+theme_override_styles/hover = SubResource("StyleBoxTexture_uta40")
+
+[node name="ContentTexture" type="TextureRect" parent="MainPanel" unique_id=1943433684]
+layout_mode = 0
+offset_left = 308.0
+offset_top = -22.0
+offset_right = 1125.0
+offset_bottom = 684.0
+texture = ExtResource("5_8e7v8")
+expand_mode = 1
+
+[node name="ContentPanel" type="Panel" parent="MainPanel" unique_id=1314920778]
+layout_mode = 1
+offset_left = 320.0
+offset_top = 120.0
+offset_right = 1120.0
+offset_bottom = 550.0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_3xd07")
+
+[node name="CategoryTitle" type="Label" parent="MainPanel/ContentPanel" unique_id=293642058]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = 15.0
+offset_right = 20.0
+offset_bottom = 87.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("6_j1j16")
+theme_override_font_sizes/font_size = 60
+
+[node name="SettingsContent" type="VBoxContainer" parent="MainPanel/ContentPanel" unique_id=1684762524]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ResetButton" type="Button" parent="MainPanel/ContentPanel" unique_id=2019512124]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -72.5
+offset_top = -74.0
+offset_right = 72.5
+offset_bottom = -17.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/normal = SubResource("StyleBoxTexture_4a8s2")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_wpx5s")
+theme_override_styles/hover = SubResource("StyleBoxTexture_f5jab")
+
+[node name="BackButton" type="Button" parent="." unique_id=1838363740]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 20.0
+offset_right = 120.0
+offset_bottom = 70.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_6s6ao")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_hjngu")
+theme_override_styles/hover = SubResource("StyleBoxTexture_fvh5a")
+
+[connection signal="pressed" from="MainPanel/ContentPanel/ResetButton" to="." method="_on_reset_button_pressed"]
+[connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]

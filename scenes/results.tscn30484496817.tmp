@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://ivy2cm2xudor"]
+
+[ext_resource type="Script" uid="uid://nnhq8wgc8rbg" path="res://scripts/results.gd" id="1_qh7lt"]
+
+[node name="Result" type="Control" unique_id=2020537629]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qh7lt")
+
+[node name="Background" type="ColorRect" parent="." unique_id=797102488]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.039215688, 0.05490196, 0.15294118, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="Background" unique_id=542079237]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MainLayout" type="VBoxContainer" parent="Background/CenterContainer" unique_id=1659869203]
+layout_mode = 2
+offset_transform_enabled = true
+
+[node name="Header" type="Label" parent="Background/CenterContainer/MainLayout" unique_id=1434756572]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "RESULTS"
+
+[node name="SongTitle" type="Label" parent="Background/CenterContainer/MainLayout" unique_id=1665163081]
+layout_mode = 2
+text = "SONG TITLE:"
+
+[node name="DifficultyLabel" type="Label" parent="Background/CenterContainer/MainLayout" unique_id=491294048]
+layout_mode = 2
+text = "DIFFICULTY: NORMAL"
+
+[node name="RankLabel" type="Label" parent="Background/CenterContainer/MainLayout" unique_id=1294566270]
+layout_mode = 2
+text = "RANK: S"
+
+[node name="ScoreLabel" type="Label" parent="Background/CenterContainer/MainLayout" unique_id=173380273]
+layout_mode = 2
+text = "SCORE: 000000"
+
+[node name="AccuracyLabel" type="Label" parent="Background/CenterContainer/MainLayout" unique_id=530553943]
+layout_mode = 2
+text = "ACCURACY:"
+
+[node name="MaxComboLabel" type="Label" parent="Background/CenterContainer/MainLayout" unique_id=1179259257]
+layout_mode = 2
+text = "MAX COMBO:"
+
+[node name="JudgmentBreakdown" type="VBoxContainer" parent="Background/CenterContainer/MainLayout" unique_id=516304604]
+layout_mode = 2
+
+[node name="PerfectLabel" type="Label" parent="Background/CenterContainer/MainLayout/JudgmentBreakdown" unique_id=367629663]
+layout_mode = 2
+text = "PERFECT:"
+
+[node name="GreatLabel" type="Label" parent="Background/CenterContainer/MainLayout/JudgmentBreakdown" unique_id=593610277]
+layout_mode = 2
+text = "GREAT:"
+
+[node name="GoodLabel" type="Label" parent="Background/CenterContainer/MainLayout/JudgmentBreakdown" unique_id=1329607692]
+layout_mode = 2
+text = "GOOD:"
+
+[node name="MissLabel" type="Label" parent="Background/CenterContainer/MainLayout/JudgmentBreakdown" unique_id=1962266284]
+layout_mode = 2
+text = "MISS:"
+
+[node name="Buttons" type="HBoxContainer" parent="Background/CenterContainer/MainLayout" unique_id=1881853803]
+layout_mode = 2
+
+[node name="RetryButton" type="Button" parent="Background/CenterContainer/MainLayout/Buttons" unique_id=583157056]
+layout_mode = 2
+text = "Retry"
+
+[node name="SongSelectButton" type="Button" parent="Background/CenterContainer/MainLayout/Buttons" unique_id=1244010180]
+layout_mode = 2
+text = "SongSelect"
+
+[node name="MainMenuButton" type="Button" parent="Background/CenterContainer/MainLayout/Buttons" unique_id=1753994218]
+layout_mode = 2
+text = "MainMenu"
+
+[connection signal="pressed" from="Background/CenterContainer/MainLayout/Buttons/RetryButton" to="." method="_on_retry_button_pressed"]
+[connection signal="pressed" from="Background/CenterContainer/MainLayout/Buttons/SongSelectButton" to="." method="_on_song_select_button_pressed"]
+[connection signal="pressed" from="Background/CenterContainer/MainLayout/Buttons/MainMenuButton" to="." method="_on_main_menu_button_pressed"]

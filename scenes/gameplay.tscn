@@ -1,0 +1,701 @@
+[gd_scene format=3 uid="uid://cb4mqjsock8rf"]
+
+[ext_resource type="Script" uid="uid://d2r6srfkiq7ic" path="res://scripts/gameplay.gd" id="1_7biu0"]
+[ext_resource type="FontFile" uid="uid://geudg5nxd8v3" path="res://assets/fonts/orbitron.bold.ttf" id="2_l1v76"]
+[ext_resource type="Shader" uid="uid://dbid6whbyeuug" path="res://shader/gameplay_sparkles.gdshader" id="2_t4x03"]
+[ext_resource type="Shader" uid="uid://ctnqtjfigy3cj" path="res://shader/AtmosphereShader.gdshader" id="2_ucu43"]
+[ext_resource type="AudioStream" uid="uid://c6rlxn5yfmbws" path="res://audio/songs/Phantom Thief Call.mp3" id="3_l1v76"]
+[ext_resource type="Script" uid="uid://dkvl8ne01j6ma" path="res://scripts/score_image.gd" id="3_ocj2s"]
+[ext_resource type="Shader" uid="uid://cnm4uu2lho1a7" path="res://shader/gameplay_aura.gdshader" id="3_ucu43"]
+[ext_resource type="Texture2D" uid="uid://bgo04xq636lu6" path="res://assets/UI/ComboGlow/keys.png" id="5_din8e"]
+[ext_resource type="Script" uid="uid://dlynuke7bjmsl" path="res://scripts/key_ui.gd" id="6_4bh5q"]
+[ext_resource type="Texture2D" uid="uid://cfej0oilm0qda" path="res://assets/UI/gameplay ui/Perfect.png" id="6_25e7j"]
+[ext_resource type="Script" uid="uid://cu22ss0wcas4k" path="res://scripts/judgement_image.gd" id="8_101mb"]
+[ext_resource type="FontFile" uid="uid://b36vfqu6w2so6" path="res://assets/fonts/montserrat.extrabold.ttf" id="9_hbo4f"]
+[ext_resource type="Texture2D" uid="uid://dewqq2prjiucg" path="res://assets/UI/gameplay ui/finalscore.png" id="9_w3w6i"]
+[ext_resource type="Texture2D" uid="uid://iomdinf1vvp0" path="res://assets/UI/gameplay ui/progressbar.png" id="11_pv71h"]
+[ext_resource type="Texture2D" uid="uid://dlygm5xk2l4g1" path="res://assets/UI/menuburganimation/sprite_01.png" id="12_mesn4"]
+[ext_resource type="Texture2D" uid="uid://vxnj3thnrxpy" path="res://assets/UI/menuburganimation/sprite_03.png" id="13_525vb"]
+[ext_resource type="Texture2D" uid="uid://dbx4dqalq4vey" path="res://assets/UI/menuburganimation/sprite_02.png" id="14_25e7j"]
+[ext_resource type="Script" uid="uid://bwa1di7yisy46" path="res://scripts/pause_controller.gd" id="15_525vb"]
+[ext_resource type="Texture2D" uid="uid://dvlklcg6ptt8q" path="res://assets/UI/pauses/pausebackground.png" id="16_525vb"]
+[ext_resource type="FontFile" uid="uid://bgxk0p6ddpfub" path="res://assets/fonts/BebasNeue-Regular.ttf" id="16_w3w6i"]
+[ext_resource type="Texture2D" uid="uid://c8nyyd37vqddb" path="res://assets/UI/pauses/pausebutton1.png" id="17_25e7j"]
+[ext_resource type="Script" uid="uid://bfr46d78ppvhf" path="res://scripts/pause_buttons.gd" id="17_t4x03"]
+[ext_resource type="Texture2D" uid="uid://bsxrl1fcjy051" path="res://assets/UI/pauses/pausebutton3.png" id="18_t4x03"]
+[ext_resource type="Texture2D" uid="uid://bwuuk5lag6c2y" path="res://assets/UI/pauses/pausebutton2.png" id="19_ucu43"]
+[ext_resource type="Texture2D" uid="uid://d2gx1rdmverm6" path="res://assets/UI/ContinueSkipButtons/sprite_04.png" id="25_3v6uj"]
+[ext_resource type="Texture2D" uid="uid://b2f3nv381cvuy" path="res://assets/UI/ContinueSkipButtons/sprite_06.png" id="26_rqnht"]
+[ext_resource type="Texture2D" uid="uid://cn6iq83gyxfcn" path="res://assets/UI/ContinueSkipButtons/sprite_05.png" id="27_srvxn"]
+[ext_resource type="Texture2D" uid="uid://byb6w367m6hp7" path="res://assets/UI/ContinueSkipButtons/sprite_01.png" id="28_sqtar"]
+[ext_resource type="Texture2D" uid="uid://chhhmmo3n3vy" path="res://assets/UI/ContinueSkipButtons/sprite_03.png" id="29_67d6o"]
+[ext_resource type="Texture2D" uid="uid://c3au7hvdtb3fk" path="res://assets/UI/ContinueSkipButtons/sprite_02.png" id="30_5vu4g"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_jq8tk"]
+shader = ExtResource("2_ucu43")
+shader_parameter/atmosphere_intensity = 0.08
+shader_parameter/atmosphere_color = Color(0.08, 0.12, 0.28, 1)
+shader_parameter/effect_time = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_3xd07"]
+shader = ExtResource("2_t4x03")
+shader_parameter/sparkle_intensity = 0.35
+shader_parameter/gold_color = Color(1, 0.84, 0.35, 1)
+shader_parameter/white_color = Color(1, 1, 1, 1)
+shader_parameter/effect_time = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_t4x03"]
+shader = ExtResource("3_ucu43")
+shader_parameter/aura_intensity = 0.0
+shader_parameter/gold_color = Color(1, 0.65, 0.05, 1)
+shader_parameter/glow_width = 0.065
+shader_parameter/energy_speed = 0.45
+shader_parameter/aura_time = 0.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3xd07"]
+size = Vector2(737, 40)
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_25e7j"]
+points = PackedVector2Array(293.5, 530, 467.1, 530, 435, 720, 229, 720)
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_ucu43"]
+points = PackedVector2Array(467.1, 530, 640, 530, 640, 720, 435, 720)
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_cuhxg"]
+points = PackedVector2Array(640, 530, 812.9, 530, 845, 720, 640, 720)
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_vrqbj"]
+points = PackedVector2Array(812.9, 530, 986.5, 530, 1051, 720, 845, 720)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mesn4"]
+texture = ExtResource("12_mesn4")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_525vb"]
+texture = ExtResource("13_525vb")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_25e7j"]
+texture = ExtResource("14_25e7j")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3xd07"]
+texture = ExtResource("17_25e7j")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jq8tk"]
+texture = ExtResource("18_t4x03")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6fhyq"]
+texture = ExtResource("19_ucu43")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_t7n2i"]
+texture = ExtResource("17_25e7j")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_h83rl"]
+texture = ExtResource("18_t4x03")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j0ogg"]
+texture = ExtResource("19_ucu43")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cdwd0"]
+texture = ExtResource("17_25e7j")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jcwe0"]
+texture = ExtResource("18_t4x03")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_yx7sk"]
+texture = ExtResource("19_ucu43")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h83rl"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.039215688, 0.05490196, 0.15294118, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3t6hu"]
+texture = ExtResource("25_3v6uj")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_lrmib"]
+texture = ExtResource("26_rqnht")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jphf3"]
+texture = ExtResource("27_srvxn")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ihq6a"]
+texture = ExtResource("28_sqtar")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8snl6"]
+texture = ExtResource("29_67d6o")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iwtn5"]
+texture = ExtResource("30_5vu4g")
+
+[node name="GamePlay" type="Control" unique_id=489759960]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7biu0")
+
+[node name="AtmosphereOverlay" type="ColorRect" parent="." unique_id=830506768]
+z_index = -2
+material = SubResource("ShaderMaterial_jq8tk")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="DarkOverlay" type="ColorRect" parent="." unique_id=578898263]
+modulate = Color(1, 1, 1, 0.91764706)
+z_index = -2
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -4.0
+offset_right = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.039215688, 0.05490196, 0.15294118, 0.93333334)
+
+[node name="SparkleOverlay" type="ColorRect" parent="." unique_id=1530262846]
+z_index = 10
+material = SubResource("ShaderMaterial_3xd07")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 1, 1, 0)
+
+[node name="Lane1" type="Polygon2D" parent="." unique_id=680577035]
+color = Color(0.09019608, 0.10980392, 0.21960784, 0.75686276)
+polygon = PackedVector2Array(460, 40, 550, 40, 435, 720, 229, 720)
+
+[node name="Lane2" type="Polygon2D" parent="." unique_id=1617227124]
+color = Color(0.09019608, 0.10980392, 0.21960784, 0.75686276)
+polygon = PackedVector2Array(550, 40, 640, 40, 640, 720, 435, 720)
+
+[node name="Lane3" type="Polygon2D" parent="." unique_id=1214857330]
+color = Color(0.09019608, 0.10980392, 0.21960784, 0.75686276)
+polygon = PackedVector2Array(640, 40, 730, 40, 845, 720, 640, 720)
+
+[node name="Lane4" type="Polygon2D" parent="." unique_id=887957330]
+color = Color(0.09019608, 0.10980392, 0.21960784, 0.75686276)
+polygon = PackedVector2Array(730, 40, 820, 40, 1051, 720, 845, 720)
+
+[node name="LaneLeftEdge" type="Line2D" parent="." unique_id=713239917]
+points = PackedVector2Array(460, 40, 229, 720)
+width = 2.0
+default_color = Color(1, 1, 1, 0.35686275)
+antialiased = true
+
+[node name="LaneDivider1" type="Line2D" parent="." unique_id=735130141]
+points = PackedVector2Array(550, 40, 435, 720)
+width = 2.0
+default_color = Color(1, 1, 1, 0.35686275)
+antialiased = true
+
+[node name="LaneDivider2" type="Line2D" parent="." unique_id=656291297]
+points = PackedVector2Array(640, 40, 640, 720)
+width = 2.0
+default_color = Color(1, 1, 1, 0.35686275)
+antialiased = true
+
+[node name="LaneDivider3" type="Line2D" parent="." unique_id=1451755434]
+points = PackedVector2Array(730, 40, 845, 720)
+width = 2.0
+default_color = Color(1, 1, 1, 0.35686275)
+antialiased = true
+
+[node name="LaneRightEdge" type="Line2D" parent="." unique_id=351314100]
+points = PackedVector2Array(820, 40, 1051, 720)
+width = 2.0
+default_color = Color(1, 1, 1, 0.35686275)
+antialiased = true
+
+[node name="AuraOverlay" type="ColorRect" parent="." unique_id=100458683]
+z_index = 9
+material = SubResource("ShaderMaterial_t4x03")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="JudgmentZone1" type="Area2D" parent="." unique_id=1791969796]
+position = Vector2(646, 560)
+
+[node name="HitLine" type="Line2D" parent="JudgmentZone1" unique_id=398777279]
+position = Vector2(-644.47815, -972.375)
+scale = Vector2(1.0054345, 1.6875)
+points = PackedVector2Array(280, 570, 1000, 570)
+width = 8.0
+default_color = Color(1, 0, 0, 1)
+joint_mode = 1
+begin_cap_mode = 2
+end_cap_mode = 2
+antialiased = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="JudgmentZone1" unique_id=1005645425]
+position = Vector2(-3.5, -11)
+shape = SubResource("RectangleShape2D_3xd07")
+
+[node name="MobileControls" type="Control" parent="." unique_id=738021727]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Lane1Touch" type="TouchScreenButton" parent="MobileControls" unique_id=566088841]
+shape = SubResource("ConvexPolygonShape2D_25e7j")
+shape_centered = false
+passby_press = true
+action = "lane_1"
+
+[node name="Lane2Touch" type="TouchScreenButton" parent="MobileControls" unique_id=450311485]
+shape = SubResource("ConvexPolygonShape2D_ucu43")
+shape_centered = false
+passby_press = true
+action = "lane_2"
+
+[node name="Lane3Touch" type="TouchScreenButton" parent="MobileControls" unique_id=66568392]
+shape = SubResource("ConvexPolygonShape2D_cuhxg")
+shape_centered = false
+passby_press = true
+action = "lane_3"
+
+[node name="Lane4Touch" type="TouchScreenButton" parent="MobileControls" unique_id=2058578427]
+shape = SubResource("ConvexPolygonShape2D_vrqbj")
+shape_centered = false
+passby_press = true
+action = "lane_4"
+
+[node name="GameUI" type="Control" parent="." unique_id=2019490193]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DButton" type="TextureRect" parent="GameUI" unique_id=451046143]
+layout_mode = 0
+offset_left = 287.0
+offset_top = 585.0
+offset_right = 428.0
+offset_bottom = 706.0
+texture = ExtResource("5_din8e")
+expand_mode = 1
+script = ExtResource("6_4bh5q")
+
+[node name="KeyLabel" type="Label" parent="GameUI/DButton" unique_id=1468395883]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -21.0
+offset_top = -25.5
+offset_right = 21.0
+offset_bottom = 25.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_l1v76")
+theme_override_font_sizes/font_size = 50
+text = "D"
+
+[node name="FButton" type="TextureRect" parent="GameUI" unique_id=738808877]
+layout_mode = 0
+offset_left = 479.0
+offset_top = 585.0
+offset_right = 620.0
+offset_bottom = 706.0
+texture = ExtResource("5_din8e")
+expand_mode = 1
+script = ExtResource("6_4bh5q")
+
+[node name="KeyLabel" type="Label" parent="GameUI/FButton" unique_id=461506129]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -18.0
+offset_top = -25.5
+offset_right = 18.0
+offset_bottom = 25.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_l1v76")
+theme_override_font_sizes/font_size = 50
+text = "F"
+
+[node name="JButton" type="TextureRect" parent="GameUI" unique_id=1079829002]
+layout_mode = 0
+offset_left = 670.0
+offset_top = 585.0
+offset_right = 811.0
+offset_bottom = 706.0
+texture = ExtResource("5_din8e")
+expand_mode = 1
+script = ExtResource("6_4bh5q")
+
+[node name="KeyLabel" type="Label" parent="GameUI/JButton" unique_id=601921286]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -19.5
+offset_top = -25.5
+offset_right = 19.5
+offset_bottom = 25.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_l1v76")
+theme_override_font_sizes/font_size = 50
+text = "J"
+
+[node name="KButton" type="TextureRect" parent="GameUI" unique_id=1858898420]
+layout_mode = 0
+offset_left = 862.0
+offset_top = 585.0
+offset_right = 1003.0
+offset_bottom = 706.0
+texture = ExtResource("5_din8e")
+expand_mode = 1
+script = ExtResource("6_4bh5q")
+
+[node name="KeyLabel" type="Label" parent="GameUI/KButton" unique_id=552354635]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -25.5
+offset_right = 20.0
+offset_bottom = 25.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_l1v76")
+theme_override_font_sizes/font_size = 50
+text = "K"
+
+[node name="JudgementImage" type="TextureRect" parent="GameUI" unique_id=717514315]
+z_index = 10
+texture_filter = 1
+layout_mode = 0
+offset_left = 878.0
+offset_top = 195.0
+offset_right = 1148.0
+offset_bottom = 330.0
+mouse_filter = 2
+texture = ExtResource("6_25e7j")
+script = ExtResource("8_101mb")
+
+[node name="JudgementLabel" type="Label" parent="GameUI/JudgementImage" unique_id=1558667834]
+z_index = 10
+layout_mode = 1
+offset_left = 69.99994
+offset_top = 56.99997
+offset_right = 206.0
+offset_bottom = 103.0
+rotation = -0.15707964
+scale = Vector2(1.0103058, 0.980485)
+theme_override_fonts/font = ExtResource("9_hbo4f")
+theme_override_font_sizes/font_size = 25
+text = "PERFECT!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ComboLabel" type="Label" parent="." unique_id=1955699825]
+z_index = 10
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -78.5
+offset_top = 211.0
+offset_right = 78.5
+offset_bottom = 239.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_l1v76")
+theme_override_font_sizes/font_size = 28
+text = "COMBO: 0"
+
+[node name="PauseController" type="Node" parent="." unique_id=1257198554]
+process_mode = 3
+script = ExtResource("15_525vb")
+
+[node name="ScoreImage" type="TextureRect" parent="." unique_id=558471483]
+layout_mode = 0
+offset_left = 7.0
+offset_top = -25.0
+offset_right = 437.0
+offset_bottom = 177.0
+texture = ExtResource("9_w3w6i")
+expand_mode = 1
+script = ExtResource("3_ocj2s")
+
+[node name="ScoreLabel" type="Label" parent="ScoreImage" unique_id=467105701]
+layout_mode = 0
+offset_left = 80.0
+offset_top = 87.0
+offset_right = 232.0
+offset_bottom = 115.0
+theme_override_fonts/font = ExtResource("2_l1v76")
+theme_override_font_sizes/font_size = 28
+text = "SCORE: 0"
+
+[node name="ScoreGauge" type="TextureProgressBar" parent="ScoreImage" unique_id=1391114564]
+visibility_layer = 2
+z_index = -1
+texture_filter = 1
+layout_mode = 1
+offset_left = 40.000008
+offset_top = 50.0
+offset_right = 963.0
+offset_bottom = 501.0
+scale = Vector2(0.38, 0.2)
+value = 100.0
+texture_progress = ExtResource("11_pv71h")
+
+[node name="AddedScore" type="Label" parent="ScoreImage" unique_id=1724817809]
+layout_mode = 0
+offset_left = 339.0
+offset_top = 152.0
+offset_right = 399.8676
+offset_bottom = 183.45996
+rotation = -0.09929703
+theme_override_fonts/font = ExtResource("2_l1v76")
+theme_override_font_sizes/font_size = 22
+text = "+100"
+
+[node name="PauseLayer" type="CanvasLayer" parent="." unique_id=1063762947]
+
+[node name="MenuButton" type="Button" parent="PauseLayer" unique_id=2112292492]
+texture_filter = 1
+offset_left = 1177.0
+offset_top = 21.0
+offset_right = 1250.0
+offset_bottom = 77.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_mesn4")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_525vb")
+theme_override_styles/hover = SubResource("StyleBoxTexture_25e7j")
+
+[node name="PausePanel" type="Panel" parent="PauseLayer" unique_id=1783078434]
+visible = false
+z_index = 100
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="PauseLayer/PausePanel" unique_id=430529861]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.4862745)
+
+[node name="PauseOverlay" type="TextureRect" parent="PauseLayer/PausePanel" unique_id=692197440]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -201.5
+offset_top = -196.0
+offset_right = 201.5
+offset_bottom = 196.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("16_525vb")
+expand_mode = 1
+
+[node name="PauseButtons" type="VBoxContainer" parent="PauseLayer/PausePanel" unique_id=1811509699]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -150.0
+offset_top = -112.0
+offset_right = 150.0
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+script = ExtResource("17_t4x03")
+
+[node name="ContinueButton" type="Button" parent="PauseLayer/PausePanel/PauseButtons" unique_id=858996379]
+custom_minimum_size = Vector2(300, 60)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_l1v76")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxTexture_3xd07")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jq8tk")
+theme_override_styles/hover = SubResource("StyleBoxTexture_6fhyq")
+text = "CONTINUE"
+
+[node name="RestartButton" type="Button" parent="PauseLayer/PausePanel/PauseButtons" unique_id=790126567]
+custom_minimum_size = Vector2(300, 60)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_l1v76")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxTexture_t7n2i")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_h83rl")
+theme_override_styles/hover = SubResource("StyleBoxTexture_j0ogg")
+text = "RESTART SONG"
+
+[node name="QuitButton" type="Button" parent="PauseLayer/PausePanel/PauseButtons" unique_id=520298073]
+custom_minimum_size = Vector2(300, 60)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_l1v76")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxTexture_cdwd0")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jcwe0")
+theme_override_styles/hover = SubResource("StyleBoxTexture_yx7sk")
+text = "QUIT TO MENU"
+
+[node name="ResumeCountdown" type="Label" parent="PauseLayer" unique_id=303430946]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("16_w3w6i")
+theme_override_font_sizes/font_size = 100
+text = "5"
+
+[node name="NoteSpawnTimer" type="Timer" parent="." unique_id=1095089116]
+wait_time = 2.0
+autostart = true
+
+[node name="MusicPlayer" type="AudioStreamPlayer2D" parent="." unique_id=1312394347]
+stream = ExtResource("3_l1v76")
+volume_db = 5.0
+
+[node name="TutorialLayer" type="CanvasLayer" parent="." unique_id=2066209080]
+
+[node name="TutorialUI" type="Control" parent="TutorialLayer" unique_id=861665399]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="DimBackground" type="ColorRect" parent="TutorialLayer/TutorialUI" unique_id=619849731]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.039215688, 0.05490196, 0.15294118, 0.7294118)
+
+[node name="TutorialCenter" type="CenterContainer" parent="TutorialLayer/TutorialUI" unique_id=1000911273]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TutorialPanel" type="PanelContainer" parent="TutorialLayer/TutorialUI/TutorialCenter" unique_id=115432132]
+custom_minimum_size = Vector2(700, 250)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_h83rl")
+
+[node name="TutorialMargin" type="MarginContainer" parent="TutorialLayer/TutorialUI/TutorialCenter/TutorialPanel" unique_id=318018242]
+layout_mode = 2
+theme_override_constants/margin_left = 35
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 35
+theme_override_constants/margin_bottom = 30
+
+[node name="TutorialContent" type="VBoxContainer" parent="TutorialLayer/TutorialUI/TutorialCenter/TutorialPanel/TutorialMargin" unique_id=1119723545]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="TutorialTitle" type="Label" parent="TutorialLayer/TutorialUI/TutorialCenter/TutorialPanel/TutorialMargin/TutorialContent" unique_id=2088012797]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.039215688, 0.05490196, 0.15294118, 1)
+theme_override_fonts/font = ExtResource("16_w3w6i")
+theme_override_font_sizes/font_size = 35
+text = "WELCOME TO NOCTURNE"
+horizontal_alignment = 1
+
+[node name="TutorialDescription" type="Label" parent="TutorialLayer/TutorialUI/TutorialCenter/TutorialPanel/TutorialMargin/TutorialContent" unique_id=969529817]
+custom_maximum_size = Vector2(620, 100)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.039215688, 0.05490196, 0.15294118, 1)
+theme_override_fonts/font = ExtResource("9_hbo4f")
+theme_override_font_sizes/font_size = 18
+text = "Your journey into the world of sound begins here. Learn the basics of NOCTURNE before entering the rhythm."
+autowrap_mode = 2
+
+[node name="TutorialActions" type="HBoxContainer" parent="TutorialLayer/TutorialUI/TutorialCenter/TutorialPanel/TutorialMargin/TutorialContent" unique_id=1573181463]
+custom_minimum_size = Vector2(0, 25)
+custom_maximum_size = Vector2(-1, 78)
+layout_mode = 2
+theme_override_constants/separation = 15
+alignment = 2
+
+[node name="SkipTutorialButton" type="Button" parent="TutorialLayer/TutorialUI/TutorialCenter/TutorialPanel/TutorialMargin/TutorialContent/TutorialActions" unique_id=2033872331]
+custom_minimum_size = Vector2(130, 45)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("9_hbo4f")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxTexture_3t6hu")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_lrmib")
+theme_override_styles/hover = SubResource("StyleBoxTexture_jphf3")
+
+[node name="ContinueButton" type="Button" parent="TutorialLayer/TutorialUI/TutorialCenter/TutorialPanel/TutorialMargin/TutorialContent/TutorialActions" unique_id=787628830]
+custom_minimum_size = Vector2(130, 45)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("9_hbo4f")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxTexture_ihq6a")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_8snl6")
+theme_override_styles/hover = SubResource("StyleBoxTexture_iwtn5")
+
+[connection signal="area_entered" from="JudgmentZone1" to="." method="_on_judgment_zone_1_area_entered"]
+[connection signal="area_exited" from="JudgmentZone1" to="." method="_on_judgment_zone_1_area_exited"]
+[connection signal="pressed" from="PauseLayer/MenuButton" to="PauseController" method="_on_menu_button_pressed"]
+[connection signal="pressed" from="PauseLayer/PausePanel/PauseButtons/ContinueButton" to="PauseController" method="_on_continue_button_pressed"]
+[connection signal="pressed" from="PauseLayer/PausePanel/PauseButtons/RestartButton" to="PauseController" method="_on_restart_button_pressed"]
+[connection signal="pressed" from="PauseLayer/PausePanel/PauseButtons/QuitButton" to="PauseController" method="_on_quit_button_pressed"]
+[connection signal="pressed" from="TutorialLayer/TutorialUI/TutorialCenter/TutorialPanel/TutorialMargin/TutorialContent/TutorialActions/SkipTutorialButton" to="." method="_on_skip_tutorial_button_pressed"]
+[connection signal="pressed" from="TutorialLayer/TutorialUI/TutorialCenter/TutorialPanel/TutorialMargin/TutorialContent/TutorialActions/ContinueButton" to="." method="_on_continue_button_pressed"]

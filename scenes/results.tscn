@@ -1,0 +1,167 @@
+[gd_scene format=3 uid="uid://ivy2cm2xudor"]
+
+[ext_resource type="Script" uid="uid://nnhq8wgc8rbg" path="res://scripts/results.gd" id="1_qh7lt"]
+[ext_resource type="FontFile" uid="uid://bgxk0p6ddpfub" path="res://assets/fonts/BebasNeue-Regular.ttf" id="2_r4wmc"]
+[ext_resource type="Texture2D" uid="uid://numprxv5dlsy" path="res://assets/UI/resultfram.png" id="2_s58my"]
+[ext_resource type="FontFile" uid="uid://b36vfqu6w2so6" path="res://assets/fonts/montserrat.extrabold.ttf" id="3_s58my"]
+
+[node name="Result" type="Control" unique_id=2020537629]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qh7lt")
+
+[node name="Background" type="ColorRect" parent="." unique_id=47765026]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.039215688, 0.05490196, 0.15294118, 1)
+
+[node name="DarkOverlay" type="ColorRect" parent="." unique_id=571246866]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.32941177)
+
+[node name="ColorRect" type="ColorRect" parent="DarkOverlay" unique_id=1794975433]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -273.5
+offset_top = -288.5
+offset_right = 273.5
+offset_bottom = 288.5
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.07058824, 0.019607844, 0.03137255, 1)
+
+[node name="TextureRect" type="TextureRect" parent="DarkOverlay" unique_id=687686000]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -273.5
+offset_top = -288.5
+offset_right = 273.5
+offset_bottom = 288.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_s58my")
+expand_mode = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="DarkOverlay" unique_id=542079237]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MainLayout" type="VBoxContainer" parent="DarkOverlay/CenterContainer" unique_id=1659869203]
+layout_mode = 2
+offset_transform_enabled = true
+theme_override_constants/separation = 12
+
+[node name="Header" type="Label" parent="DarkOverlay/CenterContainer/MainLayout" unique_id=1434756572]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_r4wmc")
+theme_override_font_sizes/font_size = 48
+text = "RESULTS"
+
+[node name="SongTitle" type="Label" parent="DarkOverlay/CenterContainer/MainLayout" unique_id=1665163081]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_r4wmc")
+theme_override_font_sizes/font_size = 32
+
+[node name="DifficultyLabel" type="Label" parent="DarkOverlay/CenterContainer/MainLayout" unique_id=491294048]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_s58my")
+theme_override_font_sizes/font_size = 18
+text = "DIFFICULTY: NORMAL"
+
+[node name="RankLabel" type="Label" parent="DarkOverlay/CenterContainer/MainLayout" unique_id=1294566270]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_r4wmc")
+theme_override_font_sizes/font_size = 64
+text = "RANK: S"
+
+[node name="ScoreLabel" type="Label" parent="DarkOverlay/CenterContainer/MainLayout" unique_id=173380273]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_r4wmc")
+theme_override_font_sizes/font_size = 36
+text = "SCORE: 000000"
+
+[node name="AccuracyLabel" type="Label" parent="DarkOverlay/CenterContainer/MainLayout" unique_id=530553943]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_s58my")
+theme_override_font_sizes/font_size = 24
+text = "ACCURACY:"
+
+[node name="MaxComboLabel" type="Label" parent="DarkOverlay/CenterContainer/MainLayout" unique_id=1179259257]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("3_s58my")
+theme_override_font_sizes/font_size = 22
+text = "MAX COMBO:"
+
+[node name="JudgmentBreakdown" type="VBoxContainer" parent="DarkOverlay/CenterContainer/MainLayout" unique_id=516304604]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="PerfectLabel" type="Label" parent="DarkOverlay/CenterContainer/MainLayout/JudgmentBreakdown" unique_id=367629663]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("3_s58my")
+theme_override_font_sizes/font_size = 18
+text = "PERFECT:"
+
+[node name="GreatLabel" type="Label" parent="DarkOverlay/CenterContainer/MainLayout/JudgmentBreakdown" unique_id=593610277]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.65882355, 0.33333334, 0.96862745, 1)
+theme_override_fonts/font = ExtResource("3_s58my")
+theme_override_font_sizes/font_size = 18
+text = "GREAT:"
+
+[node name="GoodLabel" type="Label" parent="DarkOverlay/CenterContainer/MainLayout/JudgmentBreakdown" unique_id=1329607692]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0, 0.8509804, 1, 1)
+theme_override_fonts/font = ExtResource("3_s58my")
+theme_override_font_sizes/font_size = 18
+text = "GOOD:"
+
+[node name="MissLabel" type="Label" parent="DarkOverlay/CenterContainer/MainLayout/JudgmentBreakdown" unique_id=1962266284]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_s58my")
+theme_override_font_sizes/font_size = 18
+text = "MISS:"

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dckinng0hg3k6"
+path="res://.godot/imported/Phantom Circuit.mp3-881e83eac19729a1242fa601162423d9.mp3str"
+
+[deps]
+
+source_file="res://audio/songs/Phantom Circuit.mp3"
+dest_files=["res://.godot/imported/Phantom Circuit.mp3-881e83eac19729a1242fa601162423d9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

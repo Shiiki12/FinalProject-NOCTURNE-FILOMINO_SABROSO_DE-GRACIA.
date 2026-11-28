@@ -1,0 +1,293 @@
+[gd_scene format=3 uid="uid://ca2hkxv0l2lew"]
+
+[ext_resource type="Script" uid="uid://c3ym4trlm1g32" path="res://scripts/main_menu.gd" id="1_bqqt6"]
+[ext_resource type="FontFile" uid="uid://b36vfqu6w2so6" path="res://assets/fonts/montserrat.extrabold.ttf" id="2_bqqt6"]
+[ext_resource type="Texture2D" uid="uid://uqx8o1q0n25x" path="res://assets/characters/transparentchara.png" id="3_tbmy8"]
+[ext_resource type="Shader" uid="uid://7a0c1cq33q27" path="res://shader/main_menu1.gdshader" id="4_oa1go"]
+[ext_resource type="Shader" uid="uid://nxnk2ooxmhga" path="res://shader/main_menu.gdshader" id="4_rtw2f"]
+[ext_resource type="Texture2D" uid="uid://kvtvwih5utac" path="res://assets/characters/masked_thief.png" id="4_wu84c"]
+[ext_resource type="Texture2D" uid="uid://1yihnmxjurul" path="res://assets/UI/main menubutton/sprite_04.png" id="6_5dd4i"]
+[ext_resource type="Texture2D" uid="uid://dh4qve7x8e41f" path="res://assets/UI/LOGO.png" id="7_oa1go"]
+[ext_resource type="Texture2D" uid="uid://c8vv6cdlyoy21" path="res://assets/UI/main menubutton/sprite_06.png" id="9_5pajh"]
+[ext_resource type="Texture2D" uid="uid://cmucue8efwnaa" path="res://assets/UI/main menubutton/sprite_10.png" id="9_lgwnu"]
+[ext_resource type="Texture2D" uid="uid://do47riipo2j83" path="res://assets/UI/main menubutton/sprite_16.png" id="10_flqon"]
+[ext_resource type="Texture2D" uid="uid://b0nivl7w8a43o" path="res://assets/UI/main menubutton/sprite_05.png" id="10_j7ex8"]
+[ext_resource type="Texture2D" uid="uid://cy3xvu6dgnjqa" path="res://assets/UI/main menubutton/sprite_12.png" id="12_a8gd2"]
+[ext_resource type="Texture2D" uid="uid://ckl8lmpn5v22" path="res://assets/UI/main menubutton/sprite_11.png" id="13_hstxw"]
+[ext_resource type="Texture2D" uid="uid://vmfmu0ast71j" path="res://assets/UI/main menubutton/sprite_18.png" id="15_8egab"]
+[ext_resource type="Texture2D" uid="uid://dlb7llbjlfehf" path="res://assets/UI/main menubutton/sprite_17.png" id="16_gw5y6"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5mov7"]
+shader = ExtResource("4_oa1go")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6fhyq"]
+shader = ExtResource("4_rtw2f")
+shader_parameter/glow_color = Color(1, 1, 1, 0.8)
+shader_parameter/glow_strength = 1.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_icmcd"]
+texture = ExtResource("6_5dd4i")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1ajci"]
+texture = ExtResource("9_5pajh")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rcqid"]
+texture = ExtResource("10_j7ex8")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tmk87"]
+texture = ExtResource("9_lgwnu")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7b55j"]
+texture = ExtResource("12_a8gd2")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5pajh"]
+texture = ExtResource("13_hstxw")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cf0xr"]
+texture = ExtResource("10_flqon")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j7ex8"]
+texture = ExtResource("15_8egab")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_a8gd2"]
+texture = ExtResource("16_gw5y6")
+
+[node name="MainMenu" type="Control" unique_id=866558456]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bqqt6")
+
+[node name="Background" type="TextureRect" parent="." unique_id=135677632]
+modulate = Color(0.83889705, 0.83889705, 0.838897, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_wu84c")
+expand_mode = 3
+
+[node name="Character" type="TextureRect" parent="." unique_id=773962828]
+modulate = Color(0.8392157, 0.8392157, 0.8392157, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_tbmy8")
+expand_mode = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=75406975]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1067121723]
+layout_mode = 2
+
+[node name="LogoHolder" type="Control" parent="MarginContainer/VBoxContainer" unique_id=357756290]
+custom_maximum_size = Vector2(0, 0)
+layout_mode = 2
+
+[node name="LogoShadow" type="TextureRect" parent="MarginContainer/VBoxContainer/LogoHolder" unique_id=843758463]
+modulate = Color(1, 1, 1, 0.5019608)
+layout_mode = 0
+offset_left = 68.0
+offset_top = 48.0
+offset_right = 488.0
+offset_bottom = 208.0
+texture = ExtResource("7_oa1go")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Logo" type="TextureRect" parent="MarginContainer/VBoxContainer/LogoHolder" unique_id=1767596772]
+layout_mode = 0
+offset_left = 58.0
+offset_top = 38.0
+offset_right = 478.0
+offset_bottom = 198.0
+texture = ExtResource("7_oa1go")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PlayHolder" type="Control" parent="MarginContainer/VBoxContainer" unique_id=1598855286]
+layout_mode = 2
+
+[node name="PlayButtonRed" type="TextureRect" parent="MarginContainer/VBoxContainer/PlayHolder" unique_id=467575661]
+material = SubResource("ShaderMaterial_5mov7")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 75.00002
+offset_top = 237.99997
+offset_right = -905.0
+offset_bottom = 346.49994
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -0.05235988
+pivot_offset = Vector2(150, 54.25)
+texture = ExtResource("6_5dd4i")
+expand_mode = 1
+
+[node name="PlayButtonShadow" type="TextureRect" parent="MarginContainer/VBoxContainer/PlayHolder" unique_id=1328281019]
+material = SubResource("ShaderMaterial_6fhyq")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 89.99995
+offset_top = 239.00009
+offset_right = -890.0
+offset_bottom = 347.50012
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -0.05235988
+pivot_offset = Vector2(150, 54.25)
+texture = ExtResource("6_5dd4i")
+expand_mode = 1
+
+[node name="PlayButton" type="Button" parent="MarginContainer/VBoxContainer/PlayHolder" unique_id=406414603]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 80.0
+offset_top = 240.0
+offset_right = -900.0
+offset_bottom = 348.5
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -0.05235988
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_bqqt6")
+theme_override_font_sizes/font_size = 38
+theme_override_styles/normal = SubResource("StyleBoxTexture_icmcd")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_1ajci")
+theme_override_styles/hover = SubResource("StyleBoxTexture_rcqid")
+
+[node name="SettingsHolder" type="Control" parent="MarginContainer/VBoxContainer" unique_id=1401232398]
+layout_mode = 2
+
+[node name="SettingsButtonRed" type="TextureRect" parent="MarginContainer/VBoxContainer/SettingsHolder" unique_id=1174088054]
+material = SubResource("ShaderMaterial_5mov7")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 75.0
+offset_top = 382.99997
+offset_right = -905.0
+offset_bottom = 491.49997
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -0.05235988
+pivot_offset = Vector2(150, 54.25)
+texture = ExtResource("9_lgwnu")
+expand_mode = 1
+
+[node name="SettingsButtonShadow" type="TextureRect" parent="MarginContainer/VBoxContainer/SettingsHolder" unique_id=665031692]
+material = SubResource("ShaderMaterial_6fhyq")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 89.0
+offset_top = 382.99994
+offset_right = -891.00006
+offset_bottom = 491.49994
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -0.05235988
+pivot_offset = Vector2(150, 54.25)
+texture = ExtResource("9_lgwnu")
+expand_mode = 1
+
+[node name="SettingsButton" type="Button" parent="MarginContainer/VBoxContainer/SettingsHolder" unique_id=76061437]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 80.0
+offset_top = 385.0
+offset_right = -900.0
+offset_bottom = 493.5
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -0.05235988
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_bqqt6")
+theme_override_font_sizes/font_size = 34
+theme_override_styles/normal = SubResource("StyleBoxTexture_tmk87")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_7b55j")
+theme_override_styles/hover = SubResource("StyleBoxTexture_5pajh")
+
+[node name="QuitHolder" type="Control" parent="MarginContainer/VBoxContainer" unique_id=324782124]
+layout_mode = 2
+
+[node name="QuitButtonRed" type="TextureRect" parent="MarginContainer/VBoxContainer/QuitHolder" unique_id=623584810]
+material = SubResource("ShaderMaterial_5mov7")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 72.999985
+offset_top = 516.0
+offset_right = -907.0
+offset_bottom = 624.5001
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -0.05235988
+pivot_offset = Vector2(150, 54.25)
+texture = ExtResource("10_flqon")
+expand_mode = 1
+
+[node name="QuitButtonShadow" type="TextureRect" parent="MarginContainer/VBoxContainer/QuitHolder" unique_id=1656490214]
+material = SubResource("ShaderMaterial_6fhyq")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 89.0
+offset_top = 519.0
+offset_right = -891.0
+offset_bottom = 627.5
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -0.05235988
+pivot_offset = Vector2(150, 54.25)
+texture = ExtResource("10_flqon")
+expand_mode = 1
+
+[node name="QuitButton" type="Button" parent="MarginContainer/VBoxContainer/QuitHolder" unique_id=157696379]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 80.0
+offset_top = 519.0
+offset_right = -900.0
+offset_bottom = 627.5
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -0.05235988
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_bqqt6")
+theme_override_font_sizes/font_size = 39
+theme_override_styles/normal = SubResource("StyleBoxTexture_cf0xr")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_j7ex8")
+theme_override_styles/hover = SubResource("StyleBoxTexture_a8gd2")
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/PlayHolder/PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/SettingsHolder/SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/QuitHolder/QuitButton" to="." method="_on_quit_button_pressed"]

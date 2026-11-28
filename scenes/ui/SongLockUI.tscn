@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://lnh0jtl1pefy"]
+
+[ext_resource type="Texture2D" uid="uid://brmykotol52yu" path="res://assets/UI/padlock.png" id="1_8rhap"]
+[ext_resource type="Script" uid="uid://d38cj3sfmobpb" path="res://scripts/SongLockUI.gd" id="1_u42md"]
+[ext_resource type="FontFile" uid="uid://bgxk0p6ddpfub" path="res://assets/fonts/BebasNeue-Regular.ttf" id="2_u42md"]
+[ext_resource type="Texture2D" uid="uid://batccyebrafcg" path="res://assets/UI/EchoCoin.png" id="3_1ggsq"]
+[ext_resource type="FontFile" uid="uid://b36vfqu6w2so6" path="res://assets/fonts/montserrat.extrabold.ttf" id="4_i63rp"]
+
+[node name="SongLockUI" type="Control" unique_id=1118305247]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -880.0
+offset_bottom = -610.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_u42md")
+
+[node name="DimOverlay" type="ColorRect" parent="." unique_id=1124232971]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.039215688, 0.05490196, 0.15294118, 0.83137256)
+
+[node name="LockIcon" type="TextureRect" parent="." unique_id=698930256]
+texture_filter = 1
+layout_mode = 0
+offset_top = 21.0
+offset_right = 106.0
+offset_bottom = 91.0
+mouse_filter = 2
+texture = ExtResource("1_8rhap")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="LockedLabel" type="Label" parent="." unique_id=831212319]
+layout_mode = 0
+offset_left = 105.0
+offset_top = 21.0
+offset_right = 505.0
+offset_bottom = 66.0
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("2_u42md")
+theme_override_font_sizes/font_size = 25
+text = "LOCKED"
+
+[node name="EchoIcon" type="TextureRect" parent="." unique_id=2140054744]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 52.0
+offset_right = 218.0
+offset_bottom = 81.0
+mouse_filter = 2
+texture = ExtResource("3_1ggsq")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PriceLabel" type="Label" parent="." unique_id=596321983]
+layout_mode = 0
+offset_left = 139.0
+offset_top = 58.0
+offset_right = 457.0
+offset_bottom = 103.0
+theme_override_fonts/font = ExtResource("4_i63rp")
+theme_override_font_sizes/font_size = 13
+text = "900 ECHO REQUIRED"

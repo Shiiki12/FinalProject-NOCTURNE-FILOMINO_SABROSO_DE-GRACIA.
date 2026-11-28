@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://bgpnht7wvv16j"]
+
+[ext_resource type="Script" uid="uid://st32s5swejt7" path="res://scripts/note.gd" id="1_t3yvt"]
+[ext_resource type="Texture2D" uid="uid://ont8y4y30ybw" path="res://assets/UI/gameplay ui/tap_note.png" id="2_1bnk6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3xd07"]
+size = Vector2(144, 35)
+
+[node name="Note" type="Area2D" unique_id=1670452353]
+script = ExtResource("1_t3yvt")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1762467258]
+offset_right = 212.0
+offset_bottom = 128.0
+texture = ExtResource("2_1bnk6")
+expand_mode = 1
+
+[node name="PerspectiveBody" type="Polygon2D" parent="." unique_id=2081172159]
+texture = ExtResource("2_1bnk6")
+polygon = PackedVector2Array(653.08276, 435.90555)
+uv = PackedVector2Array(653.08276, 435.90555)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1535223106]
+position = Vector2(106, 62)
+shape = SubResource("RectangleShape2D_3xd07")

@@ -1,0 +1,419 @@
+[gd_scene format=3 uid="uid://75ykw70hm28l"]
+
+[ext_resource type="Script" uid="uid://dmgh7rk8sfdep" path="res://scripts/song_details.gd" id="1_y6ecw"]
+[ext_resource type="Texture2D" uid="uid://bswehmjpsbbd6" path="res://assets/UI/backbuttonanimation/sprite_01.png" id="2_okbh3"]
+[ext_resource type="Texture2D" uid="uid://bj5q7n4ajmmdx" path="res://assets/backgrounds/selectbackground.png" id="2_ts42q"]
+[ext_resource type="Texture2D" uid="uid://bgmit8xuv5mtw" path="res://assets/UI/backbuttonanimation/sprite_03.png" id="3_ts42q"]
+[ext_resource type="Texture2D" uid="uid://bqkyjkigwhwod" path="res://assets/UI/backbuttonanimation/sprite_02.png" id="4_0eebn"]
+[ext_resource type="Texture2D" uid="uid://dlygm5xk2l4g1" path="res://assets/UI/menuburganimation/sprite_01.png" id="5_eos6o"]
+[ext_resource type="Texture2D" uid="uid://vxnj3thnrxpy" path="res://assets/UI/menuburganimation/sprite_03.png" id="6_f1n1a"]
+[ext_resource type="Texture2D" uid="uid://dbx4dqalq4vey" path="res://assets/UI/menuburganimation/sprite_02.png" id="7_6g7bc"]
+[ext_resource type="Texture2D" uid="uid://d0nqnom0bnniv" path="res://assets/UI/difficultysong/sprite_06.png" id="8_wx0li"]
+[ext_resource type="Texture2D" uid="uid://vcyah725nl2s" path="res://assets/UI/difficultysong/sprite_08.png" id="9_icmcd"]
+[ext_resource type="Texture2D" uid="uid://dg5fjdkkqwncy" path="res://assets/UI/difficultysong/sprite_07.png" id="10_tmk87"]
+[ext_resource type="Texture2D" uid="uid://c0057aguc07dm" path="res://assets/UI/menupanelui.png" id="11_hm41i"]
+[ext_resource type="Texture2D" uid="uid://d0t82ed123le7" path="res://assets/UI/difficultysong/sprite_15.png" id="11_wx0li"]
+[ext_resource type="Texture2D" uid="uid://b7g738fdm3cn5" path="res://assets/UI/menupanelbuttonui/sprite_01.png" id="12_e5flb"]
+[ext_resource type="Texture2D" uid="uid://dbdad8y8vwgr2" path="res://assets/UI/difficultysong/sprite_17.png" id="12_icmcd"]
+[ext_resource type="Texture2D" uid="uid://djqtb4a71co1v" path="res://assets/UI/menupanelbuttonui/sprite_03.png" id="13_imskj"]
+[ext_resource type="Texture2D" uid="uid://w4x2t7dbqljy" path="res://assets/UI/difficultysong/sprite_16.png" id="13_tmk87"]
+[ext_resource type="Texture2D" uid="uid://dpid5evjxa750" path="res://assets/UI/menupanelbuttonui/sprite_02.png" id="14_054o7"]
+[ext_resource type="Texture2D" uid="uid://blfkitxngr2a6" path="res://assets/UI/difficultysong/sprite_23.png" id="14_p3d2m"]
+[ext_resource type="Texture2D" uid="uid://c3e2b1r3e46dl" path="res://assets/UI/difficultysong/sprite_25.png" id="15_cf0xr"]
+[ext_resource type="Texture2D" uid="uid://prfha0s3slqu" path="res://assets/UI/menupanelbuttonui/sprite_04.png" id="15_tqrhe"]
+[ext_resource type="Texture2D" uid="uid://c4rwhj822mygj" path="res://assets/UI/menupanelbuttonui/sprite_06.png" id="16_4q4sw"]
+[ext_resource type="Texture2D" uid="uid://h02gurk12y7k" path="res://assets/UI/difficultysong/sprite_24.png" id="16_p68eo"]
+[ext_resource type="Texture2D" uid="uid://cplp5uwf4tso5" path="res://assets/UI/difficultysong/sprite_30.png" id="17_r2hgj"]
+[ext_resource type="Texture2D" uid="uid://dcbmhhepuu41c" path="res://assets/UI/menupanelbuttonui/sprite_07.png" id="17_rft80"]
+[ext_resource type="Texture2D" uid="uid://cmg2bwd0cf7wf" path="res://assets/UI/difficultysong/sprite_32.png" id="18_4ebbf"]
+[ext_resource type="Texture2D" uid="uid://b7idimrvtcspn" path="res://assets/UI/menupanelbuttonui/sprite_09.png" id="18_xva3o"]
+[ext_resource type="Texture2D" uid="uid://cr2hjcjnx2hu0" path="res://assets/UI/difficultysong/sprite_31.png" id="19_6kwjf"]
+[ext_resource type="Texture2D" uid="uid://225hi15r13li" path="res://assets/UI/menupanelbuttonui/sprite_08.png" id="19_nh3uu"]
+[ext_resource type="Texture2D" uid="uid://cjelgq16mnu6" path="res://assets/UI/menupanelbuttonui/sprite_10.png" id="20_l7bje"]
+[ext_resource type="Texture2D" uid="uid://bxjwb0bqiek7d" path="res://assets/UI/menupanelbuttonui/sprite_12.png" id="21_r1ig1"]
+[ext_resource type="Texture2D" uid="uid://bhxbid0khg3gh" path="res://assets/UI/paneldifficulty.png" id="21_xva3o"]
+[ext_resource type="FontFile" uid="uid://geudg5nxd8v3" path="res://assets/fonts/orbitron.bold.ttf" id="22_nh3uu"]
+[ext_resource type="Texture2D" uid="uid://cvfilbj5mtc2r" path="res://assets/UI/menupanelbuttonui/sprite_11.png" id="22_rd26e"]
+[ext_resource type="FontFile" uid="uid://dwjke32h5myk2" path="res://assets/fonts/orbitron.light.ttf" id="23_l7bje"]
+[ext_resource type="FontFile" uid="uid://dyya3oocpfxc8" path="res://assets/fonts/rajdhani.bold.ttf" id="24_r1ig1"]
+[ext_resource type="FontFile" uid="uid://b36vfqu6w2so6" path="res://assets/fonts/montserrat.extrabold.ttf" id="25_rd26e"]
+[ext_resource type="Texture2D" uid="uid://djf12751l86ge" path="res://assets/UI/menupanelbuttonui/sprite_05.png" id="35_wx0li"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3xd07"]
+texture = ExtResource("8_wx0li")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_l7bje"]
+texture = ExtResource("9_icmcd")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rd26e"]
+texture = ExtResource("10_tmk87")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jq8tk"]
+texture = ExtResource("11_wx0li")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6kwjf"]
+texture = ExtResource("12_icmcd")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_apmdx"]
+texture = ExtResource("13_tmk87")
+modulate_color = Color(1, 1, 1, 0.92156863)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6fhyq"]
+texture = ExtResource("14_p3d2m")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ss80g"]
+texture = ExtResource("15_cf0xr")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_msgkv"]
+texture = ExtResource("16_p68eo")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dwbtc"]
+texture = ExtResource("17_r2hgj")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xva3o"]
+texture = ExtResource("18_4ebbf")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_h83rl"]
+texture = ExtResource("19_6kwjf")
+modulate_color = Color(1, 1, 1, 0.92156863)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kgo8s"]
+texture = ExtResource("17_r2hgj")
+modulate_color = Color(0.48178947, 0.48178947, 0.48178947, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jcwe0"]
+texture = ExtResource("2_okbh3")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6wlo2"]
+texture = ExtResource("3_ts42q")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_l80ik"]
+texture = ExtResource("4_0eebn")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4ebbf"]
+texture = ExtResource("5_eos6o")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_x0ji6"]
+texture = ExtResource("6_f1n1a")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_npldm"]
+texture = ExtResource("7_6g7bc")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_icmcd"]
+texture = ExtResource("12_e5flb")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tmk87"]
+texture = ExtResource("13_imskj")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_p3d2m"]
+texture = ExtResource("14_054o7")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cf0xr"]
+texture = ExtResource("17_rft80")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_p68eo"]
+texture = ExtResource("18_xva3o")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_r2hgj"]
+texture = ExtResource("19_nh3uu")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_abehe"]
+texture = ExtResource("15_tqrhe")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_33u1g"]
+texture = ExtResource("16_4q4sw")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_v84rb"]
+texture = ExtResource("35_wx0li")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vj5e8"]
+texture = ExtResource("20_l7bje")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7ypka"]
+texture = ExtResource("21_r1ig1")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rsqh3"]
+texture = ExtResource("22_rd26e")
+
+[node name="SongDetails" type="Control" unique_id=517799033]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_y6ecw")
+
+[node name="BackgroundArt" type="TextureRect" parent="." unique_id=343694919]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+texture = ExtResource("2_ts42q")
+expand_mode = 1
+
+[node name="BackgroundOverlay" type="ColorRect" parent="." unique_id=1321565026]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.039215688, 0.05490196, 0.15294118, 0.5764706)
+
+[node name="MainLayout" type="Control" parent="." unique_id=1875200863]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -4.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PhantomRecordCard" type="TextureRect" parent="MainLayout" unique_id=120555081]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -540.0
+offset_top = -201.0
+offset_right = 540.0
+offset_bottom = 201.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("21_xva3o")
+expand_mode = 1
+
+[node name="SongCover" type="TextureRect" parent="MainLayout/PhantomRecordCard" unique_id=174067220]
+custom_minimum_size = Vector2(261, 197)
+layout_mode = 0
+offset_left = 82.0
+offset_top = 62.0
+offset_right = 397.0
+offset_bottom = 325.0
+expand_mode = 1
+
+[node name="Content" type="HBoxContainer" parent="MainLayout" unique_id=190911532]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 539.00006
+offset_top = 242.00002
+offset_right = -119.0
+offset_bottom = -178.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -0.09380832
+pivot_offset = Vector2(283.13458, 261.6841)
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="Upper" type="VBoxContainer" parent="MainLayout/Content" unique_id=452043510]
+custom_minimum_size = Vector2(600, 300)
+layout_mode = 2
+
+[node name="SongTitle" type="Label" parent="MainLayout/Content/Upper" unique_id=99504075]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("22_nh3uu")
+theme_override_font_sizes/font_size = 37
+text = "PHANTOM THIEF'S CALL"
+
+[node name="SongDetails" type="Label" parent="MainLayout/Content/Upper" unique_id=514560686]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("23_l7bje")
+theme_override_font_sizes/font_size = 20
+text = "BPM: 134  |  GENRE: ACID JAZZ ROCK  |  E MINOR"
+
+[node name="DifficultyHeading" type="Label" parent="MainLayout" unique_id=975003422]
+layout_mode = 0
+offset_left = 534.0001
+offset_top = 347.00003
+offset_right = 1166.0
+offset_bottom = 398.00003
+rotation = -0.0701823
+theme_override_fonts/font = ExtResource("24_r1ig1")
+theme_override_font_sizes/font_size = 24
+text = "SELECT DIFFICULTY
+"
+
+[node name="EasyButton" type="Button" parent="MainLayout" unique_id=1144087163]
+custom_minimum_size = Vector2(110, 54)
+layout_mode = 0
+offset_left = 526.0
+offset_top = 395.99997
+offset_right = 713.0
+offset_bottom = 468.99997
+rotation = -0.027649961
+theme_override_fonts/font = ExtResource("25_rd26e")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_3xd07")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_l7bje")
+theme_override_styles/hover = SubResource("StyleBoxTexture_rd26e")
+
+[node name="NormalButton" type="Button" parent="MainLayout" unique_id=242665738]
+layout_mode = 0
+offset_left = 719.00006
+offset_top = 385.0
+offset_right = 906.00006
+offset_bottom = 458.0
+rotation = -0.036205348
+theme_override_fonts/font = ExtResource("25_rd26e")
+theme_override_font_sizes/font_size = 29
+theme_override_styles/normal = SubResource("StyleBoxTexture_jq8tk")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_6kwjf")
+theme_override_styles/hover = SubResource("StyleBoxTexture_apmdx")
+
+[node name="HardButton" type="Button" parent="MainLayout" unique_id=1643399589]
+layout_mode = 0
+offset_left = 914.0
+offset_top = 377.0
+offset_right = 1101.0
+offset_bottom = 450.0
+theme_override_fonts/font = ExtResource("25_rd26e")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxTexture_6fhyq")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_ss80g")
+theme_override_styles/hover = SubResource("StyleBoxTexture_msgkv")
+
+[node name="PlayButton" type="Button" parent="." unique_id=1962232728]
+layout_mode = 0
+offset_left = 1042.0
+offset_top = 612.0
+offset_right = 1242.0
+offset_bottom = 693.0
+theme_override_fonts/font = ExtResource("25_rd26e")
+theme_override_font_sizes/font_size = 27
+theme_override_styles/normal = SubResource("StyleBoxTexture_dwbtc")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_xva3o")
+theme_override_styles/hover = SubResource("StyleBoxTexture_h83rl")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_kgo8s")
+text = "
+"
+
+[node name="MenuOverlay" type="ColorRect" parent="." unique_id=246460913]
+visible = false
+z_index = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5372549)
+
+[node name="TopBar" type="Control" parent="." unique_id=1011079566]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(0.9925959, 1)
+
+[node name="BackButton" type="Button" parent="TopBar" unique_id=2006310663]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 20.0
+offset_right = 120.0
+offset_bottom = 70.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_jcwe0")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_6wlo2")
+theme_override_styles/hover = SubResource("StyleBoxTexture_l80ik")
+
+[node name="MenuButton" type="Button" parent="TopBar" unique_id=384708238]
+z_index = 2
+texture_filter = 1
+layout_mode = 0
+offset_left = 1177.0
+offset_top = 21.0
+offset_right = 1250.0
+offset_bottom = 77.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_4ebbf")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_x0ji6")
+theme_override_styles/hover = SubResource("StyleBoxTexture_npldm")
+
+[node name="MenuPanel" type="Control" parent="." unique_id=724869034]
+visible = false
+z_index = 1
+anchors_preset = 0
+offset_left = 930.0
+offset_top = 73.0
+offset_right = 1240.0
+offset_bottom = 433.0
+
+[node name="PanelBackground" type="TextureRect" parent="MenuPanel" unique_id=1644503303]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -9.0
+offset_top = -19.0
+offset_right = -9.0
+offset_bottom = -19.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("11_hm41i")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MenuPanel" unique_id=533291694]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 47.0
+offset_top = 62.00004
+offset_right = -63.0
+offset_bottom = 2.0000305
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 0.055410862
+offset_transform_enabled = true
+theme_override_constants/separation = 8
+
+[node name="SettingsButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=1767482064]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_icmcd")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_tmk87")
+theme_override_styles/hover = SubResource("StyleBoxTexture_p3d2m")
+
+[node name="MainMenuButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=1966349343]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_cf0xr")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_p68eo")
+theme_override_styles/hover = SubResource("StyleBoxTexture_r2hgj")
+
+[node name="RecordsButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=530061788]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_abehe")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_33u1g")
+theme_override_styles/hover = SubResource("StyleBoxTexture_v84rb")
+
+[node name="CloseButton" type="Button" parent="MenuPanel/VBoxContainer" unique_id=737586007]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_vj5e8")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_7ypka")
+theme_override_styles/hover = SubResource("StyleBoxTexture_rsqh3")
+
+[connection signal="pressed" from="MainLayout/EasyButton" to="." method="_on_easy_button_pressed"]
+[connection signal="pressed" from="MainLayout/NormalButton" to="." method="_on_normal_button_pressed"]
+[connection signal="pressed" from="MainLayout/HardButton" to="." method="_on_hard_button_pressed"]
+[connection signal="pressed" from="PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="TopBar/BackButton" to="." method="_on_back_button_pressed"]
+[connection signal="pressed" from="TopBar/MenuButton" to="." method="_on_menu_button_pressed"]
+[connection signal="pressed" from="MenuPanel/VBoxContainer/SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="MenuPanel/VBoxContainer/MainMenuButton" to="." method="_on_main_menu_button_pressed"]
+[connection signal="pressed" from="MenuPanel/VBoxContainer/RecordsButton" to="." method="_on_records_button_pressed"]
+[connection signal="pressed" from="MenuPanel/VBoxContainer/CloseButton" to="." method="_on_close_button_pressed"]

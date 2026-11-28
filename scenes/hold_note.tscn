@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dftsxothnsjr"]
+
+[ext_resource type="Script" uid="uid://8diau8pvi3g4" path="res://scripts/hold_note.gd" id="1_mel0k"]
+[ext_resource type="AudioStream" uid="uid://kpmhecos020m" path="res://audio/sfx/hold_tick.wav" id="2_etj7h"]
+[ext_resource type="Texture2D" uid="uid://hvdbc6j8cte8" path="res://assets/UI/gameplay ui/holdnote.png" id="2_ykmi4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3xd07"]
+size = Vector2(90, 300)
+
+[node name="HoldNote" type="Area2D" unique_id=738551200]
+script = ExtResource("1_mel0k")
+
+[node name="Hold_Body" type="TextureRect" parent="." unique_id=373434011]
+offset_right = 90.0
+offset_bottom = 300.0
+texture = ExtResource("2_ykmi4")
+expand_mode = 1
+
+[node name="PerspectiveBody" type="Polygon2D" parent="." unique_id=389375181]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1339482121]
+z_index = 2
+position = Vector2(45, 150)
+shape = SubResource("RectangleShape2D_3xd07")
+
+[node name="HoldLoopPlayer" type="AudioStreamPlayer2D" parent="." unique_id=949817158]
+stream = ExtResource("2_etj7h")
+volume_db = -20.0
+pitch_scale = 0.66

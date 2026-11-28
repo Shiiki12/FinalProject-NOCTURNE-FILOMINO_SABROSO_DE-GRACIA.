@@ -1,0 +1,437 @@
+[gd_scene format=3 uid="uid://dm8env5ffdruf"]
+
+[ext_resource type="Texture2D" uid="uid://bswehmjpsbbd6" path="res://assets/UI/backbuttonanimation/sprite_01.png" id="1_ajxib"]
+[ext_resource type="Script" uid="uid://dcegsf7xoc02j" path="res://scripts/shop.gd" id="1_gobkm"]
+[ext_resource type="Texture2D" uid="uid://bgmit8xuv5mtw" path="res://assets/UI/backbuttonanimation/sprite_03.png" id="2_y6sft"]
+[ext_resource type="Texture2D" uid="uid://bqkyjkigwhwod" path="res://assets/UI/backbuttonanimation/sprite_02.png" id="3_m4ofw"]
+[ext_resource type="FontFile" uid="uid://bgxk0p6ddpfub" path="res://assets/fonts/BebasNeue-Regular.ttf" id="4_44xle"]
+[ext_resource type="PackedScene" uid="uid://da0j5da56gocp" path="res://scenes/ui/EchoCounter.tscn" id="4_heatd"]
+[ext_resource type="Texture2D" uid="uid://dwhp5iv0lnwid" path="res://assets/Song Cover/PhantomThiefCall.png" id="5_1v8qu"]
+[ext_resource type="Texture2D" uid="uid://iucbrg6s2t3a" path="res://assets/Song Cover/MidnightRebellion.png" id="6_44xle"]
+[ext_resource type="Texture2D" uid="uid://cp0x0x8j0fffj" path="res://assets/Song Cover/NocturneAscension.png" id="7_24it5"]
+[ext_resource type="Script" uid="uid://ccjdt4xvc3iw" path="res://scripts/ShopScroll.gd" id="8_j14q8"]
+[ext_resource type="Texture2D" uid="uid://bue7fhee0kkxi" path="res://assets/UI/songshop/songartworkbackground.png" id="9_7mqwv"]
+[ext_resource type="FontFile" uid="uid://dyya3oocpfxc8" path="res://assets/fonts/rajdhani.bold.ttf" id="9_24it5"]
+[ext_resource type="Texture2D" uid="uid://d0nqnom0bnniv" path="res://assets/UI/difficultysong/sprite_06.png" id="10_7mqwv"]
+[ext_resource type="Texture2D" uid="uid://ukov3ynho4ke" path="res://assets/UI/songshop/details.png" id="10_gobkm"]
+[ext_resource type="Texture2D" uid="uid://d0t82ed123le7" path="res://assets/UI/difficultysong/sprite_15.png" id="11_gobkm"]
+[ext_resource type="Texture2D" uid="uid://blfkitxngr2a6" path="res://assets/UI/difficultysong/sprite_23.png" id="12_j14q8"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3xd07"]
+texture = ExtResource("1_ajxib")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6fhyq"]
+texture = ExtResource("2_y6sft")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jq8tk"]
+texture = ExtResource("3_m4ofw")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_p477x"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yx7sk"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_h83rl"]
+texture = ExtResource("10_7mqwv")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j14q8"]
+texture = ExtResource("11_gobkm")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_t7n2i"]
+texture = ExtResource("12_j14q8")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6fhyq"]
+
+[node name="Shop" type="Control" unique_id=1644170529]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gobkm")
+
+[node name="Background" type="TextureRect" parent="." unique_id=558799751]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -54.0
+offset_top = -98.0
+offset_right = 57.0
+offset_bottom = 96.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("9_7mqwv")
+expand_mode = 1
+
+[node name="DarkOverlay" type="ColorRect" parent="." unique_id=178032515]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.039215688, 0.05490196, 0.15294118, 0.5254902)
+
+[node name="MainLayout" type="VBoxContainer" parent="." unique_id=1360289671]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TopBar" type="Control" parent="MainLayout" unique_id=265978278]
+custom_minimum_size = Vector2(1280, 90)
+layout_mode = 2
+
+[node name="BackButton" type="Button" parent="MainLayout/TopBar" unique_id=1507053146]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 20.0
+offset_right = 120.0
+offset_bottom = 70.0
+scale = Vector2(0.9920281, 1)
+size_flags_vertical = 4
+focus_mode = 0
+theme_override_styles/normal = SubResource("StyleBoxTexture_3xd07")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_6fhyq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_jq8tk")
+
+[node name="ShopTitle" type="Label" parent="MainLayout/TopBar" unique_id=808138777]
+custom_minimum_size = Vector2(300, 60)
+layout_mode = 0
+offset_left = 390.0
+offset_top = 20.0
+offset_right = 890.0
+offset_bottom = 80.0
+scale = Vector2(1.0016267, 1.0179795)
+size_flags_horizontal = 4
+theme_override_colors/font_outline_color = Color(0.15143567, 0.0017141557, 0.06220486, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("4_44xle")
+theme_override_font_sizes/font_size = 42
+text = "NOCTURNE SHOP"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EchoCounter" parent="MainLayout/TopBar" unique_id=733650484 instance=ExtResource("4_heatd")]
+layout_mode = 0
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 1050.0
+offset_top = 20.0
+offset_right = 1240.0
+offset_bottom = 70.0
+grow_horizontal = 1
+grow_vertical = 1
+scale = Vector2(1.010949, 1)
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MainLayout" unique_id=661053201]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+mouse_filter = 0
+horizontal_scroll_mode = 0
+script = ExtResource("8_j14q8")
+
+[node name="GalleryMargin" type="MarginContainer" parent="MainLayout/ScrollContainer" unique_id=865986069]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_constants/margin_left = 239
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 48
+theme_override_constants/margin_bottom = 100
+
+[node name="GalleryBackground" type="PanelContainer" parent="MainLayout/ScrollContainer/GalleryMargin" unique_id=1783479282]
+custom_minimum_size = Vector2(0, 700)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_p477x")
+
+[node name="SongList" type="GridContainer" parent="MainLayout/ScrollContainer/GalleryMargin/GalleryBackground" unique_id=1301332981]
+texture_filter = 1
+custom_minimum_size = Vector2(0, 700)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/h_separation = 25
+theme_override_constants/v_separation = 25
+columns = 4
+
+[node name="PhantomArtwork" type="TextureButton" parent="MainLayout/ScrollContainer/GalleryMargin/GalleryBackground/SongList" unique_id=1331217277]
+custom_minimum_size = Vector2(250, 200)
+layout_mode = 2
+mouse_filter = 1
+texture_normal = ExtResource("5_1v8qu")
+ignore_texture_size = true
+stretch_mode = 6
+
+[node name="MidnightArtwork" type="TextureButton" parent="MainLayout/ScrollContainer/GalleryMargin/GalleryBackground/SongList" unique_id=709652140]
+custom_minimum_size = Vector2(250, 200)
+layout_mode = 2
+mouse_filter = 1
+texture_normal = ExtResource("6_44xle")
+ignore_texture_size = true
+stretch_mode = 6
+
+[node name="AscensionArtwork" type="TextureButton" parent="MainLayout/ScrollContainer/GalleryMargin/GalleryBackground/SongList" unique_id=1581014079]
+custom_minimum_size = Vector2(250, 200)
+layout_mode = 2
+mouse_filter = 1
+texture_normal = ExtResource("7_24it5")
+ignore_texture_size = true
+stretch_mode = 6
+
+[node name="DetailsOverlay" type="Control" parent="." unique_id=2101656844]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 0.00034927914
+
+[node name="Background" type="TextureRect" parent="DetailsOverlay" unique_id=611644862]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -571.1611
+offset_top = -315.6647
+offset_right = 595.9592
+offset_bottom = 315.66467
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("10_gobkm")
+expand_mode = 2
+
+[node name="DetailsPanel" type="PanelContainer" parent="DetailsOverlay" unique_id=1181515067]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -250.0
+offset_right = 400.0
+offset_bottom = 250.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_yx7sk")
+
+[node name="PopupLayout" type="VBoxContainer" parent="DetailsOverlay/DetailsPanel" unique_id=2133092963]
+texture_filter = 1
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="SongTitleMargin" type="MarginContainer" parent="DetailsOverlay/DetailsPanel/PopupLayout" unique_id=1600471571]
+layout_mode = 2
+theme_override_constants/margin_bottom = -27
+
+[node name="SongTitle" type="Label" parent="DetailsOverlay/DetailsPanel/PopupLayout/SongTitleMargin" unique_id=1441878655]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0.039215688, 0.05490196, 0.15294118, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("4_44xle")
+text = "PHANTOM THIEF'S CALL"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LineMargin" type="MarginContainer" parent="DetailsOverlay/DetailsPanel/PopupLayout" unique_id=120218694]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 0
+
+[node name="HSeparator" type="HSeparator" parent="DetailsOverlay/DetailsPanel/PopupLayout/LineMargin" unique_id=1118039620]
+custom_maximum_size = Vector2(-1, 0)
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="BodyLayoutMargin" type="MarginContainer" parent="DetailsOverlay/DetailsPanel/PopupLayout" unique_id=1402271814]
+layout_mode = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = -19
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = -14
+
+[node name="BodyLayout" type="HBoxContainer" parent="DetailsOverlay/DetailsPanel/PopupLayout/BodyLayoutMargin" unique_id=771330947]
+layout_mode = 2
+size_flags_vertical = 2
+theme_override_constants/separation = 25
+
+[node name="PreviewArtwork" type="TextureRect" parent="DetailsOverlay/DetailsPanel/PopupLayout/BodyLayoutMargin/BodyLayout" unique_id=1647568142]
+texture_filter = 1
+custom_minimum_size = Vector2(280, 240)
+layout_mode = 2
+size_flags_vertical = 0
+expand_mode = 1
+stretch_mode = 6
+
+[node name="SongInfo" type="VBoxContainer" parent="DetailsOverlay/DetailsPanel/PopupLayout/BodyLayoutMargin/BodyLayout" unique_id=1013669780]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+theme_override_constants/separation = 12
+
+[node name="SongDetails" type="VBoxContainer" parent="DetailsOverlay/DetailsPanel/PopupLayout/BodyLayoutMargin/BodyLayout/SongInfo" unique_id=1535787489]
+layout_mode = 2
+size_flags_vertical = 0
+
+[node name="BPMLabel" type="Label" parent="DetailsOverlay/DetailsPanel/PopupLayout/BodyLayoutMargin/BodyLayout/SongInfo/SongDetails" unique_id=1833858941]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("9_24it5")
+theme_override_font_sizes/font_size = 22
+text = "BPM: 134"
+
+[node name="KeyLabel" type="Label" parent="DetailsOverlay/DetailsPanel/PopupLayout/BodyLayoutMargin/BodyLayout/SongInfo/SongDetails" unique_id=1395986659]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("9_24it5")
+theme_override_font_sizes/font_size = 22
+text = "KEY: E MINOR"
+
+[node name="GenreLabel" type="Label" parent="DetailsOverlay/DetailsPanel/PopupLayout/BodyLayoutMargin/BodyLayout/SongInfo/SongDetails" unique_id=393692064]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("9_24it5")
+theme_override_font_sizes/font_size = 22
+text = "GENRE: [Song Genre]"
+
+[node name="HSeparator" type="HSeparator" parent="DetailsOverlay/DetailsPanel/PopupLayout/BodyLayoutMargin/BodyLayout/SongInfo" unique_id=1413615157]
+custom_minimum_size = Vector2(0, 2)
+layout_mode = 2
+
+[node name="DifficultySection" type="VBoxContainer" parent="DetailsOverlay/DetailsPanel/PopupLayout/BodyLayoutMargin/BodyLayout/SongInfo" unique_id=926590890]
+layout_mode = 2
+
+[node name="DifficultyTitle" type="Label" parent="DetailsOverlay/DetailsPanel/PopupLayout/BodyLayoutMargin/BodyLayout/SongInfo/DifficultySection" unique_id=2044552024]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("4_44xle")
+theme_override_font_sizes/font_size = 25
+text = "SELECT DIFFICULTY"
+
+[node name="DifficultyButtons" type="HBoxContainer" parent="DetailsOverlay/DetailsPanel/PopupLayout/BodyLayoutMargin/BodyLayout/SongInfo/DifficultySection" unique_id=463331406]
+layout_mode = 2
+
+[node name="EasyButton" type="Button" parent="DetailsOverlay/DetailsPanel/PopupLayout/BodyLayoutMargin/BodyLayout/SongInfo/DifficultySection/DifficultyButtons" unique_id=1903189853]
+custom_minimum_size = Vector2(100, 27)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_h83rl")
+
+[node name="NormalButton" type="Button" parent="DetailsOverlay/DetailsPanel/PopupLayout/BodyLayoutMargin/BodyLayout/SongInfo/DifficultySection/DifficultyButtons" unique_id=1028108456]
+custom_minimum_size = Vector2(100, 27)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_j14q8")
+
+[node name="HardButton" type="Button" parent="DetailsOverlay/DetailsPanel/PopupLayout/BodyLayoutMargin/BodyLayout/SongInfo/DifficultySection/DifficultyButtons" unique_id=1282575666]
+custom_minimum_size = Vector2(100, 27)
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_t7n2i")
+
+[node name="LineMargin2" type="MarginContainer" parent="DetailsOverlay/DetailsPanel/PopupLayout" unique_id=1207934803]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 0
+
+[node name="HSeparator" type="HSeparator" parent="DetailsOverlay/DetailsPanel/PopupLayout/LineMargin2" unique_id=1588868380]
+custom_minimum_size = Vector2(0, 2)
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="UnlockCard" type="PanelContainer" parent="DetailsOverlay/DetailsPanel/PopupLayout" unique_id=1817713024]
+layout_mode = 2
+tooltip_text = "
+"
+theme_override_styles/panel = SubResource("StyleBoxEmpty_6fhyq")
+
+[node name="MarginContainer" type="MarginContainer" parent="DetailsOverlay/DetailsPanel/PopupLayout/UnlockCard" unique_id=1879689671]
+texture_filter = 1
+layout_mode = 2
+theme_override_constants/margin_left = 250
+theme_override_constants/margin_top = -26
+theme_override_constants/margin_bottom = -35
+
+[node name="UnlockInfo" type="VBoxContainer" parent="DetailsOverlay/DetailsPanel/PopupLayout/UnlockCard/MarginContainer" unique_id=1662387661]
+custom_minimum_size = Vector2(0, 110)
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="MarginContainer" type="MarginContainer" parent="DetailsOverlay/DetailsPanel/PopupLayout/UnlockCard/MarginContainer/UnlockInfo" unique_id=1954466481]
+layout_mode = 2
+theme_override_constants/margin_left = 45
+
+[node name="UnlockTitle" type="Label" parent="DetailsOverlay/DetailsPanel/PopupLayout/UnlockCard/MarginContainer/UnlockInfo/MarginContainer" unique_id=70344757]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("4_44xle")
+theme_override_font_sizes/font_size = 26
+text = "UNLOCK REQUIREMENTS"
+
+[node name="EchoInfo" type="HBoxContainer" parent="DetailsOverlay/DetailsPanel/PopupLayout/UnlockCard/MarginContainer/UnlockInfo" unique_id=1737772398]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/separation = 20
+
+[node name="RequiredEcho" type="VBoxContainer" parent="DetailsOverlay/DetailsPanel/PopupLayout/UnlockCard/MarginContainer/UnlockInfo/EchoInfo" unique_id=334380985]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/separation = 4
+
+[node name="RequiredTitle ECHO" type="Label" parent="DetailsOverlay/DetailsPanel/PopupLayout/UnlockCard/MarginContainer/UnlockInfo/EchoInfo/RequiredEcho" unique_id=662075527]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "REQUIRED ECHO"
+horizontal_alignment = 1
+
+[node name="RequiredAmount" type="Label" parent="DetailsOverlay/DetailsPanel/PopupLayout/UnlockCard/MarginContainer/UnlockInfo/EchoInfo/RequiredEcho" unique_id=1408476978]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "500 ECHO"
+horizontal_alignment = 1
+
+[node name="OwnedEcho" type="VBoxContainer" parent="DetailsOverlay/DetailsPanel/PopupLayout/UnlockCard/MarginContainer/UnlockInfo/EchoInfo" unique_id=1662701018]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/separation = 4
+
+[node name="OwnedTitle" type="Label" parent="DetailsOverlay/DetailsPanel/PopupLayout/UnlockCard/MarginContainer/UnlockInfo/EchoInfo/OwnedEcho" unique_id=606948236]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "YOUR ECHO"
+horizontal_alignment = 1
+
+[node name="OwnedAmount" type="Label" parent="DetailsOverlay/DetailsPanel/PopupLayout/UnlockCard/MarginContainer/UnlockInfo/EchoInfo/OwnedEcho" unique_id=1857476412]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "600 ECHO"
+horizontal_alignment = 1
+
+[node name="PopupActions" type="HBoxContainer" parent="DetailsOverlay/DetailsPanel/PopupLayout" unique_id=1144720346]
+layout_mode = 2
+alignment = 1
+
+[node name="CancelButton" type="Button" parent="DetailsOverlay/DetailsPanel/PopupLayout/PopupActions" unique_id=1808508451]
+custom_minimum_size = Vector2(140, 45)
+layout_mode = 2
+text = "CANCEL"
+icon_alignment = 1
+
+[node name="UnlockButton" type="Button" parent="DetailsOverlay/DetailsPanel/PopupLayout/PopupActions" unique_id=680571115]
+custom_minimum_size = Vector2(140, 45)
+layout_mode = 2
+icon_alignment = 1
+
+[connection signal="pressed" from="MainLayout/TopBar/BackButton" to="." method="_on_back_button_pressed"]

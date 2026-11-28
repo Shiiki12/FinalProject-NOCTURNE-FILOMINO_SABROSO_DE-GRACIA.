@@ -1,0 +1,6 @@
+# Android exported files
+*.apk
+*.apk.idsig
+
+# Godot generated files
+.godot/

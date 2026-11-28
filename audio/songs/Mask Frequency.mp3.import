@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bjv1xbvj08kwb"
+path="res://.godot/imported/Mask Frequency.mp3-b802d2fccc8bafa43177b0caa55d7aca.mp3str"
+
+[deps]
+
+source_file="res://audio/songs/Mask Frequency.mp3"
+dest_files=["res://.godot/imported/Mask Frequency.mp3-b802d2fccc8bafa43177b0caa55d7aca.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

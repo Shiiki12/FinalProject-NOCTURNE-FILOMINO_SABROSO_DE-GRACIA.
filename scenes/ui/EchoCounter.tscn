@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://da0j5da56gocp"]
+
+[ext_resource type="Texture2D" uid="uid://batccyebrafcg" path="res://assets/UI/EchoCoin.png" id="1_3g37p"]
+[ext_resource type="Script" uid="uid://hdetkk0cdboh" path="res://scripts/ui/EchoCounter.gd" id="1_o8637"]
+[ext_resource type="FontFile" uid="uid://dyya3oocpfxc8" path="res://assets/fonts/rajdhani.bold.ttf" id="2_o8637"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_egnm6"]
+bg_color = Color(0.019607844, 0.019607844, 0.078431375, 1)
+skew = Vector2(-0.2, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.9019608, 0, 0.07058824, 1)
+
+[node name="EchoCounter" type="Control" unique_id=733650484]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_o8637")
+
+[node name="Panel" type="Panel" parent="." unique_id=1192509414]
+layout_mode = 0
+offset_right = 166.0
+offset_bottom = 64.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_egnm6")
+
+[node name="TextureRect" type="TextureRect" parent="Panel" unique_id=1294266415]
+texture_filter = 1
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 56.0
+offset_bottom = 56.0
+texture = ExtResource("1_3g37p")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CurrencyLabel" type="Label" parent="Panel" unique_id=1681042680]
+layout_mode = 0
+offset_left = 66.0
+offset_top = 7.0
+offset_right = 131.0
+offset_bottom = 50.0
+theme_override_colors/font_color = Color(1, 0.8392157, 0.039215688, 1)
+theme_override_fonts/font = ExtResource("2_o8637")
+theme_override_font_sizes/font_size = 16
+text = "ECHO
+"
+vertical_alignment = 1
+
+[node name="AmountLabel" type="Label" parent="Panel" unique_id=1799908006]
+layout_mode = 0
+offset_left = 66.0
+offset_top = 27.0
+offset_right = 165.0
+offset_bottom = 78.0
+theme_override_fonts/font = ExtResource("2_o8637")
+theme_override_font_sizes/font_size = 24
+text = "0
+"
