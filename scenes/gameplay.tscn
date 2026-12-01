@@ -425,6 +425,11 @@ text = "PERFECT!"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="SongProgress" type="Control" parent="GameUI" unique_id=1882490814]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
 [node name="ComboLabel" type="Label" parent="." unique_id=1955699825]
 z_index = 10
 layout_mode = 1

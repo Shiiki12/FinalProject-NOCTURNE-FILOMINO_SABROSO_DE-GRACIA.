@@ -13,7 +13,7 @@ var original_character_scale: Vector2
 
 
 func _ready() -> void:
-	
+
 	# Start menu background music
 	AudioManager.play_menu_bgm(
 		preload("res://audio/songs/BGM.mp3")

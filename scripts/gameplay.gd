@@ -26,6 +26,14 @@ var original_divider_3_color: Color
 var aura_time: float = 0.0
 var song_completed: bool = false
 
+# SONG PROGRESS DISPLAY
+var progress_layer: CanvasLayer
+var progress_bar: ProgressBar
+var elapsed_time_label: Label
+var total_time_label: Label
+var remaining_time_label: Label
+var song_duration: float = 0.0
+
 var score_quality_total: float = 0.0
 var score_judgment_count: int = 0
 var perfect_count: int = 0
@@ -51,6 +59,7 @@ const SONG_OFFSET: float = 0.0
 
 const NOTE_SCENE = preload("res://scenes/note.tscn")
 const HOLD_NOTE_SCENE = preload("res://scenes/hold_note.tscn")
+const SONG_TIMER_FONT: Font = preload("res://assets/fonts/orbitron.bold.ttf")
 
 # BUTTON TEXTURES
 const ORIGINAL_KEY_TEXTURE: Texture2D = preload("res://assets/UI/ComboGlow/keys.png")
@@ -416,6 +425,7 @@ func _ready() -> void:
 	update_mobile_controls()
 	cache_button_textures()
 	setup_selected_song()
+	_create_song_progress_ui()
 
 	song_completed = false
 
@@ -555,7 +565,162 @@ func _process(delta: float) -> void:
 		+ SONG_OFFSET
 	)
 
+	_update_song_progress_ui()
 	spawn_due_chart_notes()
+
+
+
+func _create_song_progress_ui() -> void:
+	# Detect mobile devices.
+	var is_mobile: bool = (
+		OS.has_feature("mobile")
+		or OS.has_feature("android")
+		or OS.has_feature("ios")
+		or OS.has_feature("web_android")
+		or OS.has_feature("web_ios")
+	)
+
+	# Responsive timer dimensions.
+	var panel_width: float = 380.0
+	var panel_height: float = 50.0
+	var main_font_size: int = 13
+	var total_font_size: int = 12
+	var bar_height: float = 6.0
+
+	if is_mobile:
+		panel_width = 460.0
+		panel_height = 60.0
+		main_font_size = 17
+		total_font_size = 14
+		bar_height = 7.0
+
+	# Create timer layer.
+	progress_layer = CanvasLayer.new()
+	progress_layer.name = "SongProgressLayer"
+	progress_layer.layer = 20
+	add_child(progress_layer)
+
+	# Timer panel.
+	var panel := PanelContainer.new()
+	panel.name = "SongProgressPanel"
+	panel.set_anchors_preset(Control.PRESET_TOP_WIDE)
+	panel.anchor_left = 0.5
+	panel.anchor_right = 0.5
+	panel.offset_left = -panel_width / 2.0
+	panel.offset_top = 12.0
+	panel.offset_right = panel_width / 2.0
+	panel.offset_bottom = 12.0 + panel_height
+
+	var panel_style := StyleBoxFlat.new()
+	panel_style.bg_color = Color("#10101C", 0.88)
+	panel_style.border_color = Color("#B88A2B", 0.9)
+	panel_style.set_border_width_all(1)
+	panel_style.set_corner_radius_all(6)
+	panel_style.content_margin_left = 10.0
+	panel_style.content_margin_right = 10.0
+	panel_style.content_margin_top = 5.0
+	panel_style.content_margin_bottom = 5.0
+	panel.add_theme_stylebox_override("panel", panel_style)
+
+	progress_layer.add_child(panel)
+
+	# Vertical layout.
+	var layout := VBoxContainer.new()
+	layout.add_theme_constant_override("separation", 3)
+	panel.add_child(layout)
+
+	# Timer labels.
+	var time_row := HBoxContainer.new()
+	time_row.add_theme_constant_override("separation", 5)
+	layout.add_child(time_row)
+
+	elapsed_time_label = Label.new()
+	elapsed_time_label.text = "00:00"
+	elapsed_time_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	elapsed_time_label.add_theme_font_size_override("font_size", main_font_size)
+	elapsed_time_label.add_theme_font_override("font", SONG_TIMER_FONT)
+	elapsed_time_label.add_theme_color_override("font_color", Color("#F5F0E6"))
+	time_row.add_child(elapsed_time_label)
+
+	total_time_label = Label.new()
+	total_time_label.text = " / 00:00 "
+	total_time_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	total_time_label.add_theme_font_size_override("font_size", total_font_size)
+	total_time_label.add_theme_font_override("font", SONG_TIMER_FONT)
+	total_time_label.add_theme_color_override("font_color", Color("#D7B96D"))
+	time_row.add_child(total_time_label)
+
+	remaining_time_label = Label.new()
+	remaining_time_label.text = "-00:00"
+	remaining_time_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	remaining_time_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	remaining_time_label.add_theme_font_size_override("font_size", main_font_size)
+	remaining_time_label.add_theme_font_override("font", SONG_TIMER_FONT)
+	remaining_time_label.add_theme_color_override("font_color", Color("#F5F0E6"))
+	time_row.add_child(remaining_time_label)
+
+	# Progress bar.
+	progress_bar = ProgressBar.new()
+	progress_bar.custom_minimum_size = Vector2(0, bar_height)
+	progress_bar.min_value = 0.0
+	progress_bar.max_value = 1.0
+	progress_bar.value = 0.0
+	progress_bar.show_percentage = false
+
+	var bar_background := StyleBoxFlat.new()
+	bar_background.bg_color = Color("#34313A")
+	bar_background.set_corner_radius_all(3)
+	progress_bar.add_theme_stylebox_override("background", bar_background)
+
+	var bar_fill := StyleBoxFlat.new()
+	bar_fill.bg_color = Color("#D6A832")
+	bar_fill.set_corner_radius_all(3)
+	progress_bar.add_theme_stylebox_override("fill", bar_fill)
+
+	layout.add_child(progress_bar)
+
+	# Get song duration.
+	song_duration = 0.0
+
+	if $MusicPlayer.stream != null:
+		song_duration = $MusicPlayer.stream.get_length()
+
+	progress_layer.visible = not GameData.tutorial_mode
+	_update_song_progress_ui()
+
+
+
+func _update_song_progress_ui() -> void:
+	if progress_bar == null:
+		return
+
+	if GameData.tutorial_mode:
+		progress_layer.visible = false
+		return
+
+	progress_layer.visible = true
+
+	if $MusicPlayer.stream != null:
+		song_duration = $MusicPlayer.stream.get_length()
+
+	if song_duration <= 0.0:
+		return
+
+	var elapsed := clampf(song_position, 0.0, song_duration)
+	var remaining := maxf(song_duration - elapsed, 0.0)
+
+	progress_bar.max_value = song_duration
+	progress_bar.value = elapsed
+	elapsed_time_label.text = _format_song_time(elapsed)
+	total_time_label.text = " / " + _format_song_time(song_duration) + " "
+	remaining_time_label.text = "-" + _format_song_time(remaining)
+
+
+func _format_song_time(time_seconds: float) -> String:
+	var whole_seconds := maxi(0, int(floor(time_seconds)))
+	var minutes: int = floori(whole_seconds / 60.0)
+	var seconds := whole_seconds % 60
+	return "%02d:%02d" % [minutes, seconds]
 
 
 func spawn_due_chart_notes() -> void:
@@ -1332,12 +1497,17 @@ func _on_music_player_finished() -> void:
 	finish_game()
 
 
+
 func finish_game() -> void:
 	if game_finished:
 		return
 
 	game_finished = true
 	song_completed = true
+
+	# Hide the song timer before displaying Stage Cleared.
+	if progress_layer != null:
+		progress_layer.visible = false
 
 	$NoteSpawnTimer.stop()
 
@@ -1362,8 +1532,8 @@ func finish_game() -> void:
 
 	GameData.result_song_id = GameData.selected_song_id
 	GameData.result_difficulty = GameData.selected_difficulty
-	
-	# SAVE COMPLETED SONG RECORD.
+
+	# Save completed song record.
 	SaveManager.record_completed_song(
 		GameData.result_song_id,
 		GameData.result_difficulty,
@@ -1371,9 +1541,9 @@ func finish_game() -> void:
 		GameData.result_accuracy,
 		GameData.result_max_combo
 	)
-	
 
 	show_song_clear_popup()
+
 
 
 func show_song_clear_popup() -> void:

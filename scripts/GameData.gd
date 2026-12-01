@@ -68,8 +68,8 @@ var SONGS: Dictionary = {
 		"key": "A MINOR",
 		"genre": "ELECTRO FUNK",
 		"cover": preload("res://assets/Song Cover/PhantomCircuit.png"),
-		"price": 500.0,
-		"unlocked": false
+		"price": 0,
+		"unlocked": true
 	},
 
 	"velvet_heist": {
@@ -79,8 +79,8 @@ var SONGS: Dictionary = {
 		"key": "F# MAJOR",
 		"genre": "ELECTRO SWING",
 		"cover": preload("res://assets/Song Cover/VelvetHeist.png"),
-		"price": 500.0,
-		"unlocked": false
+		"price": 0,
+		"unlocked": true
 	},
 
 	"break_the_frame": {
@@ -90,8 +90,8 @@ var SONGS: Dictionary = {
 		"key": "D MINOR",
 		"genre": "ALTERNATIVE ROCK",
 		"cover": preload("res://assets/Song Cover/BreaktheFrame.png"),
-		"price": 500.0,
-		"unlocked": false
+		"price": 0,
+		"unlocked": true
 	},
 
 	"last_train": {
