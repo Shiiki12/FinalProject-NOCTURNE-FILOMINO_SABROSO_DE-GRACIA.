@@ -218,9 +218,13 @@ func _select_song(song_id: String) -> void:
 		push_error("Could not load song preview: " + audio_path)
 
 	# Song information.
+# Song information.
+	var title: String = str(song.get("title", "UNKNOWN SONG"))
 	var bpm: String = str(song.get("bpm", "—"))
 	var genre: String = str(song.get("genre", "UNKNOWN GENRE"))
 	var key: String = str(song.get("key", "—"))
+
+	$MainLayout/SongInfo/SongTitle.text = title
 
 	$MainLayout/SongInfo/SongDetails.text = "BPM: %s  |  GENRE: %s  |  %s" % [
 		bpm,
